@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Oikeeta Suomee">
+  <rect width="512" height="512" rx="112" fill="#c1452b"/>
+  <path d="M256 128c-44 0-80 36-80 80v48c0 44 36 80 80 80s80-36 80-80v-48c0-44-36-80-80-80z" fill="#fff8f4"/>
+  <path d="M112 256c0 80 64 144 144 144s144-64 144-144" fill="none" stroke="#fff8f4" stroke-width="32" stroke-linecap="round"/>
+  <path d="M256 400v48M200 448h112" stroke="#fff8f4" stroke-width="32" stroke-linecap="round"/>
+</svg>

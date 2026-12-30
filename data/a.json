@@ -1,0 +1,1625 @@
+[
+  {
+    "id": "a_0001",
+    "headword": "aisoissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kurissa, komennossa, hallinnassa Villellä ei noi rahaasiat oo aina oikein aisoissa.",
+        "examples": [
+          "Etsä nyt saa sitä lasta aisoihin?"
+        ],
+        "en_translation": "in control",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0002",
+    "headword": "ajaa alas",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pysäyttää jokin laite tai prosessi; vähentää tai supistaa jotain toimintaa.",
+        "examples": [
+          "Koko verkko piti ajaa alas, kun netissä oli jotain häikkää. Se osasto vaan ajettiin alas, ja kaikki sai potkut."
+        ],
+        "en_translation": "close down; cut back",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0003",
+    "headword": "ajaa läpi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "saada asia hyväksytyksi tai toteutetuksi Meiän taloyhtiö nostaa vastiketta, se ajettiin läpi viime kokouksessa,",
+        "examples": [],
+        "en_translation": "push through",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0004",
+    "headword": "ajaa pihalle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ajaa pois, ulos, tiehensä Mitä sä tommosta juoppoa kattelet, aja se pihalle!",
+        "examples": [],
+        "en_translation": "tell to get off",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0005",
+    "headword": "ajaa saman asian",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "on yhtä hyvä, kelpaa samaan tarkoitukseen Ei siin mitään sulaketta tarvita, rautanaula ajaa saman asian,",
+        "examples": [],
+        "en_translation": "make no difference",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0006",
+    "headword": "ajaa sisään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "auton tai muun moottorin totutusajosta; ottaa käyttöön jokin uusi väline, järjestelmä tms.",
+        "examples": [
+          "Älä huudata sitä moottoria, sitä ei oo vielä ajettu sisään. Kengät ja sukat pitää ajaa sisään, ennen ku lähetään maratonille. Meiän valmentaja on ajanu sisään uutta pelisysteemiä"
+        ],
+        "en_translation": "put to test; introduce",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0007",
+    "headword": "a a a a a a a",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "koittaa Mä en ny oikein ymmärrä, mitä sä ajat takaa,",
+        "examples": [],
+        "en_translation": "get at, suggest",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0008",
+    "headword": "ajaa ulos",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lähettää valmiiksi nauhoitettu ohjelma televisiossa tai radiossa Se ohjelma nauhotettiin ajat sitten, mutta ne ajaa sen ulos vasta maanantaina,",
+        "examples": [],
+        "en_translation": "broadcast",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0009",
+    "headword": "ajan kanssa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vähitellen, ajan mittaan; huolellisesti, paljon aikaa käyttäen Kyllä sä siihen totut ajan kanssa.",
+        "examples": [
+          "Tätä talokauppaa pitää nyt miettiä oikein ajan kanssa."
+        ],
+        "en_translation": "allowing plenty of time",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0010",
+    "headword": "ajopeli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ajoneuvo Joku ajopeli täs pitäs olla, auto tai prätkä.",
+        "examples": [],
+        "en_translation": "vehicle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0011",
+    "headword": "akantappaja",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "moottoripyörän sivuvaunu Mä en tommoseen akantappajaan enää istu.",
+        "examples": [],
+        "en_translation": "sidecar",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0012",
+    "headword": "akateeminen vartti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "yliopistossa yleinen tapa, jonka mukaan luennot ja muut tilaisuudet aloitetaan vasta viisitoista minuuttia ilmoitettua myöhemmin Me alotetaan aina tasalta, ei tääll oo mitään akateemista varttia.",
+        "examples": [
+          "Kait sitä aina sen akateemisen vartin verran voi myöhästyä,"
+        ],
+        "en_translation": "(in universities) tradition of starting lectures at quarter past the hour",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0013",
+    "headword": "akka 1",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(vanha) nainen, eukko, muija Ei siellä ollu ku jotain vanhoja akkoja.",
+        "examples": [
+          "Miten toi akka jaksaa aina huutaa?"
+        ],
+        "en_translation": "woman",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 29
+  },
+  {
+    "id": "a_0014",
+    "headword": "akkamainen",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epämiehekäs, naismainen; raukkamainen Mun mielestä kainalokarvojen ajaminen on akkamaista Lopeta toi akcowardly]",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0015",
+    "headword": "alakantissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jostain luvusta tai määrästä: liian vähän, alhaalla Pomo ei voi millään myöntää, että mun palkka on alakantissa.",
+        "examples": [
+          "Opettaja anto numerot selvästi alakanttiin."
+        ],
+        "en_translation": "too low, too little",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0016",
+    "headword": "ala laputtaa, painua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mene tiehesi, häivy Alkakaas ny laputtaa jonnekin muualle.",
+        "examples": [
+          "No niin, alahan laputtaa! Ala painuu siit ja vähän äkkiä!"
+        ],
+        "en_translation": "\"Get off!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0017",
+    "headword": "alan mies",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "asiantuntija, ammattilainen; alkoholisti, rikollinen tai muuten epämääräinen henkilö Remonttihommiin tarvitaan alan mies.",
+        "examples": [
+          "Alan miehet oli jo Alkon nurkalla oottelemassa."
+        ],
+        "en_translation": "expert; alcoholic; criminal",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0018",
+    "headword": "alapää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "takapuoli, sukupuolielimet ja niiden lähialueet Mullon jotain ihme näppylöitä tuolla alapäässä.",
+        "examples": [
+          "Törkeen näköstä, jos ei oo yhtään alapäätä ajeltu,"
+        ],
+        "en_translation": "sex organs and buttocks",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0019",
+    "headword": "ala vetää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mene tiehesi, häivy, antaa heittää, antaa vetää Ala jätkä vetää, ettei käy huonosti.",
+        "examples": [],
+        "en_translation": "\"Get off!\" aie alennusmyynti Sokoksella on kaikki vaatteet alessa. Mä sain hyvän takin alesta. Nyt joulun jälkeen on isot alet. Noissa aleissa tulee tehtyä turhiakin ostoksia. [sale",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0020",
+    "headword": "alikessu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "alikersantti, vanhempi varusmies joka toimii uuden ikäluokan kouluttajana Meillä oli intissä ihan hullu alikessu.",
+        "examples": [],
+        "en_translation": "(army) corporal",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0021",
+    "headword": "alkkarit",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "alushousut Pitäs ostaa uusia alkkareita.",
+        "examples": [
+          "Mä pesen pyykkiä, ku kaikki alkkarit on likasia."
+        ],
+        "en_translation": "underpants, knickers",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0022",
+    "headword": "alkkis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "alkoholisti Eno on ihan täysi alkkis.",
+        "examples": [
+          "Mä en kestä noita alkkiksia."
+        ],
+        "en_translation": "an alcoholic",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0023",
+    "headword": "alta aikayksikön",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "heti, nopeasti Nyt häivyt siitä ja alta aikayksikön!",
+        "examples": [
+          "Heti ku se sai rahaa, se tuhlas ne alta aikayksikön,"
+        ],
+        "en_translation": "quickly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0024",
+    "headword": "aita lipan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pilkkaamisesta, panettelusta; vähättelystä; huonosti, alle arvostelun Yritätkö sä panna mua alta lipan?",
+        "examples": [
+          "Siinä ohjelmassa pistetään poliitikkoja koko ajan alta lipan. Opettaja veti oppilaita alta lipan. Noi sun puheet menee ihan alta lipan,"
+        ],
+        "en_translation": "(to underrate); beneath contempt",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0025",
+    "headword": "alvariinsa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "alituisesti, koko ajan Mikähän tota vaivaa, kun se juoksee alvariinsa vessassa?",
+        "examples": [
+          "Nää tietokoneet temppuilee alvariinsa."
+        ],
+        "en_translation": "all the time",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0026",
+    "headword": "amerikanrauta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "amerikkalainen (vanha) auto, jenkkirauta Niillä oli hääautona vanha amerikanrauta, viisysi Cadillac,",
+        "examples": [],
+        "en_translation": "classic American car",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0027",
+    "headword": "amis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ammattikoulu Villen pikkuveli on amiksessa.",
+        "examples": [],
+        "en_translation": "vocational school",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0028",
+    "headword": "ammu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "erityisesti lapsille puhuttaessa: lehmä Kattokaa lapset, tuollon ammuja!",
+        "examples": [],
+        "en_translation": "cow",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 30
+  },
+  {
+    "id": "a_0029",
+    "headword": "ampua lonkalta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ampua nopeasti, tähtäämättä lonkan korkeudelta Älä tähtää, ku ammu vaan lonkalta!",
+        "examples": [],
+        "en_translation": "shoot from the hip",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0030",
+    "headword": "ampua yli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "liioitella, mennä liian pitkälle Musta noi eläintensuojelijat ampuu vähän yli.",
+        "examples": [
+          "Äikänope sano, et mä ammuin yli siinä aineessa."
+        ],
+        "en_translation": "overdo",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0031",
+    "headword": "antaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "suostua sukupuoliyhdyntään, antaa naida Anna nyt mulle!",
+        "examples": [
+          "Annoiks sä sil jätkälle? Se jätkä ei oo antanu viikkoon,"
+        ],
+        "en_translation": "to consent to sex",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0032",
+    "headword": "antaa hanaa",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kaasuttaa, ajaa kovaa, mennä kovaa Heti ku päästiin moottoritielle, mä annoin hanaa.",
+        "examples": [
+          "Annas hanaa, et päästään ohi tosta traktorista!"
+        ],
+        "en_translation": "\"step on it\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0033",
+    "headword": "antaa heittää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mene tiehesi, häivy, ala vetää, antaa vetää Hei sä siellä, antaa heittää vaan pihalle siitä!",
+        "examples": [],
+        "en_translation": "\"Get off!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0034",
+    "headword": "antaa huutia",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "nuhdella, torua Poliisit anto meille huutia, ku pyörässä ei ollu valoja.",
+        "examples": [
+          "Kyllä mä annan huutia niille puhelinmyyjille."
+        ],
+        "en_translation": "rebuke",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0035",
+    "headword": "antaa kenkää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "erottaa työsuhteesta, potkia pois jostakin, lopettaa seurustelu Sille juopolle annettiin lopulta kenkää.",
+        "examples": [
+          "Valmentaja antaa kenkää, jos ei käy treeneissä. Nii-"
+        ],
+        "en_translation": "dismiss, fire, leave sb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0036",
+    "headword": "antaa kyytiä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ajaa tiehensä, karkottaa; lyödä, antaa selkään, voittaa ylivoimaisesti Nyt pitää mennä tai noi vartijat antaa meille kyytiä.",
+        "examples": [
+          "Suomi anto Ruotsille kyytiä lätkän MM-kisoissa."
+        ],
+        "en_translation": "drive (sb) off; beat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0037",
+    "headword": "antaa liekaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "antaa jollekin vapauksia, mahdollisuuksia Heti ku mä annan sille lapselle vähänkin liekaa, se menee ihan mahottomaks.",
+        "examples": [
+          "Nyt on tässä pelissä niin kova vastustaja, et liekaa ei voi antaa yhtään."
+        ],
+        "en_translation": "allow liberties, give a chance",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0038",
+    "headword": "antaa mennä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huolettomana kehotuksena: siitä vaan, olkoon, antaa palaa \"Otetaanko vielä yhet?",
+        "examples": [
+          "- Antaa mennä!\" \"Joko mä painan ? - Anna mennä!\""
+        ],
+        "en_translation": "\"Go ahead!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0039",
+    "headword": "antaa olla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ärtyneenä kehotuksena: riittää, lopeta jo, älä tee mitään Antaa olla, mua ottaa päähän koko touhu. \"Ymmärrätkö sä?",
+        "examples": [
+          "- Joo joo, anna olla jo!\""
+        ],
+        "en_translation": "\"Leave it!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0040",
+    "headword": "antaa palaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huolettomana, riehakkaana kehotuksena: siitä vaan, antaa mennä \"Tuleeks sielt ketään ?",
+        "examples": [
+          "- Ei tuu, antaa palaa vaan!\" Anna palaa, äläkä mieti turhia!"
+        ],
+        "en_translation": "\"Go ahead\"!",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0041",
+    "headword": "antaa palttua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla välittämättä jostakin Älä välitä sen jätkän jutuista, anna palttua vaan.",
+        "examples": [
+          "Mä annoin palttua koko jutulle,"
+        ],
+        "en_translation": "to not care",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 31
+  },
+  {
+    "id": "a_0042",
+    "headword": "antaa pitkät",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla välittämättä jostakin, suuttua, haistattaa pitkät T ll ij ll ä vaan pitkät kaikille,",
+        "examples": [],
+        "en_translation": "to not care",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0043",
+    "headword": "antaa piupaut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla välittämättä jostakin Isä aina vaan huutaa ja mun mielipiteille se antaa piupaut.",
+        "examples": [
+          "Tänään mä lepään ja annan piupaut kaikille kotihommille."
+        ],
+        "en_translation": "to not care",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0044",
+    "headword": "antaa soittaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huolettomana, riehakkaana kehotuksena: siitä vaan, antaa palaa Antaa soittaa vaan, tie on tyhjä!",
+        "examples": [],
+        "en_translation": "\"Go ahead!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0045",
+    "headword": "antaa tulla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "uhmakkaana kehotuksena, kun toinen haluaa tehdä tai sanoa jotakin: siitä vaan, voit toimia, olen valmis vastaamaan \"Haluuks sä turpaas ?",
+        "examples": [
+          "- Antaa tulla vaan! \" \"Mulla olis sulle yks juttu. -No, anna tulla!\""
+        ],
+        "en_translation": "(defiantly) \"Come on!\"; \"Yes?\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0046",
+    "headword": "antaa vetää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mene tiehesi, häivy, ala vetää, antaa heittää Antaa vetää niin kuin olis jo!",
+        "examples": [],
+        "en_translation": "\"Get off!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0047",
+    "headword": "aparaatti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "laite, koje, vehje Tää on aika hieno aparaatti, tää uus videokamera.",
+        "examples": [],
+        "en_translation": "machine",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0048",
+    "headword": "apinoida",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "matkia, jäljitellä Villen pikkuveli aina apinoi sitä.",
+        "examples": [
+          "Onks sitä pakko apinoida, jos joku tekee tyhmyyksiä?"
+        ],
+        "en_translation": "imitate",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0049",
+    "headword": "apostolinkyydillä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jalan, jalkapatikassa, kävellen Ei sinne oo tietä, pitää mennä apostolinkyydillä.",
+        "examples": [],
+        "en_translation": "on foot",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0050",
+    "headword": "apro",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "approbatur: ylioppilaskokeen alin hyväksytty arvosana; perusopinnot yliopistossa Niina pelkää, että se saa ruotsista apron.",
+        "examples": [
+          "Mä oon tehny kasvatustieteiden apron avoimessa yliopistossa,"
+        ],
+        "en_translation": "lowest basic studies at university",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0051",
+    "headword": "apukuski",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kuljettajan vieressä istuva matkustaja, hanttimies Apukuskin puolella oli iso lommo.",
+        "examples": [
+          "Turvaistuimen voi panna taakse tai sit eteen apukuskin paikalle,"
+        ],
+        "en_translation": "person sitting next to the driver",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0052",
+    "headword": "armoton",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vahvistussana: mahtava, huikea; hirveä, kauhea Bileissä oli armoton meininki.",
+        "examples": [
+          "Jätkällä kävi armottoman hyvä tuuri. Mua väsytti aamulla ihan armottomasti. Villellä oli armoton krapula."
+        ],
+        "en_translation": "intensifying word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0053",
+    "headword": "arska",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "aurinko Paistaaks siel arska ?",
+        "examples": [
+          "Maattiin rannalla ja otettiin arskaa."
+        ],
+        "en_translation": "sun",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0054",
+    "headword": "arvata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "uskaltaa, tohtia Arvaako sitä lähtee mihinkään, ku on tommonen ilma.",
+        "examples": [
+          "Se oli niin vihasen näkönen, et mä en arvannu kysyä mitään,"
+        ],
+        "en_translation": "bother, dare",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0055",
+    "headword": "aseet",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ruokailuvälineet, aterimet, syömäaseet Onks täällä aseet missä?",
+        "examples": [
+          "Vähän hankala syödä, ku ei oo aseita,"
+        ],
+        "en_translation": "cutlery",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0056",
+    "headword": "asetukset",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tietokoneohjelmaan asetetut tiedot Miten nää asetukset saa muutetuksi?",
+        "examples": [
+          "Älä koske niihin asetuksiin!"
+        ],
+        "en_translation": "default settings",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0057",
+    "headword": "asevelihinta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "halpa hinta, sopuhinta, varsinkin tuttavien kesken Sata euroo, ja se on asevelihinta.",
+        "examples": [
+          "Mä sain sen auton asevelihintaan."
+        ],
+        "en_translation": "low price",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 32
+  },
+  {
+    "id": "a_0058",
+    "headword": "asfaltti-ihottuma",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihovamma, joka syntyy tielle kaatumisesta Onneks ei tullu ku vähän asfaltti- ,",
+        "examples": [],
+        "en_translation": "falling on asphalt",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0059",
+    "headword": "aski",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "rasia, laatikko, pakkaus Paljon tupakka-aski maksaa nykyään ?",
+        "examples": [
+          "Ne karkit on semmosessa punasessa askissa,"
+        ],
+        "en_translation": "packet, pack",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0060",
+    "headword": "assa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(rautatie)asema Assalla on paljon epämäärästä porukkaa.",
+        "examples": [],
+        "en_translation": "station",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0061",
+    "headword": "assari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "assistentti yliopistossa Sit ku valmistuu, voi jäädä yliopistolle assariks.",
+        "examples": [],
+        "en_translation": "assistent (at university)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0062",
+    "headword": "astua korkin päälle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla (vähän) humalassa Oot tainnu vähän astua korkin päälle.",
+        "examples": [
+          "Sit siihen tuli joku korkin päälle astunu äijä selittämään."
+        ],
+        "en_translation": "be (slightly) drunk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0063",
+    "headword": "atomeiksi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hajalle, rikki, osiksi Villen lasi putos lattialle ja meni ihan atomeiks.",
+        "examples": [
+          "Se kivi räjäytettiin atomeiks. Toi moottori pitää purkaa atomeiks."
+        ],
+        "en_translation": "broken to pieces",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0064",
+    "headword": "auki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "rahaton, varaton; velkaa Palkka tulee vasta viikon päästä, ja mä y maksaa sen kympin, minkä sä oot auki mulle ?",
+        "examples": [
+          "Niina jäi mulle kakskymppiä auki, kun me oltiin baarissa."
+        ],
+        "en_translation": "without money; owe money",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0065",
+    "headword": "aukoa päätään",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "puhua paljon, ärsyttää, valittaa, soittaa suuta Älä auo päätäs mulle!",
+        "examples": [
+          "Aina toi jätkä aukoo päätään joka paikassa. Naapurin äijä tuli aukomaan päätään, että me soitetaan stereoita liian lujaa,"
+        ],
+        "en_translation": "complain, talk arrogantly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0066",
+    "headword": "aussi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "australialainen Aussit on hyviä uimaan.",
+        "examples": [],
+        "en_translation": "Australian",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0067",
+    "headword": "aut",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pois muodista, vanha juttu Etsä tajuu, sähän oot ihan aut!",
+        "examples": [
+          "Se juttu on jo aut."
+        ],
+        "en_translation": "outdated",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0068",
+    "headword": "autuaasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tahattomasti, pahaa-aavistamatta Mä olin unohtanu autuaasti koko asian.",
+        "examples": [
+          "Me nukuttiin autuaasti pommiin,"
+        ],
+        "en_translation": "unintentionally, unsuspectingly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 33
+  },
+  {
+    "id": "a_0069",
+    "headword": "akorasia",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huonomaineinen, helposti sukupuoliyhdyntään antautuva nainen, huora Varo tota eukkoo, siilon vähän seilailen jakorasian maine.",
+        "examples": [
+          "Lissustakin on tullu oikee yleinen jakorasia."
+        ],
+        "en_translation": "promiscuous female",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 97
+  },
+  {
+    "id": "a_0070",
+    "headword": "aksaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "varsinkin satamisen tai auringonpaisteen yms. säätilan vähyyteen, runsauteen tai riittävyyteen liitty västi Ei se vaan jaksa vieläkään sataa.",
+        "examples": [
+          "Kyllä on jaksanu sataa hirveesti lunta tänä talvena! Johan vaan jaksaa pitää tätä hellettä!"
+        ],
+        "en_translation": "cused to talk about rain, snow or sunshine>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 97
+  },
+  {
+    "id": "a_0071",
+    "headword": "aksella",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmisen terveydentilasta, voinnista: voida Mitenkäs se potilas täällä jakselee?",
+        "examples": [
+          "Onhan tässä nyt jotenkuten jakseltu. Mites muuten isoäitis jakselee?"
+        ],
+        "en_translation": "feel or be (well, all right, etc.)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 97
+  },
+  {
+    "id": "a_0072",
+    "headword": "alis, jalk(k)is",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jalkapallo urheilulajina Lähetääs pelaan jalista koulun kentälle!",
+        "examples": [
+          "Tajuutsä jätkä vähääkään jalkkiksen säännöistä! Mä oon kyllästyny koko jalkikseen."
+        ],
+        "en_translation": "football, soccer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 97
+  },
+  {
+    "id": "a_0073",
+    "headword": "alka vipattaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mieliteosta johonkin haluttuun, houkuttelevaan: tehdä mieli Jätkillä alko jo iltapäivälläjalka vipattaa baarin puolel siin?",
+        "examples": [],
+        "en_translation": "to fancy, feel like sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 98
+  },
+  {
+    "id": "a_0074",
+    "headword": "aivoon, ottaa päähän",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mikäs sua nyt taas mättää, kun naama on happamana?",
+        "examples": [
+          "En mä tajuu, mikä tota äijää taas mättää,"
+        ],
+        "en_translation": "annoy, be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 237
+  },
+  {
+    "id": "a_0075",
+    "headword": "atti kuhmu, kyhmy, muhkura",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Peeveli, ku löin pään ovenpieleen, nous oikein patti.",
+        "examples": [
+          "Hyttyset puri niin et joka paikka oli täys patteja. Oljypohja meni lommolle, ku mä ajoin johki pattiin,"
+        ],
+        "en_translation": "swelling, bump",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 285
+  },
+  {
+    "id": "a_0076",
+    "headword": "atu 1",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(vanha) mies, ukko, äijä Taasko toi naapurin patu rähjäs?",
+        "examples": [
+          "Jotkut vanhat patut tulijutteleen mulle ja Niinalle,"
+        ],
+        "en_translation": "(old) man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 285
+  },
+  {
+    "id": "a_0077",
+    "headword": "aukku 1 räjähde, räjähdyspanos, ammus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ostetaan vähän uudenvuoden paukkuja.",
+        "examples": [
+          "Ne räjäytti tuolla työmaalla ison paukun. Onks sulia pienoiskiväärin paukkuja? [an explosive, bullet] 2 viinaryyppy,"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 285
+  },
+  {
+    "id": "a_0078",
+    "headword": "akkiin(sa) tappion kärsimisestä, häviämisestä: köniin(sä), sel- käänpä)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ville tais saada pahasti takkiinsa niissä kaupoissa.",
+        "examples": [
+          "Me otettiin siinä matsissa takkiin 6-0, saakeli! Älä nyt käy siinä suutas soitaan tai tulee takkiin!"
+        ],
+        "en_translation": "beaten, defeated",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 417
+  },
+  {
+    "id": "a_0079",
+    "headword": "akki tyhjä(nä) väsyksissä, lopen uupunut, kuitti (2)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Perjantaina sitä on aina takki tyhjänä, et kun alkas jo viikonloppu.",
+        "examples": [
+          "Mä en jaksa enää, mullon ihan takki tyhjä."
+        ],
+        "en_translation": "tired, exhausted",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 417
+  },
+  {
+    "id": "a_0080",
+    "headword": "akkuilla sujua huonosti, kanger- rella",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ekaks tää jono veti hyvin, mut nyt se on ruvennu takkuilemaan.",
+        "examples": [
+          "Mulla jotenkin takkuili se lukeminen, en mä jaksanu keskittyä yhtään,"
+        ],
+        "en_translation": "go slowly, limp along",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 417
+  },
+  {
+    "id": "a_0081",
+    "headword": "akkuinen huonosti sujuva, kan- gerteleva",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää työnteko on tänään ollu jotenkin kauheen takkusta.",
+        "examples": [
+          "Ne lentoyhteydet on tosi takkuset"
+        ],
+        "en_translation": "inefficient, slow, stuck",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 418
+  },
+  {
+    "id": "a_0082",
+    "headword": "apsi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "siiman peruke; puhelinkaapeli, -piuha Siinä pitkässäsiimassa on semmoset tapsit, mihin ne koukut pannaan.",
+        "examples": [
+          "Ei se kaivinkonekuski älynny, et siinoli tapsi,"
+        ],
+        "en_translation": "snell; telephone cable",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 419
+  },
+  {
+    "id": "a_0083",
+    "headword": "arakka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "polkupyörän tavarateline Anna mä tuun sun tarakalle.",
+        "examples": [
+          "Laukku putos alamäessä tarakalta."
+        ],
+        "en_translation": "carrier (of a bicycle)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 419
+  },
+  {
+    "id": "a_0084",
+    "headword": "arjouksessa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "myytävänä alennetulla hinnalla, tarjoushintaan, tarjousmyynnissä Mä ostin porsaankyljyksiä, ku ne oli tarjouksessa.",
+        "examples": [
+          "Mitä teillä on tänään tarjouksessa ?"
+        ],
+        "en_translation": "on special offer, at a bargain price",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 419
+  },
+  {
+    "id": "a_0085",
+    "headword": "artte-",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tarvita-ve rbin vartalo tarvitse- Ei sulia kuitenkaan oo mitään semmosta, mitä mä tartten.",
+        "examples": [
+          "Tartteks sä apua? Ei tartte sit sanoo mitään. Mä tarttisin jotain kakskyt euroa. Mä voin tulla, jos tarttetaan. Ei sitä ennenkään mitään opintotukia tarttettu."
+        ],
+        "en_translation": "to need",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 419
+  },
+  {
+    "id": "a_0086",
+    "headword": "arvi(i)-",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tarvita-we rbin vartalo tarvitse- Mä tarviin sitä pyörää huomenna.",
+        "examples": [
+          "Soita, jos tarviit vielä jotain. Kyllä sä tarvit pipoo, siellon aika kylmä. Hyvä on, ei tarvii sitten tulla. Se jätkä tarvis oikein kunnolla turpaan,"
+        ],
+        "en_translation": "to need",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 419
+  },
+  {
+    "id": "a_0087",
+    "headword": "avio- tai avomies; isä",
+    "homonym_index": 3,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Taas se ukko karkas toisten kanssa kaljalle.",
+        "examples": [
+          "Samanlaisia toheloja noi kaikkien ukot näköjään on! Mä sain meijän ukolta kakskymppiä elokuviin,"
+        ],
+        "en_translation": "husband; father",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "a",
+    "source_page": 458
+  }
+]

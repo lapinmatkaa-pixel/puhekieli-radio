@@ -1,0 +1,1171 @@
+[
+  {
+    "id": "ä_0001",
+    "headword": "äs s",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "g j , S lejfas oli hyvä käsis.",
+        "examples": [
+          "Tietsä, kuka tän käsiksen on kirjottanu ?"
+        ],
+        "en_translation": "manuscript",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 167
+  },
+  {
+    "id": "ä_0002",
+    "headword": "äveltää keksiä omasta päästään, sepittää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "En usko, sä taisit säveltää koko jutun.",
+        "examples": [
+          "En mä oikein tajunnu sitä kysymystä, mut kyl mä siihen jotain sävelsin,"
+        ],
+        "en_translation": "fabricate, concoct, make up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 413
+  },
+  {
+    "id": "ä_0003",
+    "headword": "äväri",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "voimakkaan tunteen, mielihyvän tms. aiheuttama väristys, puistatus; innostus, mielihyvä, tyydytys Sil kundil on semmonen katse, et kaikki naiset saa sävärin.",
+        "examples": [
+          "Heposta saa ihan mielettömät sävärit. Kai niille lintubongareille tulee jotain säväreitä siitä hommasta. Se oli ihan paska leffa, ei mitään säväreitä."
+        ],
+        "en_translation": "thrill, shiver of pleasure, kicks",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 413
+  },
+  {
+    "id": "ä_0004",
+    "headword": "äätää",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "sählätä, touhuta; järjestellä Tuu jo, mitä sä oikein säädät siellä?",
+        "examples": [
+          "Ville taas sääti koko illan jotain myyntijuttuja. Siinä muuttohommassa pitää kauheesti säätää. Pitäs kait vähän säätää lukkaria, et ehtii tehä nää kaikki hommat,"
+        ],
+        "en_translation": "to bungle; to organize, arrange",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 413
+  },
+  {
+    "id": "ä_0005",
+    "headword": "älytön",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se kämppä oli ihan tautinen.",
+        "examples": [
+          "Siellä diskossa oli tautinen meteli. Mua alko väsyttää ihan tautisesti. Noi taulutelkkarit maksaa tautisesti."
+        ],
+        "en_translation": "awful; a lot of, very big",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 421
+  },
+  {
+    "id": "ä_0006",
+    "headword": "ällei, tältei tällä ei, tältä ei, tälle ei",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tällei oo mitään tekoo näissä hommissa.",
+        "examples": [
+          "Tältei saa sit ottaa noita alaoksia pois. Tällei saa antaa vettä kun kerran pari viikossa, tää kukka kuolee muuten,"
+        ],
+        "en_translation": "this...not",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 451
+  },
+  {
+    "id": "ä_0007",
+    "headword": "älli 1 isku, lyönti, laaki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Iskä oli saanu kovan tällin lonkkaansa siinä kolarissa.",
+        "examples": [
+          "Mä annoin sille tyypille aika tällin päin naamaa. Vastustaja iski jo alussa aika kovia tällejä. Mä putosin siitä tällistä kanveesiin, [hit, punch, stroke, blow] 2 järkytys, järkyttävä uuti-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 451
+  },
+  {
+    "id": "ä_0008",
+    "headword": "ällit sovittu tapaaminen, frefftt, tärskyt (2), tärät",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sovitaan tällit ässälle kaheksaks.",
+        "examples": [
+          "Mullon illalla tällit Maken kaa."
+        ],
+        "en_translation": "meeting, date",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 451
+  },
+  {
+    "id": "ä_0009",
+    "headword": "ällon, tälton tällä on, tältä on, täl- le on",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tällon paksut juuret tällä kasvilla.",
+        "examples": [
+          "Tälton latva katkastu, varmaan pikkupojat. Tällon joku antanu selvästi liikaa vettä, et tää on tukehtunu koko kasvi,"
+        ],
+        "en_translation": "this",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 451
+  },
+  {
+    "id": "ä_0010",
+    "headword": "älläinen tällainen, tämmöinen Mä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ostin tälläsen kätevän sipulisilppurin.",
+        "examples": [
+          "Ei tälläsellä vekottimella mitään tee."
+        ],
+        "en_translation": "this kind of, like this",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 451
+  },
+  {
+    "id": "ä_0011",
+    "headword": "ällätä 1 panna, asettaa, asettua jo- honkin paikkaan, tilaan tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mihis reen! [put, set] 2 koristautua, kau-",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 452
+  },
+  {
+    "id": "ä_0012",
+    "headword": "äti 1 lapsille puhuttaessa: aikuinen nainen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tulehan Pekka sanomaan tädille päivää.",
+        "examples": [
+          "Äiti, tolia tädillä on jänskä hattu. Mennääs kattomaan, jos naapurin täti ois kotona. [woman] 2"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 453
+  },
+  {
+    "id": "ä_0013",
+    "headword": "älli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Heittääks sulia vähän vintistä?",
+        "examples": [
+          "Tolia tyylillä vippaa vintistä aika pahasti,"
+        ],
+        "en_translation": "head, brain, intellect",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 486
+  },
+  {
+    "id": "ä_0014",
+    "headword": "ähky täysinäinen, turvottava olo liiasta syömisestä tai juomisesta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "En kyllä ota enää lisää, tuli ähky.",
+        "examples": [
+          "Mulla on ähky olo tosta karkin syömisestä. Tuliks sulle ähky siitä täytekakusta?"
+        ],
+        "en_translation": "bloated, full of food",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 503
+  },
+  {
+    "id": "ä_0015",
+    "headword": "ählämi",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "varsinkin Lähi-idän muhamettilaisista, arabeista tms.: rättipää Kaiken maailman ählämit ne tunkee tänne Suomeen.",
+        "examples": [
+          "Joku ählämi tuli ovelle kauppaamaan taulujaan, Ei sen ählämin puheista saanu mitään tolkkua."
+        ],
+        "en_translation": "Arab, Muslim",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 503
+  },
+  {
+    "id": "ä_0016",
+    "headword": "ähäkutti vahingoniloa, ilkkumista, kademieltä tms. tarkoittavissa huudahduksissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ähäkutti, meilläpäs onkin jätskit!",
+        "examples": [
+          "Ehinpäs ähäkutti ennen sua! Pänniikö ähäkutti, kun et saanukaan sitä mun virkaa!"
+        ],
+        "en_translation": "<expression of malicious pleasure:»",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 503
+  },
+  {
+    "id": "ä_0017",
+    "headword": "äijä 1",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vanha mies, ukko (1) Vaari alkaa olla jo vanha äijä.",
+        "examples": [
+          "Ei ä"
+        ],
+        "en_translation": "old man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 503
+  },
+  {
+    "id": "ä_0018",
+    "headword": "äijänkäppyrä, -käppänä",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vanha tai varttunut mies, ukko (1), ukko (2) Vaaristakin on tullu sellanen äijänkäppyrä.",
+        "examples": [
+          "Mitähän toikin äijänkäppänä noista roskiksista ett ii? Töihin siitä äijänkäppänät!"
+        ],
+        "en_translation": "old man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 503
+  },
+  {
+    "id": "ä_0019",
+    "headword": "äikkä äidinkieli (oppiaineena)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se uus äikän ope on musta ihan niuho.",
+        "examples": [
+          "Mä tykkään äikästä. Onks meillä taas huomenna äikkää?"
+        ],
+        "en_translation": "Finnish and Literature (as subject)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 503
+  },
+  {
+    "id": "ä_0020",
+    "headword": "ä i m ä hämmästynyt, hölmistynyt, ällistynyt, änkkä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Iskä meni ihan äimäks, kun poliisit raksi kilvet sen autosta.",
+        "examples": [
+          "Mä olin aluks ihan äimänä siitä uutisesta,"
+        ],
+        "en_translation": "amazed, hölmistyneenä, ällistyneenä, älli källä, änkkänä Se tyyppi katteli meitä ihan äimän käkenä. Koko porukka seuras äimän käkenä sen taikurin temppuja, [amazed, astonished",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0021",
+    "headword": "äippä, äiskä äiti, mutsi, mude, mursa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No annas kun äippä vähän auttaa!",
+        "examples": [
+          "Iskä ja äippä lähti elokuviin. Onks teijän äiskä kotona? Mä annan tän äiskälle joululahjaks."
+        ],
+        "en_translation": "mother, mum",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0022",
+    "headword": "äkkiväärä 1 äärimmäisyyssuun- taan kuuluva tai tällaista suuntaa kannattava",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ainaskaan sitä äkkiväärää kommunistia mä en äänestä! [of the radical wing] 2 velmu, ku-",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0023",
+    "headword": "äklö oksettava, etova, yrjöttävä, yököttävä, tympäisevä, ällö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää on ihan äklön makusta safkaa.",
+        "examples": [
+          "Joku ihan äklön näkönen äijä tuli istuun mun vieruspaikalle."
+        ],
+        "en_translation": "disgusting, revolting",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0024",
+    "headword": "äklöttää 1 oksettaa, etoa, yrjöttää (l), yököttää (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mua rupes äklöttämään se silakkalaatikko.",
+        "examples": [
+          "Eiks sua älkötä tää kauhee löyhkä? Kalanmaksaöljy äklöttää. [feel nauseous, feel sick] 2 inhottaa, tun-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0025",
+    "headword": "ä ä ä ä ä vihainen (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Johan tuli pojille äkänen lähtö omenavarkaista.",
+        "examples": [
+          "Lähettiin karkuun muuten aika lailla äkäsellä vauhilla."
+        ],
+        "en_translation": "quick, hurried",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0026",
+    "headword": "äkäiseen, äkäisesti äkkiä, pian, nopeasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ulos sieltä talosta, ja äkäseen!",
+        "examples": [
+          "Johan lähti auto äkäsesti liikkeelle,"
+        ],
+        "en_translation": "now, at once; quickly, fast",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0027",
+    "headword": "äkätä tajuta, älytä, ymmärtää, oi- valtaa, hoksata, huomata, havaita",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mistä sä äkkäsit tulla tänne meitä vastaan ?",
+        "examples": [
+          "En äkänny heti luopua koko hommasta. Kyllähän sen heti äkkäs, että jotain mutsissa oli vialla,"
+        ],
+        "en_translation": "come to think of; understand, realize, notice, observe",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0028",
+    "headword": "älli äly, järki, taju",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Hei, tossa ideassa on älliä!",
+        "examples": [
+          "Eikö sulia oo ees sen vertaa älliä, että pysyisit pois täältä, saamari! Ei oo mitään älliä rakentaa saunaa ihan vesirajaan. Onkohan tolta kaverilta karannu älli päästä?"
+        ],
+        "en_translation": "sense, point; wits, intellect",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0029",
+    "headword": "ällikällä hämmästyneenä, hölmis- tyneenä, ällistyneenä, äimänä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Lapset katteli sen taikurin touhuja ihan ällikällä.",
+        "examples": [
+          "Mä menin ihan aluks ällikälle siitä uutisesta."
+        ],
+        "en_translation": "amazed, astonished",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 504
+  },
+  {
+    "id": "ä_0030",
+    "headword": "ällä ylioppilaskirjoitusten tms. ar- vosana: laudatur",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä sain matikasy j Matikka nous kumusta ällään.",
+        "examples": [
+          "Ei monikaan oo saanu suomen gradusta ällää,"
+        ],
+        "en_translation": "highest grade in high school final exams",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0031",
+    "headword": "ällö oksettava, etova, yrjöttävä, yö- köttävä, tympäisevä, äklö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuli ihan ällö oo siitä jätskistä.",
+        "examples": [
+          "Se uus kundi on ihan ällö tyyppi."
+        ],
+        "en_translation": "disgusting, revolting",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0032",
+    "headword": "älppäri, älppy LP-levy, pitkäsoit- tolevy",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä heitin mun vanhat älppärit roskikseen.",
+        "examples": [
+          "Sen bändin uus älppy on ihan jees."
+        ],
+        "en_translation": "LP, (vinyl) record, album",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0033",
+    "headword": "ältsin, ältsyn vahvistavana sana- na: erittäin, oikein, kovin, ärtsyn",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Koulussa oli ältsyn hyvää safkaa.",
+        "examples": [
+          "Oli ältsin nastat bileet,"
+        ],
+        "en_translation": "very",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0034",
+    "headword": "älykääpiö",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "typerys, tyhmyri, idiootti, hölmö, kaheli, hullu, älypää (2) Ei se helkutin älykääpiö tajua mitään!",
+        "examples": [
+          "Kuka hiivatin älykääpiö on vieny mun polkupyörän ? Senkin älykääpiö!"
+        ],
+        "en_translation": "idiot, moron",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0035",
+    "headword": "älynvälä(hd)ys äkkinäinen type- rä oivallus tai teko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei ton hullun älynvälähyksiä kannata ottaa tosissaan.",
+        "examples": [
+          "On toikin älynväläys kastella kukkia kaatosateessa! Mikä ihmeen älynväläys tää viritelmä on kellarin ovessa? On siinäkin älynväläys pistää kaljapulloja pakastimeeni"
+        ],
+        "en_translation": "unexpected stupid idea or act",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0036",
+    "headword": "älypää 1 älykäs ihminen, älykkö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pate on meijän luokan älypää.",
+        "examples": [
+          "Meidän iskä on aika älypää ratkomaan sanaristikoita. Ei mun kanpelaamaan sakkia, [intelligent person] 2 haukkumasana: hullu,"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0037",
+    "headword": "älyttää petkuttaa, jujuttaa, juksata, narrata, jallittaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Yritetääs vähän älyttää noita likkoja!",
+        "examples": [
+          "Se saakelin autokauppias älytti mua taas pahan kerran!"
+        ],
+        "en_translation": "to cheat, con, gyp",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0038",
+    "headword": "älyttömästi paljon, kovasti, tavat- tomasti, suunnattomasti, mahdot- tomasti, mielettömästi, valtavasti, hirveästi, kamalasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt pännii älyttömästi se viimeöinen tohelointi!",
+        "examples": [
+          "Taas sataa ihan älyttömästi. Siellä oli älyttömästi porukkaa. Kaloja tuli vallan älyttömästi."
+        ],
+        "en_translation": "enormously, very much, a lot; hard",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0039",
+    "headword": "älytön kova, tavaton, suunnaton, mahdoton, mieletön, valtava, hir- veä, kamala",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Toihan on ihan älytön idea.",
+        "examples": [
+          "Mulla on aivan älytön nälkä. En mä jaksa kuunnella noita sun älyttömiä juttujas. En oo väittäny koskaan mitään noin älytöntä. Siellä oli älytön määrä porukkaa. Tässä ruokapaikassa saa älyttömän isoja annoksia. Onpa älytöntä meininkiä! Onks nää housut susta älyttömän näköset?"
+        ],
+        "en_translation": "impossible; ridiculous, absurd; very big, very hard; awful, terrible",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 505
+  },
+  {
+    "id": "ä_0040",
+    "headword": "älä (nyt) ihmettelyä, kummaste- lua, kauhistelua, yllättymistä tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ton.",
+        "examples": [
+          "-Älä. Mun faija kuoli eilen. -Älä nyt?\""
+        ],
+        "en_translation": "\"Oh, really?\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0041",
+    "headword": "älähän nyt harkintaa, maltillisuut- ta ilmaisevana kehotuksena",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älähän nyt, kyllä tästä selvitään!",
+        "examples": [
+          "Älähän nyt, kun mä mietin, missä se vois olla."
+        ],
+        "en_translation": "<a request of consideration^ älä muuta viserrä älä muuta sano, niin minustakin, sinäpä sen sanoit \"Oli taas ihan hirvee päivä töissä! - Älä muuta viserrä!\" [\"You bet!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0042",
+    "headword": "ä l ä m ö l ö rähinä, meteli, metakka, mekkala, haloo (3)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siskos nosti taas hirveen älämölön, että sen tavaroihin oli koskettu.",
+        "examples": [
+          "Pienestä asiasta nous kauhee älämölö."
+        ],
+        "en_translation": "fuss, hullabaloo, uproar",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0043",
+    "headword": "älä viitti 1 toisen jatkuvaa harmil- lista tai ärsyttävää käyttäytymistä ilmaiseva kehotus: lopeta, anna olla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä viitti, mä en jaksa enää!",
+        "examples": [
+          "Miks sä utelet mun menemisiä, älä viitti! [\"Stop it!\"] 2 toteamuksena"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0044",
+    "headword": "ämmä 1",
+    "homonym_index": 1,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vanha nainen, akka (1) Mun anoppi on jo vanha ämmä.",
+        "examples": [
+          "Ei se ämmä kuulekaan enää mitään, [elderly woman] 2"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0045",
+    "headword": "ämmä ylioppilaskirjoitusten tms. arvosana: magna cum laude approbatur",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Meikä se kirjotti matikasta ämmän.",
+        "examples": [
+          "Ei mun gradusta herunu ämmää parempaa,"
+        ],
+        "en_translation": "high/ medium grade in high school final exams",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0046",
+    "headword": "ämyri kaiutin, kajari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Noista ämyreistä lähtee tosi makeet bassot.",
+        "examples": [
+          "Mä vaihoin autoon uuet ämyrit."
+        ],
+        "en_translation": "loudspeaker",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0047",
+    "headword": "ängetä tunkea, tupata, tunkeutua, tuppautua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitä sä meijän pöytään yrität änkee, häivy!",
+        "examples": [
+          "Se ukko änkes mun viereen istumaan. Kersat on aina änkeemässä mukaan. Me ängettiin villaa niihin hirrenrakoihin."
+        ],
+        "en_translation": "push one's way in, inflict oneself",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0048",
+    "headword": "ä n k k ä 1 hämmästynyt, hölmisty- nyt, ällistynyt, äimä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä menin ihan änkäks, kun kuulin sen uutisen.",
+        "examples": [
+          "Jätkät vaan katteli ihan änkkänä, kun me ruvettiin heitteleen kuteita veks."
+        ],
+        "en_translation": "amazed, astonished",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 506
+  },
+  {
+    "id": "ä_0049",
+    "headword": "änkyttää, änkätä inttää, väittää, panna, pistää vastaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä jätkä änkytä, piä turpas kiinni!",
+        "examples": [
+          "Älä aina änkytä vastaan! Faija änkkää aina muutoksia vastaan,"
+        ],
+        "en_translation": "argue, answer back, protest",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0050",
+    "headword": "äreä hyvä, hieno; raju, ärhäkkä, kova",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onpa äreen näkönen ajopeli!",
+        "examples": [
+          "Jo oli saunassa äreet löylyt!"
+        ],
+        "en_translation": "good, hard, tough, hot",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0051",
+    "headword": "ärjy ärhäkkä, äkäinen, vihainen, väkevä, vahva, kova",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Suliahan on ärjyn näkönen prätkä!",
+        "examples": [
+          "Nyt otetaankin sitten oikeen ärjyt löylyt! Tää tuntuu olevan aika ärjy drinkki. Johan on hirveen ärjyä sinappia!"
+        ],
+        "en_translation": "hard, tough, heavy; strong, hot",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0052",
+    "headword": "ärräpää kirosana, kirous",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sanoin sille jätkälle muutamia valikoituja ärräpäitä.",
+        "examples": [
+          "Miten toikin pikkupoika päästelee suustaan tommosia ärräpäitä!"
+        ],
+        "en_translation": "swearword, curse, cuss",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0053",
+    "headword": "ärtsy ärtyisä, vihainen, kireä, kiuk- kuinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Miks sä oot noin ärtsyllä päällä?",
+        "examples": [],
+        "en_translation": "angry; huffy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0054",
+    "headword": "ärtsyn",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vahvistavana sanana: erittäin, kovin, hurjan, ältsin, ältsyn Pena hommas ärtsyn mäkeen Dodge Monacon.",
+        "examples": [
+          "Onpas ärtsyn hyvää safkaa!"
+        ],
+        "en_translation": "very",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0055",
+    "headword": "äsh harmistumista, kyllästymistä tms. ilmaiseva huudahdus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Äsh, ohi meni!",
+        "examples": [
+          "Äsh, kun oli typerä leffa! boredom>]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0056",
+    "headword": "äskön äsken, hetki sitten",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Käviks se Mara äskön täällä?",
+        "examples": [
+          "Vielä äskön sä olit eri mieltä,"
+        ],
+        "en_translation": "just, only just now, a moment ago",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0057",
+    "headword": "ässä 1 tenniksessä yms.: läpisyöt- tö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nieminen iski kaks ässää peräkkäin.",
+        "examples": [
+          "Ei tullu eka pelissä yhtään ässää, [ace serve] 2 pelaajista tms.:"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0058",
+    "headword": "ässä hihassa merkityksellinen, ratkaiseva seikka hallussa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kyllä mulla on vielä ässä hihassa.",
+        "examples": [
+          "Taitaa se vielä vetää ässän hihastaan."
+        ],
+        "en_translation": "\"ace up the sleeve\", \"ace in the hole\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0059",
+    "headword": "ä ä k harmia tai yllätystä ilmaiseva huudahdus: ai (1), kääk",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ääk, taas mä löin sormeeni!",
+        "examples": [
+          "Ääk, mikä iljettävä käärme!"
+        ],
+        "en_translation": "<expression of annoyance or surprise>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0060",
+    "headword": "ääliö hullu, idiootti, toope, pölkky- pää, nuija, tolvana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Painu hittoon, senkin ääliö!",
+        "examples": [
+          "Kaiken maailman ääliöitä tänne tuppaantuukin! Senkin ääliö! Voi mua ääliötä, kun menin taas mokaamaan!"
+        ],
+        "en_translation": "idiot; stupid",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  },
+  {
+    "id": "ä_0061",
+    "headword": "ääliömäinen hullu, tyhmä, typerä, idioottimainen, järjetön",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sillä jätkällä on ihan ääliömäiset puheet.",
+        "examples": [
+          "Musta toi on ihan ääliömäinen idea. Toi on ihan ääliömäistä touhua!"
+        ],
+        "en_translation": "stupid, idiotic",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "ä",
+    "source_page": 507
+  }
+]

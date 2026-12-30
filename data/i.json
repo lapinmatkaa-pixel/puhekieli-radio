@@ -1,0 +1,1623 @@
+[
+  {
+    "id": "i_0001",
+    "headword": "I . idis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "idea, aate, ajatus, oivallus, päähänpisto Oli tosi hyvä idis ottaa kalavehkeet mukaan.",
+        "examples": [
+          "Oiskohan siinä idistä lähtee illalla vähän bailaileen ? Minkä ihmeen idiksen sä oot saanu päähäs?"
+        ],
+        "en_translation": "idea",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0002",
+    "headword": "ihan(ko) totta, ihanks totta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "yllättymisen, hämmästymisen, kauhistumisen yms. toteamus: todellako, niinkö \"Hei, sullon paita väärinpäin.",
+        "examples": [
+          "- Ihanko totta ? \" \"Mun veljellä on syöpä. - Ihan totta?\" \"Jippii, mä pääsin sittenkin tentistä läpi. - Ihanks totta ? \""
+        ],
+        "en_translation": "\"Really?\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0003",
+    "headword": "ihan kiva 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "myönnyttelevä toteamus: oikein hauska, hyvä, mukava, miellyttävä, mieluisa Ihan kiva toi esitys!",
+        "examples": [
+          "Ihan kiva, et pääsit tulemaan. Ihan kiva nähä taas pitkästä aikaa,"
+        ],
+        "en_translation": "good, nice",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0004",
+    "headword": "ihan sama",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "samantekevää, yhdentekevää, se ja sama, sama se Se on mulle ihan sama, mitä sä meinaat. \"Otaks sä appelsiinivai omei namehua ?",
+        "examples": [
+          "- Ihan sama. \""
+        ],
+        "en_translation": "makes no difference",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0005",
+    "headword": "ihan totta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "aivan niin, juuri niin, todella, todellakin, todellakaan Ihan totta, se on just niin kun mä sanoin.",
+        "examples": [
+          "Ihan totta mä pääsin lukioon. Sua ei ihan totta oteta mukaan!"
+        ],
+        "en_translation": "really, \"I mean it\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0006",
+    "headword": "ihme 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "taipumaton adjektiivi: ihmeellinen, kummallinen, kumma Tivolissa oli kaikenlaisia ihme vekottimia.",
+        "examples": [
+          "Pena selvis siitä kolarista hengissä jollakin ihme tuurilla. Ei sitä ihme tyyppiä kukaan tajuu."
+        ],
+        "en_translation": "strange",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0007",
+    "headword": "ihmeen kaupalla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmeellisellä tavalla, keinolla, ihmeen avulla, ihmeellisesti Me selvittiin siitä tulipalosta ihan ihmeen kaupalla.",
+        "examples": [
+          "Millä ihmeen kaupalla sä sait sen jutun selville? Arska oli keplotellu jollain ihmeen kaupalla firman rahoja omalle tililleen,"
+        ],
+        "en_translation": "as by a miracle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 89
+  },
+  {
+    "id": "i_0008",
+    "headword": "ihmeessä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "painokas toteamus: hyik h lesi Älä ihmeessä mee tekemään toisille pahaa!",
+        "examples": [],
+        "en_translation": "\"for God's sake\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0009",
+    "headword": "ihmeesti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmeellisen paljon, ihmeellisellä tavalla, ihmeellisesti Onpa ihmeesti sieniä!",
+        "examples": [
+          "Kyllä se lääke vaan ihmeesti autto päänsärkyyn. Sä muistutat ihmeesti isääs. Kylläpä kahvi piristi ihmeesti."
+        ],
+        "en_translation": "surprisingly much, a lot",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0010",
+    "headword": "ihmisiksi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kunnon ihmisten tavoin, kunnollisesti, säädyllisesti, siivosti Muista sitten elää ihmisiks siellä kaupungissa!",
+        "examples": [
+          "Pitäis sunkin osata käyttäytyä juhlissa ihmisiks. Koitahan nyt olla ihmisiks!"
+        ],
+        "en_translation": "behave oneself",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0011",
+    "headword": "ihmisten aikaan, aikoihin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "riittävän varhain, ajoissa, säädylliseen aikaan Eihän mekään tossa iässä koskaa ehitty kotiin ihmisten aikaan.",
+        "examples": [
+          "Muista sitten tulla sieltä pikkujouluista ihmisten aikoihin!"
+        ],
+        "en_translation": "not too late",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0012",
+    "headword": "ihmisten ilmoilla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmisten parissa, julkisuudessa Penaa ei oo sitten näkyny se putkareissun jälkeen ihmisten ilmoilla.",
+        "examples": [
+          "Etkö sää uskalla tulla enää ihmisten ilmoille?"
+        ],
+        "en_translation": "in public",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0013",
+    "headword": "iholla, iholle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "iho vasten ihoa, kosketuksessa toiseen, aivan kiinni toisessa, toiseen Se kimuli halus olla koko ajan iholla.",
+        "examples": [
+          "Hei, tuu iholle!"
+        ],
+        "en_translation": "skin on skin",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0014",
+    "headword": "iho umpeen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "suu kiinni, turpa tukkoon Iho umpeen, senkin hullu!",
+        "examples": [
+          "Nyt iho umpeen siinä!"
+        ],
+        "en_translation": "\"Shut up!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0015",
+    "headword": "iik",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pelästymistä tai kauhistumista ilmaiseva huudahdus Iik, mikä toon täältä!",
+        "examples": [],
+        "en_translation": "<exclamation of horror>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0016",
+    "headword": "iisi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "helppo, yksinkertainen, kevyt; rauhallinen, rento Oli ihan iisi juttu koko tentti.",
+        "examples": [
+          "Tää seinän maalaaminen on aika iisiä hommaa. Tollanen hevi on musta ihan liian iisiä. Ota nyt vaan iisisti,"
+        ],
+        "en_translation": "easy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0017",
+    "headword": "ikuna, ikänä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ikinä, koskaan, ikäpäivänä, ikäpäivään En kyllä enää ikuna ota tippaakaan viinaa.",
+        "examples": [
+          "En mä oo ikänä mitään huumeita kokeiltu."
+        ],
+        "en_translation": "(n)ever",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0018",
+    "headword": "ikäpäivänä, ikäpäivään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ikinä, koskaan, ikuna, ikänä En oo kuullu ikäpäivänä koko asiasta.",
+        "examples": [
+          "Äläkä sitten enää ikäpäivänä tuu näille nurkille! En muuten oo ikäpäivään tupakkia polttanu."
+        ],
+        "en_translation": "(n)ever",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0019",
+    "headword": "iliatSUt",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "illanvietto, illanistujaiset Pitää taas tänään lähtee johonkin typeriin illatsuihin.",
+        "examples": [
+          "Meillä oli aika mukavat illatsut, vai mitä?"
+        ],
+        "en_translation": "evening party",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0020",
+    "headword": "ilmaa (jollekin)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmisestä: täysin merkityksetön, mitätön Se tyyppi on mulle pelkkää ilmaa.",
+        "examples": [
+          "Vaimokin on ruvennu kohteeleen mua kun ilmaa vaan."
+        ],
+        "en_translation": "(treat sb like) air",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0021",
+    "headword": "ilmaa (jossakin)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hintojen perusteettomasta korkeudesta Näissä törkyhinnoissa on hurjasti ilmaa.",
+        "examples": [
+          "Tuntuu olevan ilmaa tossa asunnon hinnassa, pitää vähän tinkiä."
+        ],
+        "en_translation": "air (in prices)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0022",
+    "headword": "ilman aikojaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "muuten vain, huvikseen Käy se naapurin pappa välistä täälläkin ihan ilman aikojaan.",
+        "examples": [
+          "Tulinpahan vaan käväsemään ilman aikojani,"
+        ],
+        "en_translation": "just for fun",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 90
+  },
+  {
+    "id": "i_0023",
+    "headword": "ilmat pihalle",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tappamisesta Tolta tyypiltä täytyis pistää ilmat pihalle.",
+        "examples": [
+          "Faija päästi siitä kissasta ilmat pihalle. Tekis mieli laskee susta ilmat pihalle, saakeli soikoon!"
+        ],
+        "en_translation": "<of killing>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0024",
+    "headword": "ilmatteks",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ilmaiseksi, ilman edestä Torilla jaeltiin ilmatteks ruokaa työttömille.",
+        "examples": [
+          "Saitteks te liput ilmatteks? Pääsiks sinne kapakkaan sisään ilmatteks ?"
+        ],
+        "en_translation": "for free",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0025",
+    "headword": "iloliemi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "alkoholijuoma, viina Kuski oli tainnu nautiskella vähän ilolientä.",
+        "examples": [
+          "Iloliemi ei kyllä sovi liikenteeseen. Hakisitko viinakaupasta paripulloo ilolientä?"
+        ],
+        "en_translation": "booze",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0026",
+    "headword": "ilolintu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "naisprostituoitu, huora, ilotyttö Oiskohan täällä ilolintuja tyrkyllä?",
+        "examples": [
+          "Koko yö meni rattosasti yhen ilolinnun kanssa,"
+        ],
+        "en_translation": "prostitute",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0027",
+    "headword": "ilopilleri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "iloinen ja hauska ihminen, joka piristää muita seurallisuudellaan tms.",
+        "examples": [
+          "Toi sun tyttös on varsinainen ilopilleri. Tää tylsä seura kaipais jotain ilopilleriä, vaikka sitä sun viski-enoos."
+        ],
+        "en_translation": "\"bundle of fun\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0028",
+    "headword": "iltis, iltsikka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "iltapäivälehti Osta sitten molemmat iltikset!",
+        "examples": [
+          "Iltsikka juoruaa taas vaikka mistä!"
+        ],
+        "en_translation": "evening paper, (daily) tabloid",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0029",
+    "headword": "ilveellä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "keinolla, konstilla, tavalla Millä ilveellä tän purkin saa auki?",
+        "examples": [
+          "Kyllä se nyt jollakin ilveellä onnistuu."
+        ],
+        "en_translation": "how (on earth); somehow",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0030",
+    "headword": "im",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "j p im im im im ota penis suuhun 'haista paska' Ime munaa, saamarin hintti!",
+        "examples": [],
+        "en_translation": "(vulgar insult); \"Suck my dick!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 91
+  },
+  {
+    "id": "i_0031",
+    "headword": "imuttaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "siirtää verkosta tiedostoja omaan tietokoneeseen, imuroida (1) Niitä kuvia kantsii imuttaa suoraan mun kotisivuilta.",
+        "examples": [
+          "Mä imutin pari biisiä WinMX:llä."
+        ],
+        "en_translation": "to download",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0032",
+    "headword": "in",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "muodissa, muodikas, muotia, ajankohtainen, pinnalla, suosittu Hurriganes on taas in.",
+        "examples": [
+          "Onks golfin pelaaminen susta in ? Ei minihameet oo just nyt in."
+        ],
+        "en_translation": "in (fashion), popular",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0033",
+    "headword": "inan verran",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hyvin, aivan vähän Siirrä sitä sohvaa vielä inan verran oikeelle!",
+        "examples": [
+          "Pistä vaan ihan inan verran lisää suolaa! Ei tää kankkunen oo hellittäny inankaan vertaa."
+        ],
+        "en_translation": "precious little",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0034",
+    "headword": "inha",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "typerä, huono, inhottava Toi kiusaaminen on aika inha juttu.",
+        "examples": [
+          "Toi nyt on tosi inha idis lähtee landelle. En mä kuuntele tollasta inhaa juoruilua,"
+        ],
+        "en_translation": "bad, disgusting",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0035",
+    "headword": "inkkari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "intiaani Tietysti kunnon lännenleffassa on aina inkkareita.",
+        "examples": [
+          "Me näyteltiin kevätjuhlan näytelmässä inkkareita."
+        ],
+        "en_translation": "Native American (Indian)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0036",
+    "headword": "inspis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "inspiraatio, luomisvire, innostus Mistä hitosta faija sai taas inspiksen ruveta remonttiin?",
+        "examples": [
+          "Mä oon tässä oottanu inspistä, että rupeisin kirjottaan gradua."
+        ],
+        "en_translation": "inspiration",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0037",
+    "headword": "inssi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "insinööri Kai tässä pitäis opiskella ittensä vaikka jokskuks inssiks.",
+        "examples": [
+          "Ei se nuori inssi tajuu mistään mitään,"
+        ],
+        "en_translation": "engineer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0038",
+    "headword": "inssi(ajo)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "moottoriajoneuvon kuljettajatutkinnon ajokoe, insinööriajo Aluks vähän jännitti mennä inssiin.",
+        "examples": [
+          "Jani reppas inssiajossa jo kolmannen kerran,"
+        ],
+        "en_translation": "driving test",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0039",
+    "headword": "intoilla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "touhuta jotain tai puhua jostakin (liian) innokkaana, vaahdota, kiihkoilla, innota Mirkku oikeen intoilee niitä siskonsa häitä.",
+        "examples": [
+          "Älä nyt rupee taas saakeli intoileen!"
+        ],
+        "en_translation": "enthuse, get carried away",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0040",
+    "headword": "intti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "sotaväki, armeija, varusmiespalvelu Mun pitäs mennä lokakuussa inttiin.",
+        "examples": [
+          "Ootsäjo käyny intin? Ei musta intissä mitään vikaa oo."
+        ],
+        "en_translation": "army",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0041",
+    "headword": "inva 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "invalidi, vammainen Täällä kävi jotain invoja tai sellasia.",
+        "examples": [
+          "Etupäässä mä kulettelen tällä taksilla invoja ja muita sellasia, niinku vanhuksia,"
+        ],
+        "en_translation": "disabled person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 92
+  },
+  {
+    "id": "i_0042",
+    "headword": "ipana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lapsi, kersa, muksu, mukula; liian nuori aikuisten asioihin Joka aamu pitää kuskata noi ipanat kouluun.",
+        "examples": [
+          "Ipanat autoon ja äkkiä, nyt mentiin! Ulos täältä saakelin ipanat! Noi murkut on vielä ihan ipanoita,"
+        ],
+        "en_translation": "child; too young",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 93
+  },
+  {
+    "id": "i_0043",
+    "headword": "irkkailla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "osallistua IRC-keskuteluohjelmaan Internetissä Me irkkailtiin Pirren kaa netissä koko ilta.",
+        "examples": [],
+        "en_translation": "to chat via IRC",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 93
+  },
+  {
+    "id": "i_0044",
+    "headword": "irkkari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "irtokaramelli, -karkki Otetaas tosta pussilliset irkkareita mukaan leffaan!",
+        "examples": [
+          "Nää mustat irkkarit maistuu ihan salmiakilta."
+        ],
+        "en_translation": "bulk candy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 93
+  },
+  {
+    "id": "i_0045",
+    "headword": "irkki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "IRC-keskusteluohjelma Internetissä En mä aina tajuu noita irkin juttuja.",
+        "examples": [
+          "Yks kundi vinoilee irkissä mulle koko ajan."
+        ],
+        "en_translation": "IRC (Internet Relay Chat)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 93
+  },
+  {
+    "id": "i_0046",
+    "headword": "irkku",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "irlantilainen Se pubi oli aina täynnä kännisiä irkkuja.",
+        "examples": [
+          "Ne irkut heitti väliin tosi hyvää huumoria. Onks tää biisi taas jotain irkkua?"
+        ],
+        "en_translation": "Irish",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 93
+  },
+  {
+    "id": "i_0047",
+    "headword": "irrota 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ansaita, tienata; liietä, lahjoittaa; saada hankituksi Ei näissä hanttihommissa paljon irtoo.",
+        "examples": [
+          "Irtoisko suita muutamaa euroo vähän jelppiä? Ei multa irtoo sentin senttiä mihkään helkutin keräykseen. Kirpparilta irtos tavaraa aika halvalla. Paljollako se asunto sitten irtos?"
+        ],
+        "en_translation": "(of money) earn, get; donate",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 93
+  },
+  {
+    "id": "i_0048",
+    "headword": "iskeä kätensä paskaan",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epäonnistua, tehdä väärä valinta Siinä mä iskin käteni paskaan, kun lähin sen kieron jätkän kimppaan.",
+        "examples": [
+          "Älä nyt taas iske kättäs paskaan siinä autokaupassa!"
+        ],
+        "en_translation": "fail, make a mistake",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0049",
+    "headword": "iskeä päätä(än) seinään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "menet tää tyhmyyttään onnistumisen mahdollisuus, tuhlata aikaansa, olla typerän itsepäinen, jatkaa itsepintaisesti jonkin ylivoimaisen yrittämistä Toi hullu vaan iskee päätään seinään, vaikka sitä kuin ka neuvois.",
+        "examples": [
+          "Uskoisit jo mua, ettei tarttis koko ajan iskee päätä seinään!"
+        ],
+        "en_translation": "\"bang one's head against a brick wall\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0050",
+    "headword": "iskeä tarinaa 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jutella, jutustella rupatella, keskustella, tarinoida Hei tuu tänne, niin isketään vähän tarinaa.",
+        "examples": [
+          "Iskettiin siinä bussia ootellessa kaikenlaista tarinaa,"
+        ],
+        "en_translation": "to chat, tell stories",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0051",
+    "headword": "iskeä viimeinen naula, niitti arkkuun",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ratkaista asia lopullises ti; tuhota joku lopullisesti Katotaas vaan, kuka tässä riidassa vie lä iskee viimesen naulan arkkuun.",
+        "examples": [
+          "Saarinen iski viimesen niitin arkkuun tekemällä voittomaalin 3-2."
+        ],
+        "en_translation": "drive a nail in the coffin",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0052",
+    "headword": "iskussa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "teräkunnossa, voimissaan Kyllä oli Tappara tänään taas kovassa iskussa.",
+        "examples": [
+          "En mä tänään oo oikeen iskussa mihinkään,"
+        ],
+        "en_translation": "fit, going strong",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0053",
+    "headword": "isku vyön alle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "halpamainen, katala teko Mulle toi sun temppus oli aika isku vyön alle.",
+        "examples": [
+          "Luuletsä, et mä yrittäsin muka jotain iskua vyön alle?"
+        ],
+        "en_translation": "a hit below the belt",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0054",
+    "headword": "iskä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "isä, isukki, isi Meidän iskä muutti tänään pois kotoo.",
+        "examples": [
+          "Mä sain iskältä vitosen. Iskä ja äiskä on töissä,"
+        ],
+        "en_translation": "father, dad",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0055",
+    "headword": "iso",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "iso tuopillinen olutta Yks iso mulle, kiitti!",
+        "examples": [
+          "Juotiin parit isot ja lähettiin veks."
+        ],
+        "en_translation": "a pint of beer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0056",
+    "headword": "isokenkäinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "johtavassa asemassa oleva henkilö, pomo, pamppu, jehu, herra Tänään tänne tulee jotain isokenkäsiä Brysselistä.",
+        "examples": [
+          "Mikähän helkutin isokenkänen toikin nilkki luulee olevansa!"
+        ],
+        "en_translation": "VIP; head, boss",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0057",
+    "headword": "iso remmi, vaihde päällä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kovassa menossa, vauhdissa, menopäällä, täydessä touhussa Penalla on taas iso remmi päällä tossa viinanotossa.",
+        "examples": [
+          "Älähän taas lyö liian isoo vaihetta päälle niissä hommissasi"
+        ],
+        "en_translation": "in full swing",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 94
+  },
+  {
+    "id": "i_0058",
+    "headword": "istua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kärsiä vapausrangaistusta, lusia Mä istuin kuus vuotta taposj puolet siitä tuomiosta,",
+        "examples": [],
+        "en_translation": "be in jail",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0059",
+    "headword": "isukki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "isä, iskä, isi Anna nyt pusu isukillekin!",
+        "examples": [
+          "Isukki on taas höylillä päällä,"
+        ],
+        "en_translation": "father, dad",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0060",
+    "headword": "isän kädestä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "perusteellisesta ruumiillisesta kurituksesta Sulle pitäis antaa isän käestä!",
+        "examples": [
+          "Kerrankin se jätkä sai oikeen isän käestä."
+        ],
+        "en_translation": "corporal punishment",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0061",
+    "headword": "italiaano",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "italialainen (mies) Varo vaan noita kieroja italiaanoja!",
+        "examples": [
+          "Mirkku lähti jonkun tulisilmäsen italiaanon perään."
+        ],
+        "en_translation": "Italian",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0062",
+    "headword": "ite",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "itse, itte Aina sua pitää neuvoo, etkö sää osaa ite tehä mitään ?",
+        "examples": [
+          "Ota ite selvää asioistasi Aattelepa ite, jos sulle ois käyny silleen!"
+        ],
+        "en_translation": "self, on one's own",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0063",
+    "headword": "itku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "harmistumisen, pettymyksen huudahdus Itku!",
+        "examples": [
+          "Voi itku, kun tässä nyt näin kävi!"
+        ],
+        "en_translation": "oh no",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0064",
+    "headword": "i i i p",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "p peava tai usein (pitkään) itkevä ihminen Naapurin Eija on oikee itkupilli.",
+        "examples": [
+          "Ei me leikitä tollasen itkupillin kanssa,"
+        ],
+        "en_translation": "crybaby",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 95
+  },
+  {
+    "id": "i_0065",
+    "headword": "ip(p)ii",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "innostusta, iloa tms. ilmaiseva huudahdus Jipii, ei ikinä enää kouluun!",
+        "examples": [
+          "Nyt lähetään, jippii!"
+        ],
+        "en_translation": "\"Yes!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 101
+  },
+  {
+    "id": "i_0066",
+    "headword": "ippo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "temppu, kuje, pila, jekku, juju, kepponen, metku, koiruus Hei, tässä hommassa on varmaan joku jippo.",
+        "examples": [
+          "Jätkät teki mulle tosi kurjan jipon,"
+        ],
+        "en_translation": "trick, hoax",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 101
+  },
+  {
+    "id": "i_0067",
+    "headword": "ippoina",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "temppuilla, kikkailla, konstailla Kukaan ei sit rupee pelissä jippoileen mitään itekseen!",
+        "examples": [
+          "Numeroilla ja tilastoilla voi aina jippoilla."
+        ],
+        "en_translation": "to play tricks",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 101
+  },
+  {
+    "id": "i_0068",
+    "headword": "iillinki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epämääräinen neste tai tahnamainen aine Minähän en tommosta lillinkiä juo.",
+        "examples": [
+          "Piha meni sateessa ihan lillingiksi."
+        ],
+        "en_translation": "liquid, pastelike substance",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 184
+  },
+  {
+    "id": "i_0069",
+    "headword": "I i 11 u ka n varret",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epäolennai set asiat, pikkuseikat, yksityiskohdat Eiköhän nyt unohdeta ne lillukanvarret.",
+        "examples": [
+          "Ihan sama mitä siellä sanoo, ku kaikki vaan takertuu lillukanvarsiin. Ajattele mikä tässon tärniihin lillukanvarsiin,"
+        ],
+        "en_translation": "inessentials, tiny details",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 184
+  },
+  {
+    "id": "i_0070",
+    "headword": "iuhuparta",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pitkä (sotkuinen) parta; pitkäpartainen Ai sä oot kasvattanu tommosen liuhuparran.",
+        "examples": [
+          "Kaikkia liuhupartoja täälläkin ramppaa,"
+        ],
+        "en_translation": "long (thin, messy) beard; long-bearded",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 187
+  },
+  {
+    "id": "i_0071",
+    "headword": "iukumiina",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "uloste, paska, johon joku astuu tai liukastuu Mä oon kai astunu johki liukumiinaan ku kenkä on ihan paskassa.",
+        "examples": [
+          "Tienposket on täynnä koirien liukumiinoja."
+        ],
+        "en_translation": "(step on) excrement",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 187
+  },
+  {
+    "id": "i_0072",
+    "headword": "iuta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "joukko, ryhmä Nyt lähette ulos koko liuta!",
+        "examples": [
+          "Oli siel suomalaisiakin aika liuta. Alennusmyynnissä oli liuta hyviä kirjoja,"
+        ],
+        "en_translation": "group; plenty of",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 187
+  },
+  {
+    "id": "i_0073",
+    "headword": "ive",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "konserttitaltiointi, konsertissa esiintyminen; suora lähetys Tää on aika hyvä tää Eppu Normaalin levy, tää on live.",
+        "examples": [
+          "Onks tää nauhotus vai live?"
+        ],
+        "en_translation": "live (album, broadcast)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 187
+  },
+  {
+    "id": "i_0074",
+    "headword": "ivenä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "elävänä, todellisuudessa; suorana lähetyksenä Mä en oo koskaan nähny tätä bändiä livenä.",
+        "examples": [
+          "Niis bileissä voi nähä livenä kaikkii julkkiksia. Se matsi näytetään telkkarissa livenä,"
+        ],
+        "en_translation": "live, in real life",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 187
+  },
+  {
+    "id": "i_0075",
+    "headword": "ilmaisemassa johtopäätöstä, se- litystä, asiaan palaamista tms.: siispä, sitten, niin",
+    "homonym_index": 4,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(A) Ai kello on jo kaks, no sit meidän pitää varmaan lopettaa.",
+        "examples": [
+          "Se vaan puhu ja puhu ja selitti ummet ja lammet, no mä sanoin sille, et emmä enää jaksa kuunnella. Niina sano, et se soittais mulle, ja sit, no se soittikin vasta seuraavana päivänä,"
+        ],
+        "en_translation": "cused to express a conclusion, explanation, etc.>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 253
+  },
+  {
+    "id": "i_0076",
+    "headword": "ilmaise- massa epävarmuutta tai suhteelli- suutta, mielestäni, eiköhän; ei ai- van, ei varsinaisesti",
+    "homonym_index": 3,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä nyt sanoisin et sataviiskymppiä.",
+        "examples": [
+          "Tolia ny luulis vähän aikaa pärjäävän. Ei se ny suuttunu, mut kyl se vähän näytti vihaselta. Ei se ny ihan valmis oo vielä,"
+        ],
+        "en_translation": "(used to express uncertainty); I think, I guess",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 259
+  },
+  {
+    "id": "i_0077",
+    "headword": "ilmauksissa: ei tee mitään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Muut sai tehä kaikki työt, ja tämä yks ei pannu tikkua ristiin.",
+        "examples": [
+          "Mä en tommosella palkalla paa ees tikkua ristiin,"
+        ],
+        "en_translation": "to not do anything",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 281
+  },
+  {
+    "id": "i_0078",
+    "headword": "itse edestään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli niin kauhee kra pula, et maanantai meni töissä ihan pelastusarmeijalle.",
+        "examples": [
+          "Tää päivä meni kyllä pelastusarmeijalle, mitään ei saatu aikaseks."
+        ],
+        "en_translation": "(go) wasted",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 288
+  },
+  {
+    "id": "i_0079",
+    "headword": "iiton",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "siitä on; hänestä on Siit kaupan luota, ni siiton vielä pari kilsaa.",
+        "examples": [
+          "Penaa ei kyl enää kutsuta, siiton ollu niin kauheesti riesaa."
+        ],
+        "en_translation": "there; she, he",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 387
+  },
+  {
+    "id": "i_0080",
+    "headword": "iitä(s) sai",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "oma vika, oma häpeä Mitä tolle jästipäälle voi muuta sanoo, kun et siitä sai!",
+        "examples": [
+          "Siitäs sai, olis sekin vaan uskonu mua! No siitäs sait, ku et kerran yhtään kattonu etees!"
+        ],
+        "en_translation": "one's own fault",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 387
+  },
+  {
+    "id": "i_0081",
+    "headword": "iitä vaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huoleton kehotus tai lupaus: olkoon, antaa mennä \"Voiks tähän istuu?",
+        "examples": [
+          "- Siitä vaan!\" Siitä vaan, sano Tsaikovski. Älä turhaan kysele, siitä vaan!"
+        ],
+        "en_translation": "\"Go ahead!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 387
+  },
+  {
+    "id": "i_0082",
+    "headword": "ilmaisemassa vastakohtaa: sen sijasta, sitä vastoin; jollei, ellei",
+    "homonym_index": 3,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt sen pitäs toimia, tai sitten ei.",
+        "examples": [
+          "Kaikki illat se vaan nukkuu, tai sit se kattoo telkkaria. Mä en yleensä oo myöhässä, jos sit ei tuu mitään ylivoimasta estettä,"
+        ],
+        "en_translation": "or; unless",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 392
+  },
+  {
+    "id": "i_0083",
+    "headword": "ilmaise- massa ironiaa, vähättelyä, pahek- suntaa tms.",
+    "homonym_index": 3,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ai sinä sitä ootkin oikee asiantuntija.",
+        "examples": [
+          "Vai sitä ollaan oikein huumorimiehiä. Täällä sitä vaan laiskotellaan, ku muut tekee töitä."
+        ],
+        "en_translation": "<used to express irony, disparagement, etc.>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 393
+  },
+  {
+    "id": "i_0084",
+    "headword": "i tassu ihmisen käsi tai jalka, käpälä !",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Eiköhän paiskata tassua, kun ei oo pitkään aikaan nähty.",
+        "examples": [
+          "Tassut ylös!"
+        ],
+        "en_translation": "hand; foot, paw",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 420
+  },
+  {
+    "id": "i_0085",
+    "headword": "idiootti, hölmö, kaheli, tunari, ty- perys, tyhmyri, älykääpiö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kuka hiivatin älypää on keksiny pistää pippuria kanelipurkkiin ?",
+        "examples": [
+          "Kenen älypään idea oli kutsua toi saakelin hullu näihin kemuihin ? Senkin älypää!"
+        ],
+        "en_translation": "idiot, moron",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "i",
+    "source_page": 505
+  }
+]

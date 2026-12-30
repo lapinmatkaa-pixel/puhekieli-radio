@@ -1,0 +1,883 @@
+[
+  {
+    "id": "f_0001",
+    "headword": "fakiiri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "uskomattoman taitava, ovela, erikoinen ihminen, friikki Villen broidi on kyllä oikee fakiiri noiden tietokoneiden kanssa.",
+        "examples": [
+          "Aika fakiiri saa olla, jos pystyy puhumaan ne veroviraston tyypit ympäri."
+        ],
+        "en_translation": "extremely skilled; freak",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0002",
+    "headword": "fakki-idiootti",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "yhteen alaan rajoittunut, kapeakatseinen ihminen Ei tommonen fakki-idiootti tajuu oikeesta elämästä mitään.",
+        "examples": [
+          "Mä en kestäny olla siellä yliopistossa, sielloli vaan pelkkiä fakki-idiootteja."
+        ],
+        "en_translation": "overspecialized person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0003",
+    "headword": "fakkiutua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "rajoittua yhteen alaan, käsitykseen tai mielipiteeseen, jumiutua, kalkkeutua Pitäskö sit heti kakskytvuotiaana fakkiutua yhteen ammattiin?",
+        "examples": [
+          "Kai sitä fakkiutuu, jos on jotain kakskyt vuotta samassa työpaikassa. Voi olla, et mä oon vähä fakkiutunu, mut emmä silti ymmärrä noita lävistyksiä."
+        ],
+        "en_translation": "become overspecialized",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0004",
+    "headword": "falskata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vuotaa, päästä läpi ilmaa, nestettä tms.",
+        "examples": [
+          "Toi ikkuna falskaa, siihen pitäs laittaa uus tiiviste. Maitopurkki falskas ja koko jää- , f kaappi oli ihan maidossa,"
+        ],
+        "en_translation": "leak, let pass through",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0005",
+    "headword": "falski",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epärehellinen, teennäinen; epäpuhdas soitto tai laulu Lasten kanssa ei voi olla falski, ne huomaa sen heti.",
+        "examples": [
+          "Tosi falskia selittää, ettei muka oo rahaa, ku sit sitä riittää ryyppäämiseen kumminkin. Bändi soitti falskisti."
+        ],
+        "en_translation": "dishonest; offkey",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0006",
+    "headword": "fani",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihailija, kannattaja Niina oli pikkutyttönä kauhee Dingo-fani.",
+        "examples": [
+          "Matsi piti keskeyttää, ku fanit alko tapella katsomossa. Vaikka ovet aukastiin vasta kaheksalta, sielloli jo ihan älyttömästi faneja oottamassa."
+        ],
+        "en_translation": "fan, supporter",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0007",
+    "headword": "farkut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "farmarihousut Niina osti taas uudet farkut.",
+        "examples": [
+          "Voi hitto, ku näitten farkkujen lahkeet on revenny. Miten toi tyyppi kehtas tulla tänne vaan pelkissä farkuissa?"
+        ],
+        "en_translation": "jeans",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0008",
+    "headword": "fatsi",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "isä, faija Onks toi sunfatsis vähän pimee?",
+        "examples": [
+          "Mun pitää soittaa fatsille."
+        ],
+        "en_translation": "father, dad",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 48
+  },
+  {
+    "id": "f_0009",
+    "headword": "feidata",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "häivyttää ääntä tai pimentää kuvaa vähitellen; jättää jotakin tekemättä, lopettaa jonkin asian tekeminen, pettää, häipyä Toi piisi pitäs feidata, ettei se lopu tollai yhtäkkiä.",
+        "examples": [
+          "Oon vähän ajateljäis aikaa muuhunkin. Ville vaan feidas kylmästi sen muijan. Me feidattiin sieltä ennen ku kytät tuli paikalle,"
+        ],
+        "en_translation": "fade out; stop doing sth; leave",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0010",
+    "headword": "feikki",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäljitelmä, väärennös; epäaito, teennäinen, valheellinen Ville istu leveenä terassilla feikki Raybanit päässä.",
+        "examples": [
+          "Emmä tykänny siitä leffasta, se oli jotenki feikki. Toi tyyppi on ihan feikki, älä ees kuuntele mitä paskaa se puhuu."
+        ],
+        "en_translation": "fake",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0011",
+    "headword": "festarit",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "festivaalit Provinssirock on Suomen paras rock-festari.",
+        "examples": [
+          "Sodankylässä on elokuvafestarit. Meinaaks mennä juhannuksena festareille?"
+        ],
+        "en_translation": "festival",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0012",
+    "headword": "fiba",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "virhe, munaus; vika Sort, se oli mun fiba!",
+        "examples": [
+          "Ville teki pikku fiban, ku se peruutti tolppaan. Tässä ohjelmassa on joku fiba."
+        ],
+        "en_translation": "mistake; error",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0013",
+    "headword": "fiilis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tunnelma, mieliala, meininki Mulla on vähän huono fiilis.",
+        "examples": [
+          "Oliks siellä bileissä yhtään fiilistä? Mä muistan loppuikäni sen fiiliksen, ku pääsin ylioppilaaks. Niina on aina ihan fiiliksissä, ku se kuulee tän biisin,"
+        ],
+        "en_translation": "feeling",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0014",
+    "headword": "fiini",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hieno, hienosteleva Nyt syödään kerrankin oikein fiinisti, kynttilät ja kaikki.",
+        "examples": [
+          "Siellä oli joku fiini akka minkkiturkki päällä. [fine; snobbish]."
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0015",
+    "headword": "fikka",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tasku Paa äkkiä se pullo fikkaan!",
+        "examples": [
+          "Kyllä mä säikähdin ku mä tajusin, et sillä kaverilla oli puukko fikassa."
+        ],
+        "en_translation": "pocket",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0016",
+    "headword": "fiksu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "älykäs, nokkela, viisas, järkevä Kyllä sä pärjäät, fiksu tyttö!",
+        "examples": [
+          "Toi nyt ei ollu kovin fiksua jättää ne sakot maksamatta. Yritä sitten kerrankin olla fiksusti niissä juhlissa!"
+        ],
+        "en_translation": "smart",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0017",
+    "headword": "fillari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "polkupyörä Joku sika varasti mun fillarin.",
+        "examples": [
+          "Mä oon ruvennu ajamaan työmatkat fillarilla. Aseman eessä on hirveesti fillareita."
+        ],
+        "en_translation": "bicycle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0018",
+    "headword": "fillaroida",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ajaa polkupyörällä En mä tykkää fillaroida kaupungilla, ku siellon niin kova liikenne.",
+        "examples": [
+          "Ootko sä fillaroinu tänne asti?"
+        ],
+        "en_translation": "go by bicycle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0019",
+    "headword": "filmata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "teeskennellä, esittää; urheilussa harhauttaa tuomaria esittämällä loukkaantunutta tms.",
+        "examples": [
+          "Mitä sä filmaat, ei sulia mitään rahaa oo. Tuomari anto rankkarin, ku se hyökkääjä filmas et se muka kaadettiin."
+        ],
+        "en_translation": "pretend; act (in sports)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0020",
+    "headword": "filmi katkeaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "menettää tajunta tai muisti, varsinkin humalatilan vuoksi Onkse pakko aina ryypätä niin kauan et filmi kätkee?",
+        "examples": [
+          "Sit multa katkes filmi, ja seuraavaks mä heräsin sairaalassa,"
+        ],
+        "en_translation": "lose consciousness",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0021",
+    "headword": "filmi poikki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tajunnan tai muistin menettämisestä Se olikin sellasta boolia et filmi poikki.",
+        "examples": [
+          "Ei se tajuu mitään, siilon filmi poikki. Sen mä muistan et se hirvi tuli suoraan eteen, ja sit meni filmi poikki."
+        ],
+        "en_translation": "unconscious",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 49
+  },
+  {
+    "id": "f_0022",
+    "headword": "finaalissa",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "loppu, lopussa Tän kännykän akku on ihan finaalissa.",
+        "examples": [
+          "Lähtekää joku kauppaan, bisset on finaalissa. Mulla oli kauhee työpäivä, mä oon ihan finaalissa."
+        ],
+        "en_translation": "(to have) run out of sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0023",
+    "headword": "finis, finito",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "loppu, lopussa Me dokattiin niin kauan et rahat oli finis.",
+        "examples": [
+          "Siilon mä vasta tajusin, että meiän juttu oli finito. Mä en jaksa enää, mä oon ihan finito."
+        ],
+        "en_translation": "(to have) run out of sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0024",
+    "headword": "firma",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "liike, yritys; oma työpaikka Ville meinas perustaa jonkun firman.",
+        "examples": [
+          "Noita it-firmoja on menny paljon konkkaan. Meiän firmassa on joku viiskyt työntekijää. Tänään on firman pikkujoulu,"
+        ],
+        "en_translation": "firm; (one's own) workplace",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0025",
+    "headword": "flaksi",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "menestys, viuhka, hyvä tuuri seuraa haettaessa Mä en siis tajuu, miten tolia Villellä on aina noin mahoton flaksi.",
+        "examples": [
+          "Se on hyvä baari, ku siellä käy aina flaksi. Ei se ainakaan flaksia paranna, jos on tommoset karseet rillit,"
+        ],
+        "en_translation": "good luck",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0026",
+    "headword": "flirttailla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "yrittää tehdä vaikutus vastakkaiseen sukupuoleen, hakkailla, vikitellä, seurustella kevyesti Toi äijä luulee, että sä flirttailet sille.",
+        "examples": [
+          "Mä oon kuullu, että portsareille flirttaillaan tosi paljon. Niina halus vaan vähän flirttailla sen jätkän kanssa, mutta se otti sen ihan tosissaan,"
+        ],
+        "en_translation": "to flirt",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0027",
+    "headword": "floppi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epäonnistuminen, epäonnistunut suoritus, rimanalitus Mä odotin sitä iltaa tosi kauan, ja sit siit tulikin täys floppi.",
+        "examples": [
+          "Eka levy oli hyvä, mutta toka on floppi,"
+        ],
+        "en_translation": "failure",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0028",
+    "headword": "foto",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "valokuva Annas mä otan susta foton.",
+        "examples": [
+          "Onks sul mitään uusia fotoja ?"
+        ],
+        "en_translation": "photograph",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0029",
+    "headword": "f rämillä",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "esillä, näkyvillä Minä haluu aina baaritiskille istumaan, et ois siinä oikein f rämillä.",
+        "examples": [
+          "Nää huumeet on ny ollu aika paljon framilla telkkarissa. Deejiin hommissa joutuu väkisinkin vähän framille. Tää huumeongelma on otettu vasta viime aikoina f rämille."
+        ],
+        "en_translation": "under much discussion; visible",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0030",
+    "headword": "frendi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ystävä, kaveri Sä oot mun paras frendi.",
+        "examples": [
+          "Mullei ollu ketään frendejä siellä uudessa koulussa."
+        ],
+        "en_translation": "friend",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0031",
+    "headword": "friikki",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jostain asiasta hyvin innostunut ihminen; omituinen, erikoinen tyyppi Villen pikkuveli on oikee tietokonefriikki.",
+        "examples": [
+          "Minkä takia sullon tommoset kuteet, ooksä joku friikki vai? Siellä bileissä oli vaan jotain friikkejä."
+        ],
+        "en_translation": "freak",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0032",
+    "headword": "fritsu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "puremisesta tai imemistä tullut mustelma kaulassa Vähän sullon paha fritsu tossa.",
+        "examples": [
+          "Älä tee fritsuja! Karseen näköstä, ku tommoset pennut kulkee kaupungilla fritsut kaulassa,"
+        ],
+        "en_translation": "love bite, hickey",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0033",
+    "headword": "fudis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jalkapallo (pelinä), futis Koulussa mä tykkäsin eniten fudiksesta.",
+        "examples": [],
+        "en_translation": "football, soccer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 50
+  },
+  {
+    "id": "f_0034",
+    "headword": "fuksi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ensimmäisen vuoden opiskelija yliopistossa Taas on tullu uusia fukseja.",
+        "examples": [
+          "Fuksit järjestää tänä vuonna pikkujoulut,"
+        ],
+        "en_translation": "freshman",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0035",
+    "headword": "funtsata, funtsia",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ajatella, miettiä Kannattas vähä funtsia, ennen ku puhuu mitä sattuu.",
+        "examples": [
+          "Mitä sä oikein funtsaat? Mä oonfuntsinu, et voitais lähtee vaikka risteilylle."
+        ],
+        "en_translation": "think",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0036",
+    "headword": "fuskata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huijata, petkuttaa; tehdä jotain huolimattomasti Älä yritä fuskata mua!",
+        "examples": [
+          "Ei sun kanssa viitti mitään pelata, ku sä aina fuskaat. Ne remonttiäijät fuskas tosi törkeesti."
+        ],
+        "en_translation": "to cheat; to do carelessly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0037",
+    "headword": "futata 1",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pelata jalkapalloa; potkia, potkaista Litmanen futas monta vuotta Hollannissa.",
+        "examples": [
+          "Lähetäänks illalla futaamaan? Hei varo, ettet futaa mua päähän! Joku kusipää oli futannu ikkunan sisään ja pölliny stereot,"
+        ],
+        "en_translation": "play football; kick",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0038",
+    "headword": "futis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jalkapallo (pelinä) Tykkääks sä pelata futista?",
+        "examples": [
+          "Suomi ei varmaan pääse ikinä futiksen MM-kisoihin."
+        ],
+        "en_translation": "football",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0039",
+    "headword": "fylli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "täyte Mua paleli koko yön, ku mull oli sellanen makuupussi, et siinei ollu mitään fylliä.",
+        "examples": [
+          "Kirvesmies pani uudet fyllit seinään."
+        ],
+        "en_translation": "filling",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0040",
+    "headword": "fyrkka",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "raha Onks sulia yhtään fyrkkaa ?",
+        "examples": [
+          "Fyrkat on loppu,"
+        ],
+        "en_translation": "money",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0041",
+    "headword": "fyssa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "fysiikka oppiaineena koulussa tai yliopistossa Ooksä tehny jo ne Jyssan tehtävät?",
+        "examples": [],
+        "en_translation": "Physics (as subject)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0042",
+    "headword": "förskotti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "etumaksu, ennakko, kotti Pitää ottaa förskottia, ku palkkapäivä on vasta kuun lopussa.",
+        "examples": [
+          "Mä sain heti kakssataa förskottia ja ens viikolla loput,"
+        ],
+        "en_translation": "advance (payment)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0043",
+    "headword": "föonata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kuivata tai muotoilla hiuksia föönin avulla Niinaföönas varmaan tunnin.",
+        "examples": [
+          "Kyllä ne föönaa koiriakin, varsinkin jos ne on jossain näyttelyssä,"
+        ],
+        "en_translation": "blow-dry",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0044",
+    "headword": "fööni",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hiustenkuivain Föönillä saa tukan äkkiä kuivaks.",
+        "examples": [],
+        "en_translation": "hairdryer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 51
+  },
+  {
+    "id": "f_0045",
+    "headword": "f kin, kai, kaiketi, arvatenkin, ehkä j",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Äiti on vissiin lähteny kauppaan. j Makekin asuu vissiin täälläpäin.",
+        "examples": [
+          "I Sä vissiin jäät tänne yöks? jj"
+        ],
+        "en_translation": "probably, perhaps, I guess",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "f",
+    "source_page": 488
+  }
+]

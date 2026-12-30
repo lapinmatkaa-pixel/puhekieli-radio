@@ -1,0 +1,101 @@
+[
+  {
+    "id": "g_0001",
+    "headword": "geimit",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juhlat Sielloli kovat geimit.",
+        "examples": [
+          "Tuu vaan mukaan geimeihin!"
+        ],
+        "en_translation": "party",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "g",
+    "source_page": 52
+  },
+  {
+    "id": "g_0002",
+    "headword": "gimma",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tyttö, nainen, kimma Sekin oli olevinaan tosi kova gimma, vaikka oli varmaan jotain kakstoista.",
+        "examples": [
+          "Nykyään gimmatkin voi mennä inttiin. Kundit meni rannalle gimmoja katteleen."
+        ],
+        "en_translation": "girl",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "g",
+    "source_page": 52
+  },
+  {
+    "id": "g_0003",
+    "headword": "gradu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pro gradu -työ, yliopiston lopputyö Ois mul se maisterin tutkinto muuten mut gradu puuttuu.",
+        "examples": [
+          "Joks sä oot jättäny gradun proffalle?"
+        ],
+        "en_translation": "Master's thesis",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "g",
+    "source_page": 52
+  },
+  {
+    "id": "g_0004",
+    "headword": "guru",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "asiantuntija, arvostettu henkilö Meiän valmentaja on kauhee guru.",
+        "examples": [
+          "Nyt pitäs soittaa jollekin gurulle, ku mä en tajuu mikä vika tässä tietokoneessa on."
+        ],
+        "en_translation": "expert",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "g",
+    "source_page": 52
+  },
+  {
+    "id": "g_0005",
+    "headword": "g mahdollisimman yksinkertaisesti, helppotajuisesi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pitääks tääkin asia vääntää teille rautalangasta ?",
+        "examples": [
+          "Ei se tollo tajuu, vaikka sille vääntäis rautalangasta,"
+        ],
+        "en_translation": "explain as simply as possible",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "g",
+    "source_page": 495
+  }
+]

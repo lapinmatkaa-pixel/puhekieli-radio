@@ -1,0 +1,20 @@
+{
+  "name": "Oikeeta Suomee — Eller Serbest Sesli Çalışma & Cep Sözlüğü",
+  "short_name": "Oikeeta Suomee",
+  "description": "Fince puhekieli sözlüğü: anlık arama, etiket filtreleri, eller serbest sesli çalışma ve çevrimdışı kullanım.",
+  "lang": "tr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f4f1e8",
+  "theme_color": "#c1452b",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

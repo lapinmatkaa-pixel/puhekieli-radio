@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="tr" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Oikeeta Suomee — Fince puhekieli cep sözlüğü ve eller serbest sesli çalışma." />
+    <meta name="theme-color" content="#f4f1e8" />
+    <title>Oikeeta Suomee — Cep Sözlüğü</title>
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icons/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/icon.svg" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand-row">
+          <h1>Oikeeta Suomee</h1>
+          <button id="themeToggle" class="theme-btn" type="button" aria-label="Temayı değiştir">🌙 Koyu</button>
+        </div>
+        <div class="search-row">
+          <input
+            id="searchInput"
+            class="search-input"
+            type="search"
+            placeholder="Fince veya İngilizce ara (ä/ö/å toleranslı)"
+            aria-label="Sözlükte ara"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+          />
+          <button id="clearBtn" class="clear-btn" type="button" aria-label="Aramayı temizle" hidden>✕</button>
+        </div>
+        <nav id="tagChips" class="chips" aria-label="Etiket filtresi"></nav>
+        <div id="recentRow" class="recent-row" hidden>
+          <span class="recent-label">Son bakılanlar:</span>
+          <div id="recentChips" class="chips"></div>
+        </div>
+        <div id="resultsPanel" class="results-panel" hidden>
+          <div id="resultsInfo" class="results-info"></div>
+          <div id="resultsList" class="results-list"></div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="wordCard" class="card" aria-live="polite"></section>
+      </main>
+
+      <footer class="player" aria-label="Oynatıcı">
+        <button id="prevBtn" class="player-btn" type="button">⏮ Önceki</button>
+        <button id="autoBtn" class="player-btn primary" type="button" aria-pressed="false">▶ Otomatik Oynat</button>
+        <button id="nextBtn" class="player-btn" type="button">⏭ Sonraki</button>
+        <button id="listenBtn" class="player-btn" type="button">🔊 Tekrar Dinle</button>
+      </footer>
+    </div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

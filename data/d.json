@@ -1,0 +1,721 @@
+[
+  {
+    "id": "d_0001",
+    "headword": "D daiju",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tyhmä, yksinkertainen Ootsä ihan daiju ?",
+        "examples": [
+          "Mä en kestä tommosia daijuja."
+        ],
+        "en_translation": "stupid",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0002",
+    "headword": "daijuun",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lyömisestä, selkään antamisesta: kuonoon, naamaan, turpaan Älä mee sinne, saat vielä daijuun.",
+        "examples": [
+          "Nyt tulee jätkä daijuun!"
+        ],
+        "en_translation": "beaten up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0003",
+    "headword": "darra",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "krapula Mulle tulee punkusta kauhee darra.",
+        "examples": [
+          "Siltä meni kortti, ku se ajo autoo darrassa."
+        ],
+        "en_translation": "hangover",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0004",
+    "headword": "deejii",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "DJ, tiskijukka Deejii soitti teknoo koko illan.",
+        "examples": [
+          "Ville yritti päästä siihen diskoon deejiiks."
+        ],
+        "en_translation": "disc jockey, DJ",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0005",
+    "headword": "deekikseilä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "rappiolla, alkoholisoituneena; alkoholisoitunut, masentunut Kyllä mä joskus otan, mutta en mä nyt sentään missään deekikseilä oo.",
+        "examples": [
+          "Kun se jäi työttömäks, se joutu deekikselle. Se on menny ihan deekikselle."
+        ],
+        "en_translation": "addicted to alcohol, degenerated",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0006",
+    "headword": "deeku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juoppo, rappioalkoholisti, pultsari Deekut juo vaikka tuulilasinpesuainetta.",
+        "examples": [
+          "Sit siihen tuli joku deeku äijä selittämään,"
+        ],
+        "en_translation": "an alcoholic",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0007",
+    "headword": "deitti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "sovittu tapaaminen, treffit; (satunnainen) seurustelukumppani; seuranhakuun tarkoitettu Inter- ,d net-palvelu, TV-ohjelma tms.",
+        "examples": [
+          "Mulla on tänään deitti Villen kanssa. Mihin te meinaatte mennä deiteillä? Ei se mikään poikaystävä oo, se oli vaan deitti. Ne on kuulemma tutustunu jossain deitissä. Telkkarista tulee tota deittiä ihan älyttömästi,"
+        ],
+        "en_translation": "date; date site",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0008",
+    "headword": "delata",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kuolla Mua hävetti niin paljon, et mä öisin voinu vaikka delata siihen.",
+        "examples": [
+          "Se kukka delas ku en mä muistanu kastella sitä. Mun isoisä on delannu sodassa,"
+        ],
+        "en_translation": "die",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0009",
+    "headword": "demari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "sosiaalidemokraatti Mun isä on demari henkeen ja vereen.",
+        "examples": [
+          "Demarit voitti vaalit. Valtuustossa on puolet demareita ja puolet kepulaisia."
+        ],
+        "en_translation": "a Social Democrat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0010",
+    "headword": "depis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "depressio, masennus Niinalla on kauhee depis, ku ruotsin kokeet meni huonosti.",
+        "examples": [
+          "Mä oon aina syksyllä ihan depiksessä."
+        ],
+        "en_translation": "depression",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0011",
+    "headword": "devari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "DVD-soitin tai levy Ei kukaan enää osta videonauhureita, ku pitää olla devari.",
+        "examples": [
+          "Tällä devarilla on paljon uutta matskua."
+        ],
+        "en_translation": "DVD, DVD player",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 38
+  },
+  {
+    "id": "d_0012",
+    "headword": "digata",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pitää jostakin, tykätä, välittää Mä en diggaa hiphoppia yhtään.",
+        "examples": [
+          "Diggasitko sä tosiaan siit muijasta ? Pennut diggaa pelata tietokoneella vaikka koko yön."
+        ],
+        "en_translation": "to like",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0013",
+    "headword": "diileri 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(jonkin tuotteen) jakaja, jakelija, jälleenmyyjä; valuuttatai osakekauppias Kannattaa ostaa suoraan maahantuojalta eikä miltään ihme diilereiltä.",
+        "examples": [
+          "Diileri jako mulle hyvät kortit. Kai siilon rahaa, ku se on joku pörssidiileri."
+        ],
+        "en_translation": "dealer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0014",
+    "headword": "diili",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(kauppa)sopimus Meidän bändi sai diilin levy-yhtiön kanssa.",
+        "examples": [
+          "Noitten uusien firmojen kanssa voi tehdä hyviä diilejä. Miten olis semmonen diili, et mä tiskaan ja sä imuroit?"
+        ],
+        "en_translation": "deal",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0015",
+    "headword": "dipata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "upottaa ruokaa (sormin) kastikkeeseen; syödä dippaamalla Sipsejä voi dipata vaikka kermaviiliin.",
+        "examples": [
+          "Lihat grillataan ensiks ja sit dipataan soijakastikkeessa. Ne dippas ja joi kokista,"
+        ],
+        "en_translation": "dip",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0016",
+    "headword": "dippi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kastike, johon ruokaa dipataan Jugurtista ja ranskankermasta saa hyvän dipin.",
+        "examples": [],
+        "en_translation": "dip sauce",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0017",
+    "headword": "diskata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "diskvalifioida, hylätä kilpailusta tms.",
+        "examples": [
+          "Tuomari diskas maalin. Mut diskattiin sataselta, ku mä varastin kaks kertaa. Suomalaisia hiihtäjiä on diskattu paljon dopingin takia,"
+        ],
+        "en_translation": "disqualify",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0018",
+    "headword": "divari",
+    "homonym_index": 1,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ostoja myyntiliike, antikvariaatti Pitäs viedä noi vanhat kirjat divariin.",
+        "examples": [
+          "Mä tykkään käydä divareissa, ku niistä saa vinyylilevyjä."
+        ],
+        "en_translation": "second-hand shop",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0019",
+    "headword": "divari",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "divisioona urheilussa Ville l f di l di i J pp p j v riin.",
+        "examples": [],
+        "en_translation": "division (in sports)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0020",
+    "headword": "dokata",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ryypätä, juopotella Mä dokaan kyllä melkein joka viikonloppu.",
+        "examples": [
+          "Niina dokaa aina siideriä. Monta päivää te oikein ootte dokannu?"
+        ],
+        "en_translation": "drink alcohol",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0021",
+    "headword": "doku",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juoppo, alkoholisti Toi äijä on täys doku.",
+        "examples": [
+          "Portsari ei päästä dokuja sisään,"
+        ],
+        "en_translation": "an alcoholic",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0022",
+    "headword": "donitsi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lenkki, jolla hiukset kiinnitetään poninhännälle tai saparolle, ponnari Niinalla oli irtoletti ja hieno donitsi.",
+        "examples": [
+          "Ei tommosia pinkkejä donitseja käytä enää kukaan."
+        ],
+        "en_translation": "pony-tail donut",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0023",
+    "headword": "dorka",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hullu, tyhmä; ikävä, tylsä, vastenmielinen Se on niin dorka, ettei se kelvannu ees armeijaan.",
+        "examples": [
+          "Meiän naapuri on ihan dorka. On dorkaa ajaa kännissä. Dorkaa vaan istua sisällä, ku on näin hieno ilma."
+        ],
+        "en_translation": "crazy; stupid; boring",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0024",
+    "headword": "doupata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "käyttää tai antaa dopingaineita, syyllistyä dopingiin; käyttää huumaavia aineita Kyllä urheilijat douppaa joka maassa.",
+        "examples": [
+          "Hiihtäjä jäi kiinni testeissä, kun se oli doupattu. Kaikki douppas siellä bileissä,"
+        ],
+        "en_translation": "to dope",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0025",
+    "headword": "douppi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "doping-aine, huumaava aine Voi sitä kilpailussa pärjätä ilman douppiakin.",
+        "examples": [
+          "Tunnetko sä jonkun doupin myyjän ?"
+        ],
+        "en_translation": "dope",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 39
+  },
+  {
+    "id": "d_0026",
+    "headword": "dubata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "äänittää elokuva tai video uudestaan toisella kielellä, jälkiäänittää Saksalaiset dubbaa kaikki ohjelmat.",
+        "examples": [
+          "Tää video on dubattu sille."
+        ],
+        "en_translation": "to dub",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0027",
+    "headword": "dulla",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hasis, kannabis, pilvi, ruoho Dulla on ihan eri asia ku jotkut kovat huumeet.",
+        "examples": [
+          "Jengi joi kaljaa ja veti dullaa,"
+        ],
+        "en_translation": "hashish",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0028",
+    "headword": "dumari",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(urheilu)tuomari Dumari meinas pilata matsin, ku se vihels jäähyjä koko ajan.",
+        "examples": [],
+        "en_translation": "referee, umpire",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0029",
+    "headword": "dunkkis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "haju, löyhkä Mikä ihmeen dunkkis täällä on?",
+        "examples": [
+          "Tosta valkosipulista tulee kauhee dunkkis."
+        ],
+        "en_translation": "smell",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0030",
+    "headword": "duunari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "työntekijä, työläinen Ei se oo ku tavallinen duunari.",
+        "examples": [
+          "Kohta ei oo kunnon duunareita ollenkaan, ku kaikki haluu vaan mennä lukioon."
+        ],
+        "en_translation": "worker",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0031",
+    "headword": "duunata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tehdä työtä, olla töissä; hommata, puuhailla; tehdä, valmistaa, korjata jotakin Tiedäks sä mitä sen Niinan faija duunaa, ku niillä on niin hieno kämppä?",
+        "examples": [
+          "Duunataan jotain hauskaa viikonloplyn. Aina se jaksaa duunata tota autoo."
+        ],
+        "en_translation": "do, make",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0032",
+    "headword": "duuni",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "työ, työpaikka; työ, homma, tehtävä Mis sä oot duunissa ?",
+        "examples": [
+          "Pitäs saada joku duuni kesäks. Mun pitää mennä kuudeks duuniin. Omakotitalossa on aina kaikkee pikku duunia. Toi mattojen pesu on kauhee duuni,"
+        ],
+        "en_translation": "job",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0033",
+    "headword": "dyykkari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihminen, joka etsii roskasäiliöistä ruokaa, vaatteita tms. köyhyyden tai periaatteen vuoksi Meidän roskiksessa on taas nukkunu joku dyykkari.",
+        "examples": [
+          "Dyykkarit hakee ruokaa kauppojen roskiksista."
+        ],
+        "en_translation": "dumpster diver",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0034",
+    "headword": "dödö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "deodorantti On vissiin dödö pettäny, ku kainalot on ihan märät.",
+        "examples": [
+          "Voi harmi, mä unohdin ottaa dödön mukaan,"
+        ],
+        "en_translation": "deodorant",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0035",
+    "headword": "dösä",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "bussi Vika dösä lähtee kakskolme nelkytviis.",
+        "examples": [
+          "Me ootettiin dösää melkein tunti. Lähetään puol kahen dösällä,"
+        ],
+        "en_translation": "bus",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 40
+  },
+  {
+    "id": "d_0036",
+    "headword": "destä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Anna ny äläkä pihtaa!",
+        "examples": [
+          "Lissukin on pihdannu jo viikon,"
+        ],
+        "en_translation": "refuse to have sex",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 294
+  },
+  {
+    "id": "d_0037",
+    "headword": "dardin mukainen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nää laudat tuli h lt ih illi itt i T v v v v v v kokoo.",
+        "examples": [],
+        "en_translation": "inaccurate, nonstandard",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "d",
+    "source_page": 483
+  }
+]

@@ -1,0 +1,1803 @@
+[
+  {
+    "id": "o_0001",
+    "headword": "obata, jobbailla",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "keinotella, huijata Täytyy vähän yrittää jobata noilla osakkeilla.",
+        "examples": [
+          "Ei se jätkä tee muuta kun jobbailee autokaupoilla."
+        ],
+        "en_translation": "speculate (in shares etc.), cheat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 101
+  },
+  {
+    "id": "o_0002",
+    "headword": "obbari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "keinottelija (mm. sijoitusmarkkinoilla); kauppamies, välittäjä, jälleenmyyjä, joppari (I ) Se jobbari jätti laskutkin maksamatta.",
+        "examples": [
+          "Älä osta mitään siltä saakelin jobbarilta!"
+        ],
+        "en_translation": "speculator, hawker, dealer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 101
+  },
+  {
+    "id": "o_0003",
+    "headword": "obi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "työ, tehtävä, puuha, homma, duuni, jopi Hei, kenen jobi on viiä valmiiks tuli!",
+        "examples": [],
+        "en_translation": "job, task",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 102
+  },
+  {
+    "id": "o_0004",
+    "headword": "odju",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "laatikko, loota Kävin hakemassa laivalta pari lodjua kaljaa.",
+        "examples": [
+          "Paa ne kamat tohon lodjuun."
+        ],
+        "en_translation": "box, case",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 187
+  },
+  {
+    "id": "o_0005",
+    "headword": "ohkaista, lohkoa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kertoa vitsi, sanoa osuvasti, murjaista Ville vin lohkottu,",
+        "examples": [],
+        "en_translation": "crack a joke; put it aptly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 188
+  },
+  {
+    "id": "o_0006",
+    "headword": "otkauttaa korvaansa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "välittää, kuunnella, ottaa kuuleviin korviinsa Tommosille jutuille ei kannata korvaa lotkauttaa.",
+        "examples": [
+          "Yrittihän se sanoo jotain, mutta Niina tuskin lotkautti korvaansa. Ihan sama mitä sille puhuu, ei se korvaansa lotkauta,"
+        ],
+        "en_translation": "to not care",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 189
+  },
+  {
+    "id": "o_0007",
+    "headword": "otrata 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "leikkiä veden tai muun nesteen kanssa, läiskyttää, läträtä Ei siel suihkus tarvii tuntia lotrata.",
+        "examples": [
+          "Lapset lotras innoissaan vesilätäkössä. Älä lotraa sitä tärpättiä joka paikkaan!"
+        ],
+        "en_translation": "splash, play with water",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 189
+  },
+  {
+    "id": "o_0008",
+    "headword": "ounari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lounasseteli, ruokailuun tarkoitettu lipuke josta työnantaja maksaa osan Mä maksan lounarilla.",
+        "examples": [
+          "Saaks sä töistä lounareita ? Lounareilla ei kai periaatteessa sais maksaa viinoja,"
+        ],
+        "en_translation": "lunch ticket, meal coupon",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 189
+  },
+  {
+    "id": "o_0009",
+    "headword": "ouskuttaa leukojaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "puhua paljon, soittaa suutaan, valittaa, nalkuttaa Älä sä siin louskuta leukojasi Ville se aina jaksaa louskuttaa leukojaan.",
+        "examples": [
+          "Se asia on nyt päätetty, turha siiton enää leukoja louskuttaa"
+        ],
+        "en_translation": "talk a lot nag complain",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 189
+  },
+  {
+    "id": "o_0010",
+    "headword": "on",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niisson viinaa niissä pulloissa.",
+        "examples": [
+          "Niiston mukava tulla aina välillä käymään meillä,"
+        ],
+        "en_translation": "they, them",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 251
+  },
+  {
+    "id": "o_0011",
+    "headword": "ohan onhan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ohan se vähän kummallista.",
+        "examples": [
+          "Levätään välillä, ohan sitä jo käveltykin,"
+        ],
+        "en_translation": "it is, (s)he is",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0012",
+    "headword": "ohari petos, huiputus; erehdys, vi- katikki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä en maksa etukäteen mitään, sä teet kuitenkin oharin.",
+        "examples": [
+          "Sit me tehtiin ohari ja jätettiin lasku maksamatta. Mä ootin sitä naista koko illan, mut se teki mulle oharit. Sori, nyt tuli pikku ohari. Se koko reissu oli täys ohari."
+        ],
+        "en_translation": "coming late or not at all; a cheat, swindle; a mistake",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0013",
+    "headword": "o h h o h hämmästystä tai epäilystä ilmaiseva huudahdus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ohhoh, onpas lämmintä!",
+        "examples": [
+          "Ohhoh, ei kai sentään!"
+        ],
+        "en_translation": "«expression of surprise or doubt>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0014",
+    "headword": "ohhoijaa väsymistä tai kyllästy- mistä ilmaiseva huudahdus, hoh- hoijaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ohhoijaa, kun väsyttää.",
+        "examples": [
+          "Se oli niin tylsä luento, että ohhoijaa vaan."
+        ],
+        "en_translation": "<used to express yawning>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0015",
+    "headword": "o h j e l m a suunnitelmat, aikeet",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks sulia mitään ohjelmaa viikonloppuna ?",
+        "examples": [
+          "Ei lomalla ny tar\\>ii olla niin hirveesti mitään ohjelmaa. Meillä on ohjelmassa, et ,o - y - e mentäis tuolla mummulassa käymään."
+        ],
+        "en_translation": "plans, intentions",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0016",
+    "headword": "o h o hämmästystä, epäilystä tai pa- hoittelua ilmaiseva huudahdus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Kato, mikä mies!",
+        "examples": [
+          "- Oho!\" Oho, kun on paljon marjoja! Oho, onpas aika kova hinta! Oho, ei kai sua sattunu? \"Oho, anteeks! - Ei se mitään. \""
+        ],
+        "en_translation": "<expression of surprise, doubt, or apology>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0017",
+    "headword": "ohranjyvä silmässä humalassa, juovuksissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Naapurilla tais olla vähän ohranjyvä silmässä,",
+        "examples": [],
+        "en_translation": "drunk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0018",
+    "headword": "ohrapirtelö olut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt maistuis ohrapirtelö.",
+        "examples": [
+          "Vedettiin äkkiä yhet ohrapirtelöt."
+        ],
+        "en_translation": "beer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0019",
+    "headword": "oijoi kipua, harmittelua tai pahoit- telua ilmaiseva huudahdus, voi, voi että, voi voi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oijoi, kun on selkä kipeä.",
+        "examples": [
+          "Oijoi tätä elämää. Oijoi, kävikö pahasti? Oijoi, olipas ikävä juttu."
+        ],
+        "en_translation": "(expression of pain, regret or apology); ouch; oh",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0020",
+    "headword": "oikaista koipensa kuolla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onksekin jo oikassu koipensa ?",
+        "examples": [
+          "Pitäs käydä sitä mummua katsomassa ennen ku se oikasee koipensa."
+        ],
+        "en_translation": "die",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0021",
+    "headword": "oikeasti todella, tosissaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä ny oikeesti sitä hiekkaa syö!",
+        "examples": [
+          "Meetteks te oikeesti ulkomaille? Kyl se oli ihan oikeesti vihanen."
+        ],
+        "en_translation": "really; \"I mean it\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 264
+  },
+  {
+    "id": "o_0022",
+    "headword": "o s",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se opiskelee oikiksessa.",
+        "examples": [
+          "Oikikseen on tosi vaikee päästä."
+        ],
+        "en_translation": "Faculty of Law",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0023",
+    "headword": "oikosulku ajatuksen katkeaminen, hämmentyminen, sekoaminen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Apua, nyt tuli oikosulku!",
+        "examples": [
+          "Mulle tuli oikosulku, että mikäs se teijän lapsen nimi olikaan ? Ei se osannu sanoo mitään, se meni ihan oikosulkuun."
+        ],
+        "en_translation": "being confused or unable to think; \"on the tip of one's tongue\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0024",
+    "headword": "ois(i)- o//a-verbin vartalo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olisi- Ois se hauskaa jos sais sen duunin.",
+        "examples": [
+          "Mä öisin sanonu sille suorat sanat. Te oisitte sopinu yhteen tosi hyvin. Oisiks sä ikinä uskonu ? Oiskohan se ollu joskus heinäkuussa."
+        ],
+        "en_translation": "would be; would have; was, were; had",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0025",
+    "headword": "ojasta allikkoon pahasta tilan- teesta vielä pahempaan, ongel- masta vielä suurempaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä ota enää lisää lainaa, tai sä joudut ojasta allikkoon.",
+        "examples": [
+          "Sit mä tajusin, et me oltiin menty vaan ojasta allikkoon."
+        ],
+        "en_translation": "\"from bad to worse\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0026",
+    "headword": "okei hyvä on, selvä (on), sovittu; hyvin, kunnossa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Nyt mennään!",
+        "examples": [
+          "- Okei.\" No okei, mä teen sen. Älä sä puutu tähän, okei? Onks okei, jos mä poltan? Pannaan lasku puoliks ni se on ihan okei. Mä vaan soitin, että onhan kaikki okei."
+        ],
+        "en_translation": "OK, all right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0027",
+    "headword": "Okka",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hyvä on, selvä (on), sovittu, okei \"Pidäs vähän tota.",
+        "examples": [
+          "- Okka. \""
+        ],
+        "en_translation": "OK, all right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0028",
+    "headword": "oksat pois (niin että) siitä on leikki kaukana, sille ei kukaan O o o O O o o",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "y monen tappelu, että oksat pois.",
+        "examples": [
+          "Se jätkä on niin hullu että oksat pois. Bändi soitti niin että oksat pois."
+        ],
+        "en_translation": "no one can help it; no laughing matter",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0029",
+    "headword": "Oksettaa inhottaa, ällöttää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mua oksettaa pelkkä ajatus.",
+        "examples": [
+          "Tommoset kaljamahaset äijät oikeen oksettaa."
+        ],
+        "en_translation": "to disgust",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0030",
+    "headword": "olan takaa kaikin voimin, kunnol- la, täysillä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Halkeshan se pölkky, ku mä löin sitä oikein olan takaa.",
+        "examples": [
+          "Siel joutu tekemään töitä olan takaa. Nyt sua on huijattu oikein olan takaa,"
+        ],
+        "en_translation": "with all one's strength; badly, very much",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0031",
+    "headword": "ole kiltti vetoava pyyntö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oo nyt niin kiltti ja siivoo toi pöytä.",
+        "examples": [
+          "Ole kiltti ja lakkaa puhumasta siitä asiasta! Kuuntele nyt, ole kiltti!"
+        ],
+        "en_translation": "please",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0032",
+    "headword": "Olevinaan muka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks tää olevinaan joku vitsi?",
+        "examples": [
+          "Ville on olevinaan rikas. Sit siihen tuli joku olevinaan hyvännäkönen jätkä. Se hymyili olevinaan, vaikka oikeesti sitä otti päähän niin helkutisti. Me vaan olevinaan tehtiin töitä, ku pomo tuli paikalle,"
+        ],
+        "en_translation": "as if",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0033",
+    "headword": "Olkkari olohuone",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Viekää ne kamat sinne olkkariin.",
+        "examples": [
+          "Tuolla se nukkuu olkkarin sohvalla,"
+        ],
+        "en_translation": "living room",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0034",
+    "headword": "olla sillai, silleen",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla sukupuoliyhteydessä, rakastella, harrastaa seksiä Ootteks te ollu sillai?",
+        "examples": [
+          "Mä en oo vielä ikinä ollu silleen pojan kanssa,"
+        ],
+        "en_translation": "have sex",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 265
+  },
+  {
+    "id": "o_0035",
+    "headword": "olleskaan ollenkaan, yhtään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kävitteks te olleskaan siellä rannalla ?",
+        "examples": [
+          "Sielloli tyttöjä tuskin ollesjunnu, et se sairaus on vakava."
+        ],
+        "en_translation": "(any) at ali",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0036",
+    "headword": "o l o n e u v o s eläkeläinen; työssä käymätön",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Joku oloneuvos se on, ei se ainakaan töissä käy.",
+        "examples": [
+          "Kuuskytvuotiaana sitä vois alkaa oloneuvokseks. Alkaa jo kyllästyttää tää oloneuvoksena makaaminen."
+        ],
+        "en_translation": "pensioner, senior citizen; unemployed Oluset oluet, kaljat Juotiin terassilla yhet oluset. Nyt tekis oluset hyvää, [(more than one) beer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0037",
+    "headword": "Olusilla oluella, kaljalla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kävin mä olusilla töitten jälkeen.",
+        "examples": [
+          "Eiköhän mennä olusille?"
+        ],
+        "en_translation": "having a beer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0038",
+    "headword": "omaan laskuun omalla kustan- nuksella; omissa nimissä, omaksi hyödykseen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Yhet paukut siellä tarjottiin, mut lisää sai vaan omaan laskuun.",
+        "examples": [
+          "Kivahan sitä on ajella ku ei mee bensat omaan las kuun. Putkimies sano, et ei mitään kuitteja, et hän tekee tän omaan laskuun. Must tuntuu et ne jätkät myi firman tavaroita omaan laskuunsa."
+        ],
+        "en_translation": "at one's own expense; to one's own advantage",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0039",
+    "headword": "omaan pussiin omaksi hyödyk- seen, edukseen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Taitaa ne rahat kuule mennä vaan sun omaan pus siin.",
+        "examples": [
+          "Ville yritti kovasti puhua koko jutun omaan pussiinsa. Mei jän pitäs tehä yhteistyötä, eikä yrittää vaan jokanen pelata omaan pussiin,"
+        ],
+        "en_translation": "to one's own advantage",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0040",
+    "headword": "oma lehmä ojassa oma etu, hyö ty",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onpas se nyt mielin kielin, heti kun on oma lehmä ojassa.",
+        "examples": [
+          "On mul d]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0041",
+    "headword": "o m a t eväät (salaa) mukana tuotu alkoholi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ravintolasta lentää heti ulos, jos on omat eväät mukana.",
+        "examples": [
+          "Bussissa juotiin takapenkillä omia eväitä,"
+        ],
+        "en_translation": "one's own bottle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0042",
+    "headword": "omin nokin, omin(e) nokki- neen yksin, omin avuin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Koko illan sai vain istua omin nokin.",
+        "examples": [
+          "Mä tulin sit yöllä takas omin nokkineen. Kyllä sen ikäsen pitäis tulla jo toimeen omine nokkineen. Sen saat tehdä omin nokkines."
+        ],
+        "en_translation": "alone, on one's own",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0043",
+    "headword": "omis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "omatunto Mullon vähän huono omis siit jutusta,",
+        "examples": [],
+        "en_translation": "conscience",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0044",
+    "headword": "omppu omena",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kauheesti tulee tänä vuonna omppuja.",
+        "examples": [
+          "Nää omput on madonsyömiä,"
+        ],
+        "en_translation": "apple",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0045",
+    "headword": "onks onko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks tää maito vielä hyvää?",
+        "examples": [
+          "Onks toi Villen pikkuveli? Onks ne jo tullu sielt mökiltä?"
+        ],
+        "en_translation": "is, are; has, have (in questions)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0046",
+    "headword": "onkse onko se, onko hän",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onkse totta, et sä oot voittanu lotossa ?",
+        "examples": [
+          "Onkse ny mikään ihme. Mitä toi naapurin äijä selittää, onkse ihan hullu?"
+        ],
+        "en_translation": "is it, is (s)he?; has it, has (s)he?",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0047",
+    "headword": "onnata",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "onnistua, onnistaa Ei tainnu reissu onnata, vai mitä sä murjotat?",
+        "examples": [
+          "Ville yritti iskee sitä muijaa, mut ei se oikein onnannu. Toivottavasti onnaa paremmin tänään. Mä en ekaks meinannu päästä millään läpi, mut sit se lopulta onnas."
+        ],
+        "en_translation": "go well, go right; succeed, manage; be lucky",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 266
+  },
+  {
+    "id": "o_0048",
+    "headword": "onnenmyyrä onnekas, hyväonni- nen ihminen, onnenpekka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Taasko sä voitit, sä oot kyllä oikee onnenmyyrä.",
+        "examples": [],
+        "en_translation": "lucky person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0049",
+    "headword": "o n n e n o n k i j a henkilö, joka etsii omaa etuaan, pyrkyri, huijari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tommoseen onnenonkijaan ei kannata luottaa yhtään.",
+        "examples": [
+          "Tällä alalla on ollu paljon kaikenlaisia onnenonkijoita,"
+        ],
+        "en_translation": "self-seeker, opportunist",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0050",
+    "headword": "Onnenpekka onnekas, hyväonni- nen ihminen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä olin kyllä onnenpekka, ku mä sain sen työpaikan.",
+        "examples": [],
+        "en_translation": "lucky person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0051",
+    "headword": "onnessaan onnellinen, onnellise- na",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niina oli onnessaan, ku se pääs ylioppilaaks.",
+        "examples": [
+          "Se vaan itki ihan onnessaan. No ootpas sä nyt onnessas."
+        ],
+        "en_translation": "happy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0052",
+    "headword": "onnesta kankea(na) onnellinen, onnellisena, onnessaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Äiti oli ihan onnesta kankee, ku kuuli et siit tulee mummi.",
+        "examples": [
+          "Mä luin sen kirjeen onnesta kankeena."
+        ],
+        "en_translation": "happy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0053",
+    "headword": "onnesta soikea(na) onnellinen, onnellisena, onnessaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei sil tarvinnu ku vähän hymyillä, ni se oli onnesta soikee.",
+        "examples": [
+          "Kaikki hölmöt vaan tekee töitä onnesta soikeena ihan surkeella palkalla. Mä en voi , , soikeena onnesta!"
+        ],
+        "en_translation": "happy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0054",
+    "headword": "o n n e t o n",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huono, surkea, kelvoton Toi oli tosi onneton yritys.",
+        "examples": [
+          "Miten joku voi kuunnella tämmöstä onnetonta musaa? Sit se yritti lepyttää mua jollain onnettomilla kukilla,"
+        ],
+        "en_translation": "bad, lousy, useless",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0055",
+    "headword": "onsku",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "onnellinen Ooksä nyt onsku ?",
+        "examples": [
+          "Mä olin ihan onskuna, ku mä kuulin ne tulokset,"
+        ],
+        "en_translation": "happy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0056",
+    "headword": "OO ole",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oo hiljaa!",
+        "examples": [
+          "Oos ny vähän aikaa paikallas. En mä oo mitään tehny. Etteks te oo käy ny siellä?"
+        ],
+        "en_translation": "be; have",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0057",
+    "headword": "o o k o o OK, okei; hyvä on, selvä (on), sovittu; hyvin, kunnossa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Tuu sit kaheksalta.",
+        "examples": [
+          "— Ookoo.\" Ookoo, ja sit aletaan töihin. Ei tartte maksaa, se on ihan ookoo näin."
+        ],
+        "en_translation": "OK, all right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0058",
+    "headword": "ooksä oletko sinä, ootko sä, ootsä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ooksä tosissas?",
+        "examples": [
+          "Ooksä lukenu sen kirjan?"
+        ],
+        "en_translation": "(singular) are you; have you",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0059",
+    "headword": "OOlrait hyvä (on)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Käänny sit tost vasemmalle.",
+        "examples": [
+          "- Oolrait!\" Oolrait, missä sit nähtäs? Ei sitä tartte jännittää, se on ihan oolrait tyyppi."
+        ],
+        "en_translation": "OK, all right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0060",
+    "headword": "OOn olen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Moi, mä oon Niina.",
+        "examples": [
+          "Mä oon kuullu ton ennenkin. Oon mä ny sen verran eläny, etten mä tommosta usko."
+        ],
+        "en_translation": "I am; I have",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0061",
+    "headword": "oorait, oosprait hyvä (on), ool- rait",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oorait, ja eiköhän pidetä nyt tauko. \"Autaks sä mua vähän?",
+        "examples": [
+          "- Oosprait.\""
+        ],
+        "en_translation": "OK, all right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 267
+  },
+  {
+    "id": "o_0062",
+    "headword": "OOt olet",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sä oot ihana.",
+        "examples": [
+          "Sä oot taas jättäny oven auki. No oot sä sen nähny, eksä sen vertaa muista? you have]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 268
+  },
+  {
+    "id": "o_0063",
+    "headword": "osake",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks tää vuokralla vai osake?",
+        "examples": [
+          "Meil on kauheet velat tästä osakkeesta,"
+        ],
+        "en_translation": "flat/apartment in a condominium",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 268
+  },
+  {
+    "id": "o_0064",
+    "headword": "Ottaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "h e r m o o n hermostuttaa, suututtaa, käydä hermoille Perhana, ku ottaa hermoon.",
+        "examples": [
+          "Mua otti hermoon se kitinä,"
+        ],
+        "en_translation": "be nervous, angry or annoyed",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0065",
+    "headword": "Ottaa iisisti rauhoittua, ottaa rau- hallisesti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei täss oo mitään hätää, ota iisisti!",
+        "examples": [
+          "Mä luulin et isä suuttus, mut se ottikin ihan iisisti. Sä voisit ottaa tän jutun vähän iisimmin."
+        ],
+        "en_translation": "to take it easy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0066",
+    "headword": "ottaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ilo irti pitää hauskaa, suhtautua iloisesti, löytää asiasta hyvät puolet Tänään mä otan kyllä ilon irti!",
+        "examples": [
+          "Sun pitäs ottaa vähän iloo irti irti ku ei ajattele turhia,"
+        ],
+        "en_translation": "have fun; look at the bright side",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0067",
+    "headword": "Ottaa itseensä loukkaantua, pa- hastua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä nyt ota ittees!",
+        "examples": [
+          "Mutsille ei voi sanoo mitään, ku se ottaa sen heti itteensä."
+        ],
+        "en_translation": "be hurt, be offended",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0068",
+    "headword": "Ottaa järki käteen ajatella, suh- tautua järkevästi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kyllä Ville sen sit ymmärsi ku se otti järjen käteen.",
+        "examples": [
+          "Ota ny hyvä ihminen järki kätees!"
+        ],
+        "en_translation": "think, rethink; use common sense",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0069",
+    "headword": "ottaa kaaliin ottaa päähän, aivoon",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Hitto ku ottaa kaaliin, ku pitää lähtee sinne töihin,",
+        "examples": [],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0070",
+    "headword": "Ottaa koville olla vaikeaa, raskas- ta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Noi yövuorot ottaa joskus koville.",
+        "examples": [
+          "Niinalla otti aika koville ne kirjotukset."
+        ],
+        "en_translation": "have a hard time",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0071",
+    "headword": "ottaa kunnian päälle loukata kunniaa, käydä kunnialle, käydä kunnian päälle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mua ainakin ottas kunnian päälle, jos ei oo itellä rahaa maksaa.",
+        "examples": [
+          "Kyllä työttömyys ottaa miehen kunnian päälle,"
+        ],
+        "en_translation": "hurt one's pride",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0072",
+    "headword": "ottaa kunnon päälle väsyttää, käydä voimille, käydä kunnon päälle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se ylämäki otti pahasti kunnon päälle,",
+        "examples": [],
+        "en_translation": "to exhaust, threaten one's fitness",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0073",
+    "headword": "Ottaa kupoliin ottaa päähän, ai- voon",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tietsä, mua alkaa ottaa tosissaan kupoliin, ku sä oot aina myöhässä,",
+        "examples": [],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0074",
+    "headword": "Ottaa kuppia juoda viinaa, ryypä- tä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä en oo ottanu kuppia puoleen vuoteen.",
+        "examples": [
+          "Otettiin vähän kuppia poikien kanssa,"
+        ],
+        "en_translation": "drink alcohol",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 269
+  },
+  {
+    "id": "o_0075",
+    "headword": "ottaa lunkisti ottaa rauhallisesti, rennosti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä jännitä, ota vaan ihan lunkisti.",
+        "examples": [
+          "Mä päätin ottaa sen työn tosi lunkisti."
+        ],
+        "en_translation": "to take it easy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0076",
+    "headword": "ottaa luonnolle, luonnon pääl- le koetella itsetuntoa, käydä kun- nialle, käydä luonnolle; koetella rohkeutta, sisua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Saakeli ku mulla otti luonnolle, kun toiset vaan meni ohi.",
+        "examples": [
+          "Laskuvarjolla hyppääminen ottaa luonnon päälle,"
+        ],
+        "en_translation": "hurt one's pride, try one's courage",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0077",
+    "headword": "Ottaa miestä taklata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siinä pelissä otettiin miestä kunnolla.",
+        "examples": [
+          "Ota miestä äläkä väistele!"
+        ],
+        "en_translation": "to tackle, body check (in football, etc.)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0078",
+    "headword": "Ottaa nokkiinsa loukkaantua, pa- hastua, ottaa itseensä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se kaveri tais ottaa nokkiinsa niistä Villen jutuista.",
+        "examples": [
+          "Ei tommosista kannata ottaa nokkiinsa,"
+        ],
+        "en_translation": "be hurt, be offended",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0079",
+    "headword": "Ottaa nuppiin suututtaa, harmit- taa, ottaa päähän, ottaa aivoon",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mikä sua nyt ottaa nuppiin ?",
+        "examples": [
+          "Toi proffa on ottanu mua nuppiin jo pitkään,"
+        ],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0080",
+    "headword": "ottaa ohraleipä käydä huonosti, kalpaten, ohra(i)sesti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt meille otti ohraleipä.",
+        "examples": [
+          "Muista käyttää kortsua, tai muuten voi vielä ottaa ohraleipä,"
+        ],
+        "en_translation": "go wrong, go badly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0081",
+    "headword": "ottaa onkeensa ottaa opikseen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ota ny onkees, mitä mä sulle saosata ottaa onkeensa,",
+        "examples": [],
+        "en_translation": "take heed; learn a lesson",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0082",
+    "headword": "ottaa pannuun, pattiin suutut- taa, harmittaa, ottaa päähän, ai- voon",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei sun mulle tartte rähjää, jos sua ottaa pannuun.",
+        "examples": [
+          "Helkkari, ku ottaa pattiin ne lisäverot!"
+        ],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0083",
+    "headword": "ottaa pienet ottaa ryyppy, huikka, kulaus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Otahan tosta pienet.",
+        "examples": [
+          "No ei me oteta ku yhet pienet. Sil äijäl oli pullo povarissa, ja siit se otti aina välillä pienet,"
+        ],
+        "en_translation": "take a swig, have a drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0084",
+    "headword": "Ottaa pitkät lähteä pois, häipyä, karata, ottaa hatkat",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Heti ku mä pääsen koulusta, mä otan pitkät tästä kaupungista.",
+        "examples": [
+          "Ottasit pitkät siitä duunista, jos siin kerran on niin huono palkka. Nyt otetaan pitkät, ennenku vartijat tulee!"
+        ],
+        "en_translation": "leave, go away; quit",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0085",
+    "headword": "Ottaa pultit suuttua, raivostua, olla vihainen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei tommosesta pikkujutusta kannata ottaa pultteja.",
+        "examples": [
+          "Mutsi otti kauheet pultit, ku mä tulin myöhässä himaan,"
+        ],
+        "en_translation": "become angry",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0086",
+    "headword": "Ottaa päähän suututtaa, hermos- tuttaa, ottaa hermoille",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sua taitaa ottaa vähän päähän ?",
+        "examples": [
+          "Mua otti päähän ihan älyttömästi ne ylinopeussakot."
+        ],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0087",
+    "headword": "Ottaa raskaasti pahoittaa mielen- sä, pahastua, masentua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niina tais ottaa ne tulokset aika raskaasti.",
+        "examples": [
+          "En mä ois kertonu koko juttua, jos mä olisin tienny, et sä otat sen niin raskaasti,"
+        ],
+        "en_translation": "become depressed; be hurt, be offended",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 270
+  },
+  {
+    "id": "o_0088",
+    "headword": "Ottaa stressiä stressaantua, stres- sata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sä saat vielä jonkun mahahaavan, ku sä otat stressiä joka asiasta.",
+        "examples": [
+          "Hei, älä ny ota stressiä!"
+        ],
+        "en_translation": "be stressed",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 271
+  },
+  {
+    "id": "o_0089",
+    "headword": "Ottaa suihin",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "antaa suuseksiä (miehelle) Ota suihin!",
+        "examples": [
+          "Sit mä otin siltä jätkältä suihin,"
+        ],
+        "en_translation": "perform fellatio, give a blow job",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 271
+  },
+  {
+    "id": "o_0090",
+    "headword": "Ottaa tiukille tehdä tiukkaa, olla tiukilla, ottaa koville",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Hitto, ku otlu otti tiukille päästä ruotsista läpi.",
+        "examples": [],
+        "en_translation": "have a hard time",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 271
+  },
+  {
+    "id": "o_0091",
+    "headword": "Ottaa ylös kirjoittaa muistiin, pan- na ylös",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Meidän pitäs ottaa sun tiedot ylös.",
+        "examples": [
+          "Otit sä sen osotteen ylös?"
+        ],
+        "en_translation": "take notes, write down",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 271
+  },
+  {
+    "id": "o_0092",
+    "headword": "oukkidoukki",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hyvä on, selvä (on), sovittu, okei Oukkidoukki, mä tuun sitten.",
+        "examples": [],
+        "en_translation": "OK, all right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 271
+  },
+  {
+    "id": "o_0093",
+    "headword": "o v i m i k k o portsari, ovimies, ovella oleva lipuntarkastaja tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ovimikko repi liput.",
+        "examples": [
+          "Anna tolle ovimikolle vähän tippiä. Ne tarttee ovimikkoja siihen konserttiin,"
+        ],
+        "en_translation": "doorman; bouncer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 271
+  },
+  {
+    "id": "o_0094",
+    "headword": "onnistumisesta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kyllä multa sämpylät syntyy 'osaan leipoa sämpylöitä'.",
+        "examples": [
+          "Eiköhän tästä vielä kirjahylly synny 'tule, valmistu'."
+        ],
+        "en_translation": "<of being able to do sth>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 410
+  },
+  {
+    "id": "o_0095",
+    "headword": "oloisesti tai turhanpäiten, vehdata (3)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ne ukot jäi taas suustaan kiinni vehtailemaan.",
+        "examples": [
+          "Älä nyt enää vehtaile siinä, osta vaan se kämppä!"
+        ],
+        "en_translation": "delay, linger, dawdle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "o",
+    "source_page": 471
+  }
+]

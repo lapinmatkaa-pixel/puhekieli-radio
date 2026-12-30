@@ -1,0 +1,1133 @@
+[
+  {
+    "id": "u_0001",
+    "headword": "udut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "p S f , se meni kännissä duuniin,",
+        "examples": [],
+        "en_translation": "(be) dismissed, fired",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 51
+  },
+  {
+    "id": "u_0002",
+    "headword": "uju 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "temppu, pila, kepponen, juitsu; petkutus, huijaus Tehään likoille pikku juju!",
+        "examples": [
+          "En mä sun jujuus mene, ei kukaan tollasta usko. Älä yritä tarjota tollasta läpinäkyvää jujua!"
+        ],
+        "en_translation": "trick, joke",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 105
+  },
+  {
+    "id": "u_0003",
+    "headword": "ujuttaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "petkuttaa, puijata, keksiä kepponen, jymäyttää, narrata, huijata Se myyjä jujutti meitä, tää levy on piraatti.",
+        "examples": [
+          "Pääsin vähän jujuttaan mokee ja tekeen vanhanaikasen."
+        ],
+        "en_translation": "to trick, cheat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 105
+  },
+  {
+    "id": "u_0004",
+    "headword": "ukolauta, jukoliste",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kirosana: juukeli, juupeli, peijakas, jumaliste, j umankauta, jumankekka, jumatsukka Jukolauta, kun ottaa aivoon!",
+        "examples": [
+          "Ei tässä jukolauta mikään muukaan auta, kun vaan yrittää ettiä töitä jostain. Painukaa siitä jukoliste helvettiin! Voi jukoliste, mitä menit munimaan!"
+        ],
+        "en_translation": "<mild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 105
+  },
+  {
+    "id": "u_0005",
+    "headword": "ukra, jukranpujut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lievä kirosana tai harmittelu-, hämmästely-, ihastelutms. sana: juku, jukupätkä, jummi Voi jukra!",
+        "examples": [
+          "Jukra, että kiskasin selvästä paikasta ohi maalin! Voihan jukranpujut, miten surkee mäihä!"
+        ],
+        "en_translation": "\"gee\", \"Jesus!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 105
+  },
+  {
+    "id": "u_0006",
+    "headword": "ukran",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "erittäin, tavattoman, kovin Oli muuten jukran jännä elokuva.",
+        "examples": [
+          "Meillä oli jukran kivaa yhessä!"
+        ],
+        "en_translation": "very",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 106
+  },
+  {
+    "id": "u_0007",
+    "headword": "uollon, tuolton 1 tuolla on, tuol- ta on, tuolle on (pron.)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No tuollon ainaski rahaa kun roskaa, vippaa siltä!",
+        "examples": [
+          "Tuolton kuollu molemmat vanhemmat. Tuollon annettu väärää lannosta, koska se vaan työntää vartta eikä kuki ollenkaan."
+        ],
+        "en_translation": "that; she, he",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 443
+  },
+  {
+    "id": "u_0008",
+    "headword": "u o m m o i n e n ilmaisemassa liki- määrää: noin, suunnilleen, tuollai- nen, tollanen, tommoinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se oli tuommonen parikiloinen hauki.",
+        "examples": [
+          "Juna oli tuommosen vartin verran myöhässä. Se hävinny toiseks tulleelle tuommoset pari minuuttia."
+        ],
+        "en_translation": "around, about, roughly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 443
+  },
+  {
+    "id": "u_0009",
+    "headword": "uota täsmentämässä tai jatkamas- sa puheenvuoroa, ilmaisemassa miettimistä tai epäröintiä: (2) tota, tota noin, tuota noin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitenkäs se on, tuota, lähetkö mukaan?",
+        "examples": [
+          "Tuota, tuli tässä mieleen, ettäpitäskö vielä kävästä kaupassa?"
+        ],
+        "en_translation": "well, um, \"you know\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 443
+  },
+  {
+    "id": "u_0010",
+    "headword": "uota noin täsmentämässä taijat- kamassa puheenvuoroa, ilmaise- massa miettimistä tai epäröintiä: (2) tota, tuota, tota noin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Voisiks sä, noin, jospa ruvetaankin sitten jatkamaan tätä kokousta.",
+        "examples": [
+          "Voitaiskohan, tuota noin, jättää tällä kertaa kahvitauko väliin?"
+        ],
+        "en_translation": "well, um, \"you know\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 444
+  },
+  {
+    "id": "u_0011",
+    "headword": "urpavärkki",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmisen suusta ja kasvoista: kuono, naama, lärvi, pläsi, pärstä, turpa Tolia ukolla on hirveen näkönen turpavärkki.",
+        "examples": [
+          "Piä se turpavärkkis jo kiinni! Tekis mieli vähän muotoilla sun turpavärkkiäs."
+        ],
+        "en_translation": "face; mouth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 445
+  },
+  {
+    "id": "u_0012",
+    "headword": "urpeen alla haudattu, haudassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Penakin on sitten jo turpeen alla.",
+        "examples": [
+          "Turpeen alle myö kaikki täältä lähetään."
+        ],
+        "en_translation": "buried, in the grave",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 445
+  },
+  {
+    "id": "u_0013",
+    "headword": "urvallaan kasvot maata vasten, naamallaan, nenällään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuolla se jätkä makaa ojassa turvallaan.",
+        "examples": [
+          "Pena kaatu kännissä turvalleen."
+        ],
+        "en_translation": "face down, on one's face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 445
+  },
+  {
+    "id": "u_0014",
+    "headword": "urvenuija",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "yksitotisesta ja tyhmästä maalaisesta varsinkin kaupunkilaisen silmin, landepaukku; maanviljelijä, maajussi, jyväjemmari Toi on varmaan joku helkutin turvenuija, kun se törttöillee liikenteessä.",
+        "examples": [
+          "Taas ajo pihaan bussilastillinen jotakin turvenuijia."
+        ],
+        "en_translation": "stupid peasant",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 445
+  },
+  {
+    "id": "u_0015",
+    "headword": "urvota lihota, paisua, pöhöttyä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Miten sä oot päästäny ittes turpoomaan non näköseks?",
+        "examples": [
+          "Pirrekin on turvonnu ihan hirveesti,"
+        ],
+        "en_translation": "gain weight; swell, bloat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 445
+  },
+  {
+    "id": "u_0016",
+    "headword": "us(s)ahtaa erilaisista syistä syn- tyvistä lyhyistä vaimeahkoista äänistä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se asiakas vaan tusahti jotain ja painu ovet paukkuen ulos.",
+        "examples": [
+          "Toi yks raketti vaan tussahti eikä oli tussahtanu kännissä kuonolleen johkin lumipenkkaan. Liekit oikeen tussahti piipusta,"
+        ],
+        "en_translation": "to thud, thump",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 446
+  },
+  {
+    "id": "u_0017",
+    "headword": "ufoilla",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "käyttäytyä oudosti, omituisesti, hullusti Älähän nyt rupee ufolleen siinä!",
+        "examples": [
+          "Mitähän toikin tyyppi täällä ufoilee ?"
+        ],
+        "en_translation": "behave in a strange way",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0018",
+    "headword": "uida (kiinni) liiveihin haastaa rii- taa; käydä johonkuhun käsiksi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä hän sä jätkä rupee uimaan liiveihin!",
+        "examples": [
+          "Se kaveri meinas uia kiinni lii veihin."
+        ],
+        "en_translation": "pick a quarrel, ask for trouble",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0019",
+    "headword": "uikkarit uimahousut tai -puku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pitäs ostaa ens kesäks uudet uikkarit.",
+        "examples": [
+          "Se oli tosi komee jätkä pelkissä uikkareissa. En mä voi uikkarit ja lassa tästä mihinkään lähtee."
+        ],
+        "en_translation": "swimsuit, swimming trunks",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0020",
+    "headword": "Ukkeli pieni mies, ukko, (iso)isä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ovella kävi joku kumma ukkeli.",
+        "examples": [
+          "Mitä helkuttia se ukkeli taas rähjää? Mitäs teijän ukkelille kuuluu?"
+        ],
+        "en_translation": "short man, elderly man; father, grandfather",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0021",
+    "headword": "Ukko 1 vanha mies, äijä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitähän toikin ukko täällä hortoilee ?",
+        "examples": [
+          "Joku U,u ö t o - - n - äi- ]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0022",
+    "headword": "u k k o m i e s naimisissa oleva mies",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Jokos sustakin on tullu ukkomies ?",
+        "examples": [
+          "Eipä tässä enää näin ukkomiehenä tarvi riennoissa juosta,"
+        ],
+        "en_translation": "married man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0023",
+    "headword": "ukkoutua, ukkoontua 1 miehes- tä; vanheta, ukottua (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Rupee toi meijän iskäkin kait ukkoutuun, kun se ei kuulekaan mitään.",
+        "examples": [
+          "Mä satuin näkeen yhen mun entisen open, mut johan oli mies ukkoontunu, selkä kumarassa kulki, [(of men) become older, age] 2 miesval-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 458
+  },
+  {
+    "id": "u_0024",
+    "headword": "Ukkovarvas isovarvas",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mun ukkovarpaan kynsi lähtee kohta irti. veellä ukkovarpaaseen,",
+        "examples": [],
+        "en_translation": "big toe",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0025",
+    "headword": "ukottua 1 miehestä: vanheta, uk- koutua, ukkoontua (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pitäis kai vähän ruveta harrastaan jotakin jumppaa, ettei ukottuis niin nopeesti.",
+        "examples": [
+          "Ei sillä enää ees kulli seiso, se on ukottunu, saakeli! Tääkin hirviseura alkaa vaan ukottua, kun ei nuorta polvee oikeen taho tulla porukoihin, [(of men) become older, age] 2 miesvaltaistua, tulla"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0026",
+    "headword": "ulalla hämmentynyt, ymmällään, ulkona, pihalla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä olin koko luennon ajan ihan ulalla.",
+        "examples": [
+          "Musta toi juttu meni vähän ulalle,"
+        ],
+        "en_translation": "lost, confused, astonished",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0027",
+    "headword": "ulkomaanpelle",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ulkomaalainen Joku hemmetin ulkomaanpelle tuli siihen kyseleen tietä.",
+        "examples": [
+          "Se tyyppi tais olla niitä ulkomaan pellejä,"
+        ],
+        "en_translation": "foreigner, immigrant",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0028",
+    "headword": "ulkona 1 hämmentynyt, ymmäl- lään, pihalla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Toi sekopää on ihan ulkona koko hommasta.",
+        "examples": [
+          "Mä oon tosta fyssasta nyt kyllä vähän ulkona. Puolet porukasta oli heti ihan ulkona, kun maikka rupes lal j i l i ilkk not with sb] 2 rentoutumassa kodin"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0029",
+    "headword": "ulkopuolella, ravintolassa, tanssi- massa, viettämässä iltaa jossakin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Käytäs mekin joskus ulkona syömässä.",
+        "examples": [
+          "Oltiin naisporukassa illalla vähän ulkona hurvittelemassa."
+        ],
+        "en_translation": "eating out, out partying",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0030",
+    "headword": "Ullakko pää, aivot, vintti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ton jätkän ullakko taitaa vähän heittää.",
+        "examples": [
+          "Onks sulia ulakko ihan pimeenä?"
+        ],
+        "en_translation": "head, mind, brain",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0031",
+    "headword": "Ulos rentoutumaan, viettämään va- paa-aikaa kodin ulkopuolelle, ra- vintolaan, tanssimaan tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mentäskö tänään ulos syömään ?",
+        "examples": [
+          "Me päätettiin lähtee työkavereitten kans illalla ulos."
+        ],
+        "en_translation": "(to go) out to party or to eat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0032",
+    "headword": "ulostaa heittää, järjestää, toimittaa ulos",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Noi häiriköt pitäis jotenkin ulostaa täältä kapakasta.",
+        "examples": [
+          "Se lunttaaja ulostettiin salista,"
+        ],
+        "en_translation": "throw out; chase away",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0033",
+    "headword": "ummet ja lammet asioista: kai- kenlaista, paljon, sitä ja tätä, yhtä ja toista; liikaa, joutavia",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Taas se juoruakka tarinoi täällä täällä ummet ja lammet.",
+        "examples": [
+          "Multa kyseltiin siinä työpaikkahaastattelussa ummet ja lammet,"
+        ],
+        "en_translation": "this and that (and the other thing)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 459
+  },
+  {
+    "id": "u_0034",
+    "headword": "umpihumalassa, -kännissä, -tunnelissa vahvasti, tolkutto- masti humalassa, kännissä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pena ajo autonsa umpihumalassa mettään.",
+        "examples": [
+          "Ei oo järkee juua ittensä umpihumalaan. Tulit pikkujoulusta taas umpikännissä! Eno juo itteni ik ii K k k nelissa."
+        ],
+        "en_translation": "severely drunk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0035",
+    "headword": "umpikiero erittäin, läpeensäkiero, katala, petollinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sen umpikieron savolaisukon kanssa en kyllä rupee mihkään kauppoihin.",
+        "examples": [
+          "Kaikki äijät on umpikieroja paskiaisia, vieraissa ne juoksee, mut kotona ollaan niin pulmusia,"
+        ],
+        "en_translation": "extremely sly and cunning, underhand",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0036",
+    "headword": "umpisuoli umpilisäke",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mulla oli umpisuolen tulehus ja mut leikattiin.",
+        "examples": [
+          "Se umpisuoli pääs puhkeemaan, ja nous hirveen kova kuume."
+        ],
+        "en_translation": "vermiform appendix",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0037",
+    "headword": "unikeko",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pitkään (aamulla) tai paljon nukkuva ihminen Ylös jo siitä, senkin unikeko!",
+        "examples": [
+          "Herätä se saakutin unikeko sieltä jo syömään."
+        ],
+        "en_translation": "sleepyhead",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0038",
+    "headword": "unta kaaliin, palloon nukahta- misesta, nukkumisesta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Eiköhän tollanen pöhnäjo tuo unta kaaliin.",
+        "examples": [
+          "Nyt täytys jo lähtee vetään unta palloon,"
+        ],
+        "en_translation": "(fall or go) asleep, to sleep",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0039",
+    "headword": "upota 1 tehota, miellyttää; saada uskomaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Bändin musa uppos porukoihin.",
+        "examples": [
+          "Toi surkee selitys ei uppoo meikäläiseen, [to appeal, work; to be credible] 2 kulua, mennä ra-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0040",
+    "headword": "upottaa sijoittaa, tuhlata, hukut- taa, hukata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Paljonko oot valmis Upottaan tommosen rähjän remonttiin rahojas ?",
+        "examples": [
+          "Se jätkä upottaa kaikki rahansa viinaan ja naisiin. Ei sun kannata upottaa mursquander; invest]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0041",
+    "headword": "uppeluksissa uponneena, upok- sissa, kokonaan veden pinnan alla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuolla järven pohjassa se vene nyt on uppeluksissa.",
+        "examples": [
+          "Joku tukki oli noussu uppeluksista, ja me törmättiin siihen. Pena putos laiturilta ja jäi vähäks aikaa uppeluksiin."
+        ],
+        "en_translation": "under water",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0042",
+    "headword": "uppista(keikkaa), upsista päi- vittelevä tms. huudahdus etenkin lapselle puhuttaessa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Otetaan sut syliin, uppistakeikkaa!",
+        "examples": [
+          "Uppista, kävipä hassusti! Upsista, kaatuko muki, äiti auttaa!"
+        ],
+        "en_translation": "(used when talking empathetically to a child), oops",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0043",
+    "headword": "ups, upsis(ta) huudahdus köm- mähdyksen sattuessa: oho, hups(ista)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ups, anteeks kun tässä tönäsin!",
+        "examples": [
+          "Upsista, tais tulla pikku moka!"
+        ],
+        "en_translation": "oops, oh",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0044",
+    "headword": "uraputki työuralla (hyvin) etene- minen, virkaputki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä oon päässy uraputkessa aika hyvin ylöspäin.",
+        "examples": [
+          "Se uus pyrkyri aattelee vaan omaa uraputkeensa,"
+        ],
+        "en_translation": "career progress",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0045",
+    "headword": "urheilla tehdä jotakin varomaton- ta, liian vaarallista, uhkarohkeata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Terveyden kustannuksella ei piä urheilla.",
+        "examples": [
+          "Älähän mee urheilemaan sinne rotkon reunalle! Ei kannata mennä urheileen noille heikoille jäille,"
+        ],
+        "en_translation": "do sth dangerous or foolhardy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0046",
+    "headword": "urku auki lujaa, täysillä ajamises- ta: hanat auki, urut auki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Helkutti vie, pistäs urku auki, kyllä tietä piisaa!",
+        "examples": [
+          "Ei muuta kun urku auki ja menoks!"
+        ],
+        "en_translation": "at full speed",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 460
+  },
+  {
+    "id": "u_0047",
+    "headword": "urpomagneetti",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihminen, joka vetää urpoja seuraansa Voi sua onnetonta urpomagneettia, miten sä osaatkin aina haalia tollasia kusipäitä äijiä!",
+        "examples": [],
+        "en_translation": "idiot magnet, moron magnet",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0048",
+    "headword": "urputtaa valittaa, purnata; soittaa (aiheetta) suutaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tee työs kunnolla, niin ei kukaan pääse urputtaan sulle.",
+        "examples": [
+          "Muksut urputtaa kotona millon mistäkin,"
+        ],
+        "en_translation": "complain, nag; ask for trouble",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0049",
+    "headword": "urut auki lujaa, täysillä ajamises- ta: hana auki, urku auki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks sun pakko päästää aina urut auki?",
+        "examples": [
+          "Pistäs urut auki, niin mentiin!"
+        ],
+        "en_translation": "at full speed",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0050",
+    "headword": "urvelo",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "yksinkertainen ihminen, tyhmä, typerys, kaheli, hölmö, tollo, ääliö, urpo, uuno Eihän toi urvelo käsitä näitä hommia!",
+        "examples": [
+          "Ei tollasta urveloo pitäs kentälle päästää,"
+        ],
+        "en_translation": "stupid; idiot",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0051",
+    "headword": "Usa Amerikka, Yhdysvallat",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Me tultiin just Usasta.",
+        "examples": [
+          "Broidi lähtee syksyllä Usaan vaihtariks."
+        ],
+        "en_translation": "the USA",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0052",
+    "headword": "usalainen amerikkalainen, jenk- kiläinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks toi joku vanha usalainen auto?",
+        "examples": [
+          "Täällä kävi eilen joitakin usalaisia."
+        ],
+        "en_translation": "from the US, American",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0053",
+    "headword": "ussa uskonto (oppiaineena)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Musta ussa on tylsää.",
+        "examples": [
+          "Onks meillä tänään muka ussaa ? Mitä läksyä"
+        ],
+        "en_translation": "g ( subject)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0054",
+    "headword": "utareet naisen rinnat, tissit, hinkit, meijerit, daisarit",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kato, miten makeet utareet tolia mimmillä on!",
+        "examples": [
+          "Sillä naisella oli mahtavat utareet."
+        ],
+        "en_translation": "breasts",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0055",
+    "headword": "uue-",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "uusi-sanan vartalo uude- Mä luulin sun autoo ihan uueks.",
+        "examples": [
+          "Kyllä kai uuella pyörällä kelpaa ajaa. Saanko mä uuen jätskin ? Systeri haaveilee uuesta asunnosta. Onks sulia uuet silmälasit?"
+        ],
+        "en_translation": "new",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0056",
+    "headword": "uuelleen, uuestaan uudelleen, uudestaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sanopas toi uuelleen, niin saat turpiis!",
+        "examples": [
+          "Koko homma pitää tehä uuelleen. Tullaan tänne joskus uuestaan!"
+        ],
+        "en_translation": "again",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0057",
+    "headword": "u u n o hölmö, tyhmä, mäntti, toope; typerys, ääliö, urpo, urvelo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Toi uus tyyppi taitaa olla vähän uuno.",
+        "examples": [
+          "Eiks toi uuno tajuu mitään ? Ei tollaselle uunolle kannata mitään selittää."
+        ],
+        "en_translation": "stupid; idiot",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0058",
+    "headword": "uusiin puihin uudistamisesta, uu- deksi, uudenlaiseksi tekemisestä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pistetäänkö koko keittiö uusiin puihin ?",
+        "examples": [
+          "Tän lehen asu on pantu näköjään kokonaan uusiin puihin."
+        ],
+        "en_translation": "(to be) reformed, renewed, reshaped",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  },
+  {
+    "id": "u_0059",
+    "headword": "uutta suoleen uuden hankkimi- sesta (vanhan tai entisen) tilalle; uudelleen yrittämisestä (epäonnen jälkeen)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei muuta kun siitä vaan uutta suoleen, jos entinen kundikaveri lähti läiskiin.",
+        "examples": [
+          "Mitä siinä murehit yhestä takaiskusta, uutta suoleen vaan!"
+        ],
+        "en_translation": "(to get) a new one; (to try) again",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "u",
+    "source_page": 461
+  }
+]

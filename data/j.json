@@ -1,0 +1,3636 @@
+[
+  {
+    "id": "j_0001",
+    "headword": "J ja 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epäröintiä tai puheenvuoron jatkumista ilmaisemassa Siin on sit tämmönen pitkä lanka niinku ja, ja siihen tulee ne koukut sitten, ja... ja, ja, mitäs mun pitikään sanoo sitten ?",
+        "examples": [],
+        "en_translation": "cused to express hesitation or continuation»",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 96
+  },
+  {
+    "id": "j_0002",
+    "headword": "jaa 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hämmästynyt, harmistunut, välinpitämätön tms. vastaus, ilmaisemassa että asia on uusi: aha (2), ai (3), ai jaa, jaaha, vai niin, en tiennytkään Jaa, vai niin se sitten on? \"Mä sain kaks tonnia veronpalautusta - Jaa, sehän vasta on J hauskaa!\" \"Matikankokeista tuli vaan vitonen.",
+        "examples": [
+          "- Jaa. \" \"Nyt on kyllä sun vuoros hakee posti. - Jaa.\""
+        ],
+        "en_translation": "oh (yeah), aha, right, I see",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 96
+  },
+  {
+    "id": "j_0003",
+    "headword": "jaa-a",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epäröintiä, harkintaa tms. ilmaisemassa: jaa (2) Jaa-a, mitähän sitten tekis seuraavaks?",
+        "examples": [
+          "Jaa-a, arvaakohan enää mennä noille kevätjäille? Mitähän tästäkin vielä tulee, jaa-a?"
+        ],
+        "en_translation": "<expression of hesitation or consideration»",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 96
+  },
+  {
+    "id": "j_0004",
+    "headword": "jaa jaa 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kummastelua tai päivittelyä ilmaisemassa Jaa jaa, mitähän ne herrat vielä keksii tavallisen duunarin päänmenoksi Jaa jaa, oli nekin aikoja siilon ennen vanhaan.",
+        "examples": [],
+        "en_translation": "<expression of surprise or wondering»",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 96
+  },
+  {
+    "id": "j_0005",
+    "headword": "jahka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "viitattaessa tulevaan aikaan: kunhan, kun, sitten kun Kyllä mä teen sen, jahka kerkiän.",
+        "examples": [
+          "Kyllä se poika vielä oppii, jahka ikää karttuu. Tullaan, jahka keretään."
+        ],
+        "en_translation": "when, as soon as",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 97
+  },
+  {
+    "id": "j_0006",
+    "headword": "jakaa, jaella (persettä, tava- raansa)",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "naisesta: antautua helposti tai useasti sukupuoliyhdyntään useille, antaa naida Se kimuli jakaa joka jätkälle.",
+        "examples": [
+          "Ne akat jako persettä kaikille, kunhan tarjos niille viinaa. Se mimmi jakelee tavaraansa kelle vaan."
+        ],
+        "en_translation": "(of females) consent to sex",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 97
+  },
+  {
+    "id": "j_0007",
+    "headword": "jakamista",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "asiaan puuttumista, sanottavaa Ei siinä ollu kellään muulla mitään jakamista.",
+        "examples": [
+          "Oks sulia muka tähän jotain jakamista, hä?"
+        ],
+        "en_translation": "something, nothing or anything to say",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 97
+  },
+  {
+    "id": "j_0008",
+    "headword": "jakari, jakkari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jakoavain Ei tätä mutteria saa jakarilla auki.",
+        "examples": [
+          "Mihin se jakkari nyt tästä hävis?"
+        ],
+        "en_translation": "spanner wrench",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 97
+  },
+  {
+    "id": "j_0009",
+    "headword": "j j j j j",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vässä yhteydessä: mitään asiaa, mahdollisuutta, sanssia Sulia ei oo mitään jakoo mun touhuihin!",
+        "examples": [
+          "Tuskin mullon mitään jakoo tossa kisassa. Ei noilla jätkillä oo jakoo meiän naisiin,"
+        ],
+        "en_translation": "(have) a chance, business",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 97
+  },
+  {
+    "id": "j_0010",
+    "headword": "jallittaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "harhauttaa (pallopelissä), petkuttaa, puijata, huijata, vetää nenästä, narrata Jallitin vähän mokee ja sain pistettyä kiekon helposti reppuun.",
+        "examples": [
+          "Yritetään jallittaa faijalta vähän rahaa. Älä usko sen tyypin puheita, se jallittaa aina kaikkia. Mutsia on aika helppo jallittaa,"
+        ],
+        "en_translation": "to trick, dribble, cheat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0011",
+    "headword": "jamassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ruumiillisista tai ulkonaisista olosuhteista: (huonossa tai hyvässä) tilassa, olotilassa, tilanteessa Potilaan asiat on nyt huonossa jamassa.",
+        "examples": [
+          "Firman asiat on taas ihan hyvässä jamassa. Pena ryyppäs ittensä taas tosi surkeeseen jamaan,"
+        ],
+        "en_translation": "condition, shape",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0012",
+    "headword": "jammata, jammailla",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tanssia rytmikkään musiikin tahdissa; soittaa (yhdessä) rytmikästä musiikkia Mäkin jammasin sen mimmin kanssa pari biisii.",
+        "examples": [
+          "Toi bändi jammaa aika hyvin. Lähetäänks vähän jammaileen?"
+        ],
+        "en_translation": "to boogie, to jam",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0013",
+    "headword": "jannu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poika, kundi, kaveri, jätkä, jäbä, jäpä Siihen tuli sit pari jannua kyseleen meiltä tietä.",
+        "examples": [
+          "Mä vetelin sitä jannua turpiin. Sen tyhmän jannun kanssa ei kannata ruveta mihinkään,"
+        ],
+        "en_translation": "man, boy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0014",
+    "headword": "japsi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "japanilainen ihminen Kampuksella kävi taas joku porukka japseja kameroineen.",
+        "examples": [
+          "Jenkit piti japseja syyllisinä kaikkeen."
+        ],
+        "en_translation": "Japanese",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0015",
+    "headword": "jarru",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kehitystä ja uudistuksia vastustava tai hidastava ihminen Se eläkkeelle.",
+        "examples": [
+          "Miks sä aina oot jarruna kaikille hyville ideoille?"
+        ],
+        "en_translation": "brake (on progress or reforms)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0016",
+    "headword": "jasso",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pajatso Joku oli tyhjentäny koko jasson.",
+        "examples": [
+          "Mä voitin jassosta kympin verran,"
+        ],
+        "en_translation": "slot machine (for gambling)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0017",
+    "headword": "jassoo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "toisen puheeseen liittyvä toteamus: ahaa, vai niin, kas vain Jassoo, niikö se onkin?",
+        "examples": [
+          "Jassoo, vai niin sä luulet?"
+        ],
+        "en_translation": "oh, ah, right, I see",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0018",
+    "headword": "jatkis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jatkokertomus, sarjaohjelma Onks tää taas se tylsä jatkis?",
+        "examples": [
+          "Salkkarit on typerin jatkis, minkä mä tiiän."
+        ],
+        "en_translation": "serial",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0019",
+    "headword": "jatkot",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juhlien jälkeinen yhdessäolon jatkuminen muualla Mennään meille jatkoille!",
+        "examples": [
+          "Sit me oltiin vielä Penan luona jatkoilla. Ne jatkot kesti aamuun asti. Sitten et mee saunaillan jälkeen mihkään jatkoille!"
+        ],
+        "en_translation": "follow-up party",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0020",
+    "headword": "jatkuvalla syötöllä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "koko ajan, jatkuvasti, tauotta, lakkaamatta Koko päivän sato jatkuvalla syötöllä.",
+        "examples": [
+          "Kalaa tuli jatkuvalla syötöllä."
+        ],
+        "en_translation": "continuously",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0021",
+    "headword": "jatsarit 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "varren alaosasta rypytetyt nahkasaappaat, bootsit Kato, mä ostin tällaset makeet jatsarit.",
+        "examples": [
+          "Et sä voi noilla jatsareilla kirkkoon lähtee,"
+        ],
+        "en_translation": "boots",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 98
+  },
+  {
+    "id": "j_0022",
+    "headword": "jauhaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hokea samaa asiaa, jankata, jankuttaa, paasata Mitä ihmettä Faija jauho koko matkan siitä eilisiltasesta jutusta,",
+        "examples": [],
+        "en_translation": "bang on about, dwell on sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 99
+  },
+  {
+    "id": "j_0023",
+    "headword": "jauhaa paskaa, potaskaa, sontaa",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "puhua tyhjänpäiväisiä asioita, turhia, joutavia Älä jauha paskaa, en mä jaksa kuunnella!",
+        "examples": [
+          "Maikka jauho taas koko päivän pelkkää potaskaa. Taas sä jauhat silkkaa sontaa,"
+        ],
+        "en_translation": "talk rubbish",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 99
+  },
+  {
+    "id": "j_0024",
+    "headword": "jauhot suuhun",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "sanattomaksi menemisestä, joutumisesta; toisen sanattomaksi saattamisesta, suun tukkimisesta Menikö jätkällä jauhot suuhun, kun piti puhua?",
+        "examples": [
+          "Mä pistän sille pomolle vielä jauhot suuhun,"
+        ],
+        "en_translation": "be struck dumb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 99
+  },
+  {
+    "id": "j_0025",
+    "headword": "jee",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "innostusta, iloa tms. ilmaiseva huudahdus, jes, jees (3) Jee, Suomi teki maalin!",
+        "examples": [
+          "Jee, mä pääsin tentistä läpi!"
+        ],
+        "en_translation": "\"Yes!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 99
+  },
+  {
+    "id": "j_0026",
+    "headword": "jeeppi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(alkuaan amerikkalainen sota)maastoauto, maasturi Tällasella jeepillä pääsee melkein mistä vaan.",
+        "examples": [
+          "Johan on tossa jeepissä paksut renkaat!"
+        ],
+        "en_translation": "jeep",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 99
+  },
+  {
+    "id": "j_0027",
+    "headword": "jees 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kyllä, joo, aivan niin Jees, mä tuun sit kun sovitaan.",
+        "examples": [
+          "Okei, mä sanon jees tälle jutulle,"
+        ],
+        "en_translation": "yes",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 99
+  },
+  {
+    "id": "j_0028",
+    "headword": "jehova",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jehovantodistaja Ovella on taas niitä jehovia.",
+        "examples": [
+          "Jehovat kiertelee täällä aina kahestaan."
+        ],
+        "en_translation": "Jehovah's Witness",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0029",
+    "headword": "jehu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "johtava henkilöhahmo, tekijä hahmo, pomo, pamppu, kiho, isokenkäinen Sen huumeliigan jehut saatiin kii.",
+        "examples": [
+          "Toi uus tyyppi luulee olevansa joku saamarin jehu."
+        ],
+        "en_translation": "head, boss; VIP",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0030",
+    "headword": "jekku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pila, temppu, koiruus, metku, kuje, kepponen, jippo, juju Suunnitellaas vähän jekkuja tytöille.",
+        "examples": [
+          "Et sä saa tedä mulle aina jekkua. Minkähän jekun toi taikuri seuraavaks keksii?"
+        ],
+        "en_translation": "trick, hoax",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0031",
+    "headword": "jelpata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "auttaa, jeesata Viittisittekö vähän jelpata äitiä keittössä?",
+        "examples": [
+          "Jelppaisitko pikkasen näitten kamojen roudaamisessa ?"
+        ],
+        "en_translation": "to help",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0032",
+    "headword": "jelppi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "apu, jeesi Mä tarttisin vähän jelppiä läksyissä.",
+        "examples": [
+          "Oisko pojista mitään jelppiä siinä remontissa? Antakaas pikkasen jelppiä!"
+        ],
+        "en_translation": "help",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0033",
+    "headword": "jelppiä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "auttaa, jelpata, jeesata Voi sitko jelppiä mua äikän läksyjen tekemisessä?",
+        "examples": [
+          "Tulkaas kaverit jelp piin autoo ojasta!"
+        ],
+        "en_translation": "to help",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0034",
+    "headword": "jemma",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "piilo, kätkö(paikka), varas to Mä pistin ukolta salaa vähän rahaa jemmaan.",
+        "examples": [
+          "Mulla on pullo jemmassa tuolla halkopinonossa. Mä tiiän hyvän jemman niille tupakoille."
+        ],
+        "en_translation": "hiding place, cache",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0035",
+    "headword": "jemmata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "piilottaa, kätkeä, varastoida Mihin sä sen pullon jemmasit?",
+        "examples": [
+          "Ne pöhnityt kamat oli jemmat tu johonkin vintille. Voitteks jemn - - - i ö n - - - - t-"
+        ],
+        "en_translation": "hide",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0036",
+    "headword": "jengi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "porukka, sakki, joukko, kansa, väki; joukkue, ryhmä Kyllä oli rankasti jengiä katsomossa.",
+        "examples": [
+          "Koko jengi oli ihan kännissä. Meidän jengi lähti tänään landelle. Nyt meidän futisjengi on tosi kovassa iskussa,"
+        ],
+        "en_translation": "people, folk; group, gang",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0037",
+    "headword": "jenka, jengat",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kierre, kierteet (ruuvissa, mutterissa, pullon suussa tms.) Ei tää mutteri sovi niihin jenkoihin.",
+        "examples": [
+          "Siitä korkista on menny jengat pilalle,"
+        ],
+        "en_translation": "thread, spiral (of screw, bottleneck, etc.)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0038",
+    "headword": "Jenkeissä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Yhdysvalloissa Sä kävit kesällä Jenkeissä, vai?",
+        "examples": [
+          "Broidi tuli Jenkeistä helkutin leveenä. Mä kyllä häivyn Jenkkeihin näistä surkeista maisemista,"
+        ],
+        "en_translation": "in the USA",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0039",
+    "headword": "jenkki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "amerikkalainen, erityisesti yhdysvaltalainen henkilö Tänään tänne tulee taas jotain jenkkejä käymään.",
+        "examples": [
+          "Me saatiin porukan vahvistukseks pari jenkkiä."
+        ],
+        "en_translation": "American, from the US",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0040",
+    "headword": "jenkkifutis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "amerikkalainen jalkapallo Mennääs kattoon sitä jenkkifutista, matsi alkaa just!",
+        "examples": [
+          "En mä tajuu mitään tosta jenkkifutiksesta."
+        ],
+        "en_translation": "American football",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0041",
+    "headword": "jenkkirassi, -rauta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "amerikkalainen suuri auto, amerikanrauta Mä hommasin kesäks tällasen vanhan jenkkirassin.",
+        "examples": [
+          "Kaupungilla oli jenkkirautojen kokoontumisajo."
+        ],
+        "en_translation": "classic American car",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 100
+  },
+  {
+    "id": "j_0042",
+    "headword": "jenkkitukka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pystytukka, pystäri, pystis Mä haluun kunnon jenkkijenkkitukkaa ite lies?",
+        "examples": [],
+        "en_translation": "flat-top",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0043",
+    "headword": "jep",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kyllä, joo, hyvä on, selvä, jeh Jep, kyllä mä ymmärrän. \"Onks kaikki kunnossa?",
+        "examples": [
+          "- Jep.\""
+        ],
+        "en_translation": "yeah",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0044",
+    "headword": "jepari",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poliisi, kyttä, jeppe (2), lättäjalka Jeparit tuli aika äkkiä paikalle.",
+        "examples": [
+          "Siellä festareilla oli joka paikassa jepareita kyyläämässä. Yks niistä jepareista tuli kyseleen jotain, mut en mä mitään kertonu."
+        ],
+        "en_translation": "police officer, cop",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0045",
+    "headword": "jeppe 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poika, kundi, kaveri, jätkä, jäbä Mitäs jeppejä täällä norkoilee ?",
+        "examples": [
+          "Pistäkääs jepet vähän liikettä niveliin!"
+        ],
+        "en_translation": "man, boy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0046",
+    "headword": "jepufis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kyllä, selvä, joo, juuri niin, ihan niin, totta, aivan J epulis, niin tehäänkin.",
+        "examples": [
+          "No jepulis, sopiihan se mulle!"
+        ],
+        "en_translation": "okay",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0047",
+    "headword": "jes",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "innostusta, iloa tms. ilmaiseva huudahdus: jee, jees (3) Jes, se meni nappiin!",
+        "examples": [
+          "Me saatiin sittenkin lapsenvahti, jes!"
+        ],
+        "en_translation": "\"Yes!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0048",
+    "headword": "jessus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lievähkö kirosana huudahduksena tai päivittelynä: jeesus, jestas Jessus, mitä menit tekemään!",
+        "examples": [
+          "Voi jessus! Jessus sentään, mitkä möhömaha tolia ukolla!"
+        ],
+        "en_translation": "cmild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0049",
+    "headword": "jestas",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lievähkö kirosana huudahduksena tai päivittelynä: jessus, jeesus Jestas, mikä mies!",
+        "examples": [
+          "Jestas sentään, mitä täällä on tapahtunu! Herran jestas!"
+        ],
+        "en_translation": "<mild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0050",
+    "headword": "ji ji ji jo jo jo jo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "täsmälleen, prikulleen, ihan, juuri niin No toi sun arvaus osu ihan jetsulleen.",
+        "examples": [
+          "Tää juttu on varmana jetsulleen niinkun mä kerroin."
+        ],
+        "en_translation": "exactly (right)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 101
+  },
+  {
+    "id": "j_0051",
+    "headword": "johan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "aloitussana mm. ihmetystä ilmaisemassa: kylläpä, jopas Johan on kumma, että et usko!",
+        "examples": [
+          "Johan nyt on saakuri, jos et siitä häivy! Johan nyt sentään! Johan nyt rupes sataan taas ihan mahottomasti!"
+        ],
+        "en_translation": "intensifying word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0052",
+    "headword": "johkin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "johonkin, johonkuhun Faija lähti taas kai johkin kokoukseen.",
+        "examples": [
+          "Mun avaimet hävis johkin. Kai se Pena oli taas sekaantunu johki alaikäseen."
+        ],
+        "en_translation": "somewhere, to some..., with some..., etc.",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0053",
+    "headword": "johku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "johonkin, johonkuhun Sekotetaan nää maalit johku isoon astiaan.",
+        "examples": [
+          "Mutsi lähti taas johku kirppariin. Mirkku on ihastunu taas johku italiaanoon."
+        ],
+        "en_translation": "somewhere, to some..., with some..., etc.",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0054",
+    "headword": "joka iikka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jokainen, joka ikinen, joka ainoa, joka sorkka, kaikki Nyt tänne, joka iikka!",
+        "examples": [
+          "Kyllä kai joka iikka tajuaa lähtee kyttiä karkuun. Tää käsky koskee sitten joka iikkaa."
+        ],
+        "en_translation": "everyone",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0055",
+    "headword": "joka jumalan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "painotuksena mm. harmitteluissa: joka, jokainen, joka ikinen Tälläkin viikolla on joka jumalan päivänä satanu.",
+        "examples": [
+          "Pitääkö sua huomauttaa tästä samasta asiasta joka jumalan kerta ?"
+        ],
+        "en_translation": "every (single)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0056",
+    "headword": "joka lähtöön",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kaikenlaiseen, mihin tahansa tarpeeseen Sillä kaverilla on sitä paitsi kokemusta joka lähtöön.",
+        "examples": [
+          "Siellä uuessa rautakaupassa on tavaraa ihan joka lähtöön."
+        ],
+        "en_translation": "all kinds of",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0057",
+    "headword": "jokka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "korttipakan jokeri kortti Jokka vastaa mitä tahansa korttia.",
+        "examples": [
+          "Selaa ne jokat pois pakasta! Kasinoo pelataan ilman jokkia."
+        ],
+        "en_translation": "joker (in card games)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0058",
+    "headword": "joku 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vähäistä tai epätarkkaa määrää tai aikaa ilmaisemassa: jokin, muutama, jokunen; vähän Väkee oli paikalla vaan joku hassu.",
+        "examples": [
+          "Mirkku kävi tässä joku aika sitten. Voin mä tällä kipeellä jalalla jonkun aikaa seistäkin. Juna on taas jonkun verran myöhässä,"
+        ],
+        "en_translation": "some, a little",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0059",
+    "headword": "joku päivä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jonakin päivänä Mä tuun joku päivä taas kattoon sua.",
+        "examples": [
+          "Joku päivä mä sille tyypille vielä näytän!"
+        ],
+        "en_translation": "some day, one day",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 102
+  },
+  {
+    "id": "j_0060",
+    "headword": "jollei, joltei",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jolla ei, jolta ei, jolle ei Mä tunnen yhen tyypin, jollei oo ees omaa kämppää.",
+        "examples": [
+          "Se on se tyyppi, joltei saa koskaan vippiä. Toi on se kaveri, jollei saa enää tarj ,"
+        ],
+        "en_translation": ", , that...not, etc.",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0061",
+    "headword": "jollon, jolton",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jolla on, jolta on, jolle on Toi on just se äijä, jollon hirveesti rahaa.",
+        "examples": [
+          "Toiko se on se tyttö, jolton molemmat vanhemmat kuoliu ? Et sit myy enää yhtään tuoppia tolle tyypille, jollon tarjoiltu jo liikaa,"
+        ],
+        "en_translation": "who has, who is, etc.",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0062",
+    "headword": "joo 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "myöntävä vastaus kysymykseen, käskyyn tai ehdotukseen: kyllä, juu (1) \"Onks tää sun pipos?",
+        "examples": [
+          "- Joo. \" \"Varo vähän sitä ovee! - Joo.\" \"Tuuksä mukaan ? - Joo.\" Joo, kyllä se mulle sopii. Joo, saat pitää sen. \"Tuutko mukaan ? - Joo. \""
+        ],
+        "en_translation": "yes",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0063",
+    "headword": "joohan, jooko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vetoava, suostutteleva ehdotus tai pyyntö: sopiihan se, eikö niin, vai mitä Tulisit vaan mukaan, joohan ?",
+        "examples": [
+          "Jaetaan tää puoliks, joohan? Anna anteeks, j j j j j omaks, jooko ? Soita sit kun oot perillä, jooko?"
+        ],
+        "en_translation": "<persuasive question:»",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0064",
+    "headword": "joo joo 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "muistamista, oivaltamista tms. ilmaisemassa: ai jaa, aivan, ai niin joo Joo joo, no nyt mä käsitän, mistä sä puhut.",
+        "examples": [
+          "Sehän se onkin, joo joo, niinpä,"
+        ],
+        "en_translation": "oh yes, ah",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0065",
+    "headword": "joopa joo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "toteamista, epäilyä, harmistumista tms. ilmaisemassa: niinpä niin Joopa joo, mitähän sitten tehtäs?",
+        "examples": [
+          "Joopa joo, niin se varmaan on. Joopa joo, pitihän se arvata, että Pena pettää taas porukat."
+        ],
+        "en_translation": "<expression of statement, suspicion, annoyance, etc.>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0066",
+    "headword": "jopi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "työ, tehtävä, puuha, homma, duuni, jobi Mä sain aika hyvän jopinpomolta iltapäiväks.",
+        "examples": [
+          "Tänään on muuten sun jopis toi tiski, jos et satu muistaan."
+        ],
+        "en_translation": "job",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0067",
+    "headword": "joppari 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "keinottelija (mm. sijoitusmarkkinoilla); kauppamies, välittäjä, jälleenmyyjä, jobbari Halpoja sijoitusasuntoja se saakelin joppari vaan kyttää.",
+        "examples": [
+          "Käske sen jopparin häipyä ovelta!"
+        ],
+        "en_translation": "speculator, hawker, dealer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 103
+  },
+  {
+    "id": "j_0068",
+    "headword": "jorata, jorailla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tanssia Nuorena me lähettiin aina lavalle joraamaan.",
+        "examples": [
+          "Musa oli tosi nastaa, meikäläinenkin jakso jorailla yllättävän hyvin,"
+        ],
+        "en_translation": "to boogie, to dance",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0069",
+    "headword": "jorma",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "miehen sukuelin, kulli, muna, kyrpä, jortikka, jortti H irve e jorma tolia jätkällä!",
+        "examples": [
+          "Mä olin just tunkemassa jormaa siihen akkaan, kun ovikello soi."
+        ],
+        "en_translation": "penis",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0070",
+    "headword": "joron jäljillä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huonoilla teillä, hunningolla, rappiolla Pojat taitaa olla taas jossakin joron jäljillä.",
+        "examples": [
+          "Tota menoo sä joudut pian joron jäljille,"
+        ],
+        "en_translation": "off the rails, down and out",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0071",
+    "headword": "jorpakko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "oja, puro, lammikko Pena kaatu kännissä johku kuraseen jorpakkoon.",
+        "examples": [
+          "Me viskattiin ne kamat jonnekin helkutin jorpakkoon. Missä ihmeen jorpakossa sä oot kurannu ittes!"
+        ],
+        "en_translation": "ditch, gutter, puddle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0072",
+    "headword": "jortikka, jortti",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "miehen sukuelin, kulli, muna, kyrpä, jorma Sulia taitaa olla koko porukan mahtavin jortikka!",
+        "examples": [
+          "Mitäs tykkäät mun jortista ? Se mimmi otti koko jortin suuhun,"
+        ],
+        "en_translation": "penis",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0073",
+    "headword": "jos 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ilmaisemassa ehdotusta, pyyntöä, käskyä tms.",
+        "examples": [
+          "Kysy, jos se tulee mukaan 'tuleeko hän mukaan'. Mitäs, jos tulisit vähän juttelemaan 'tulisitko vähän juttelemaan' tonne toiseen huoneeseen? \"Saisiko olla jotain ? - No, jos kilon verran noita kananmunia.\" noi, vai? Mä kysyn opelta, jos mä saisin lähtee kotiin,"
+        ],
+        "en_translation": "if (in suggestions, indirect questions or requests)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0074",
+    "headword": "jos jonkinlaista",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kaikenlaista, hyvin monenlaista, vaikka minkälaista Vintillä oli jos jonkinlaista kamaa.",
+        "examples": [
+          "Siinä pikkuliikkeessä oli jos jonkinlaista tavaraa tyrkyllä."
+        ],
+        "en_translation": "all kinds of",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0075",
+    "headword": "josko, joskohan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ilmaisemassa toivomusta, epäilyä tai arvelua: joko, jokohan, niinköhän Josko sittenkin suostuisit tulemaan ?",
+        "examples": [
+          "Joskohan huomenna ei satais. Joskohan tästä paikasta tulis kalaa. Joskohan se ei sittenkään muistanu tulla. Epäilen vähän, joskohan pystyt siihen ennätykseen."
+        ],
+        "en_translation": "what if (used to express conjecture or doubt)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0076",
+    "headword": "jos kohta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "joskin, vaikka(kin) Toi on kyllä hyvä auto, jos kohta hiton kallis.",
+        "examples": [
+          "Mukavaahan niitten akkojen kanssa oli pelehtiä, jos kohta vähän riskaapelia."
+        ],
+        "en_translation": "although",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0077",
+    "headword": "jotain, jotakin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "noin, suunnilleen, likimain, siinä; viittaamassa myös ihmisiin kirjakielen joitakuita-&nnan tapaan Porukkaa oli jotain sata henkee.",
+        "examples": [
+          "Kai se kello on jo jotain kaheksan. Ne stereot maksais jotakin parisataa euroo. Siellä oli jotain ulkomaalaisia. Ovella kävi jotakin jehovia."
+        ],
+        "en_translation": "about, approximately; some",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 104
+  },
+  {
+    "id": "j_0078",
+    "headword": "jotenkin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "täsmentämässä tai jatka massa puheenvuoroa, ilmaisemassa miettimistä tai epäröintiä Tää on ollu hirveen rankka syksy, et mä oon ollu jotenki silleen väsyny taijotenki niinku stressaantunu.",
+        "examples": [],
+        "en_translation": "<used to express hesitation or continuation^ joteskin jokseenkin, jotakuinkin, kutakuinkin, aika (lailla), melko, lähes, suunnilleen, likimain Tais olla joteskin huono idis lähtee ongelle. Näin mulle käy joteskin aina. Mä tulin tänne joteskin samoihin aikoihin. Tuntuu että toi tyyppi on joteskin sairas. Toi puku näyttää joteskin samanlaiselta, kun sulia on. [somewhat; somehow; about",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 105
+  },
+  {
+    "id": "j_0079",
+    "headword": "jo vain",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "myöntävä vastaus: kyllä vain, ilman muuta, tietenkin, sopiihan, käyhän se \"Otatko lisää kahvia?",
+        "examples": [
+          "- Jo vain, kiitos.\" \"Sopiiko, jos mä tuunkin vasta illalla ? - Jo vaan se sopii.\""
+        ],
+        "en_translation": "(affirmative answer), of course",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 105
+  },
+  {
+    "id": "j_0080",
+    "headword": "jude",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juutalainen, jutku Meijän luokalla on yks ihan kiva jude.",
+        "examples": [
+          "Ne luuli aluks mua judeks, kun mulla on iso nenä."
+        ],
+        "en_translation": "Jew(ish)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 105
+  },
+  {
+    "id": "j_0081",
+    "headword": "juippi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "epäluotettava tai halveksittava nuori mies tai poika Se uus kundi on ihan dorka juippi.",
+        "examples": [
+          "Se saakelin juippi käy aina vippaamassa rahaa. Tekis mieli vetää sitä juippia turpiin,"
+        ],
+        "en_translation": "(unreliable) man or boy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 105
+  },
+  {
+    "id": "j_0082",
+    "headword": "juissi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tuoremehu Lasillinen juissia tekee hyvää heti aamulla.",
+        "examples": [
+          "Oisko meillä juissia lantingiks?"
+        ],
+        "en_translation": "juice",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 105
+  },
+  {
+    "id": "j_0083",
+    "headword": "ju ju ju ju ju ju uitsu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juju, temppu, kikka, keino; juttu, asia Oli siinä aika juitsu, ennen kuin saatiin ovi auki.",
+        "examples": [
+          "Mä kyllä osaan hoitaa nää juitsut, älä sä hermoile!"
+        ],
+        "en_translation": "trick, gimmick; thing",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 105
+  },
+  {
+    "id": "j_0084",
+    "headword": "jukrasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "paljon, kovasti, tavattomasti Kyllä ottaa jukrasti aivoon.",
+        "examples": [
+          "Porukkaa oli taas jukrasti paikalla. Jalkoja palelee niin jukrasti."
+        ],
+        "en_translation": "very much",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0085",
+    "headword": "juksata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "petkuttaa, narrata, vetää nenästä, valehdella, pilailla toisen kustannuksella Jukastaas noita likkoja vähän!",
+        "examples": [
+          "Meitä on selvästi juksattu tässä kaupassa!"
+        ],
+        "en_translation": "pull sb's leg",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0086",
+    "headword": "juku, jukupätkä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lievä kirosana tai harmittelu-, hämmästely-, ihastelutms. sana: jukra, jukranpujut, jummi Voi juku, että lyönti meni ohi.",
+        "examples": [
+          "Juku, mikä tuuri sulia kävi! Jukupätkä, että otti päähän! Jukupätkä, kun komee mies!"
+        ],
+        "en_translation": "\"gee\", \"Jesus!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0087",
+    "headword": "julkimo, julkkis, julkku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "julkisuuden henkilö Joka lehen kannessa on aina jonkun julkimon kuva.",
+        "examples": [
+          "Oopperajuhlilla oli taas hirveesti julkkuja. Mä en kyllä jaksa seurata noitten julkkisten juttuja."
+        ],
+        "en_translation": "celebrity",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0088",
+    "headword": "julma, julmettu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "valtava, mieletön, tavaton, kova, hirveä, tavaton Mulla on nyt tosi julma nälkä.",
+        "examples": [
+          "No johan on julma annos! Miks täällä on niin julmetun kylmä? Tää olis hyvä kämppä, mutta on niin julmetun kallis! Jalkoja paleli niin julmetusti! Porukkaa oli paikalla ihan julmetusti,"
+        ],
+        "en_translation": "very (much)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0089",
+    "headword": "juma",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lievähkö kirosana: jukra, jeeveli, juupeli Juma, mitä sä täällä teet!",
+        "examples": [
+          "Voijuma! Juma mikä tuuri! - n i - - n o ä - ! Juma, miten komee mies!"
+        ],
+        "en_translation": "<mild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0090",
+    "headword": "jumalan selän takana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "syrjäseudulla, korvessa Ei täällä jumalan selän takana oo asiasta kuultu yhtään mitään.",
+        "examples": [
+          "Mun tekis mieli muuttaa täältä kaupungin vilinästä johkin jumalan selän taakse,"
+        ],
+        "en_translation": "off the beaten track",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0091",
+    "headword": "jumalaton",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tavattoman suuri, ankara, kova, valtava, mahdoton, tavaton, hirmuinen, suunnaton Mulla oli aamulla jumalaton kohmelo.",
+        "examples": [
+          "Me saatiin ihan jumalaton kalansaalis. Mulle tuli taas jumalattomat mätkyt. Päätä särkee ihan jumalattomasti."
+        ],
+        "en_translation": "huge; terrible",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0092",
+    "headword": "jumalauta",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "karkea kirosana: perkele, saatana Voi jumalauta!",
+        "examples": [
+          "Jumalauta, kun täällä on kylmä! Painu helvettiin täältä, jumalauta! Osaathan sä nyt itekin jumalauta asias hoitaa!"
+        ],
+        "en_translation": "<strong curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0093",
+    "headword": "jumaliste",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kirosana: jukolauta, jukoliste, juupeli, juukeli Minä en jumaliste rupee tekemään mitään!",
+        "examples": [
+          "Hoida jumaliste omat asias! Voi jumaliste!"
+        ],
+        "en_translation": "<mild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0094",
+    "headword": "jumankauta, jumankekka, ju- matsukka",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kirosana: jukolauta, jukoliste, juupeli, juukeli Nyt häivyt täältä, jumankauta!",
+        "examples": [
+          "Voi jumankekka, mitä menit tekemään! Jumatsukka, mä unohin avaimet sisälle!"
+        ],
+        "en_translation": "<mild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 106
+  },
+  {
+    "id": "j_0095",
+    "headword": "jumissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kiinni, paikoilleen juuttuneena Kellarin ovi on ihan jumissa.",
+        "examples": [
+          "Se avainjäi jumiin siihen lukkoon. Liikenne oli taas ihan jumis sa nelostiellä,"
+        ],
+        "en_translation": "stuck, jammed",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0096",
+    "headword": "jummi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "harmittelun, hämmästelyn, ihastelun yms. ilmaus: jukra, juku, jukupätkä Voi jummi, kun ottaa päähän!",
+        "examples": [
+          "Jummi, mites tässä nyt näin kävi! Jummi, mikä prätkä!"
+        ],
+        "en_translation": "\"gee\", \"Jesus!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0097",
+    "headword": "jumpata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "harrastaa voimistelua tms. (kunto)urheilua Mä jumppaan salilla kolmesti viikossa.",
+        "examples": [
+          "Sunkin pitäis jumpata vähän enemmän,"
+        ],
+        "en_translation": "do (gymnastic) exercises",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0098",
+    "headword": "jumppa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "voimistelu tms. (kuntourheilu Käytkö säjoka päivä jumpassa?",
+        "examples": [
+          "Mä harrastan jumppaa ja kaikenlaista liikuntaa,"
+        ],
+        "en_translation": "(gymnastic) exercise",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0099",
+    "headword": "junailla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "järjestää, hoitaa asioita (valmiiksi), järkätä Kukas nää hommat sitten junailee, jos en minä?",
+        "examples": [
+          "Yritäs nyt junailla ne asias kuntoon!"
+        ],
+        "en_translation": "organize, arrange",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0100",
+    "headword": "junnu 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juniori, nuorten sarjaan kuuluva Käytiin tossa kattomassa junnujen peliä.",
+        "examples": [
+          "Pelaatsä vielä junnuissa?"
+        ],
+        "en_translation": "junior",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0101",
+    "headword": "juntti",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tyhmä, itsepäinen tai kömpelö (maalais)mies, tollo, mäntti; tavallinen suomalaismies, jurrikka Mitä noi helkutin juntit toljottaa?",
+        "examples": [
+          "Kaikki miehet on täysiä juntteja! Toi helkutin juntti ei tajua mitään!"
+        ],
+        "en_translation": "country bumpkin; stubborn, stupid",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0102",
+    "headword": "juoni",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juonikas, ovela, kiero, viekas Aikajuoni juttu se varkaus Kylläpä osas olla juoni myyjä!",
+        "examples": [],
+        "en_translation": "crafty, cunning",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0103",
+    "headword": "juoponnapissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "napit väärissä napinlävissä Sun villatakkis on juoponnapissa.",
+        "examples": [
+          "Älä nyt pistä sitä palttoota juoponnappiin."
+        ],
+        "en_translation": "buttoned wrong",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0104",
+    "headword": "juosten kustu",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hutiloiden, huonosti, vinoon, väärin tms. tehty Tää remontti on ihan juosten kustu.",
+        "examples": [
+          "Näyttää joteskin juosten kustulta toi koko tekele,"
+        ],
+        "en_translation": "botched, slovenly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0105",
+    "headword": "juovukkeessa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juovuksissa, kännissä, humalassa, hiprakassa Pojat tais olla pienessä juovukkeessa.",
+        "examples": [
+          "Miten toi Pena tuli noin äkkiä juovukkeeseen?"
+        ],
+        "en_translation": "drunk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0106",
+    "headword": "juppi",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "koulutettu, muodikas, menestynyt tms. henkilö, nousukas, pintaliitäjä Oikein ällötti seurata niiden juppien rehvastelua.",
+        "examples": [
+          "Ne hemmetin jupit valitti taas ruuasta,"
+        ],
+        "en_translation": "yuppie",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0107",
+    "headword": "jurppia",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "harmittaa, siepata, kismittää, keljuttaa, suututtaa, ottaa päähän Jurppii vieläkin niin saakelisti se eilinen moka!",
+        "examples": [
+          "Se viimenen maali jurppi koko porukkaa,"
+        ],
+        "en_translation": "bother, annoy, be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0108",
+    "headword": "jurri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vahva humalatila, känni Tänään kyllä otetaan kunnon jurri.",
+        "examples": [
+          "Se jätkä oli jo aika jurrissa, kun päästiin sen kämpille. Älä juo ittees taas ihan jurriin!"
+        ],
+        "en_translation": "drunkenness",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0109",
+    "headword": "JUSSI",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juhannus Mitäs te teette jussina ?",
+        "examples": [
+          "Me juhlittiin jussia landella."
+        ],
+        "en_translation": "Midsummer's Day",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 107
+  },
+  {
+    "id": "j_0110",
+    "headword": "justeerata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "säätää, sovittaa oikeaksi, asettaa kohdalleen, tarkentaa Pitäis vielä pikkasen justeerata tota mopon tyhjäkäyntiä.",
+        "examples": [
+          "On näitä ohjeita vielä vähän justeerattava. Tää mun gradun loppuluku on vielä lopullisesti justeeraamatta."
+        ],
+        "en_translation": "adjust; rewrite",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0111",
+    "headword": "justiin(sa) 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihan, juuri, täsmälleen, tismalleen, just (1); just joo, just niin (1) Homma on justiin noin.",
+        "examples": [
+          "Justiinsa, niin sitä pitää!"
+        ],
+        "en_translation": "exactly, just so",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0112",
+    "headword": "justiin(sa) 3",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "toteava, harmistunut tms. vastaus: joo joo (2), just joo (2) Justiinsa, on siinä mulla täys tohelo!",
+        "examples": [
+          "Justiinsa, niin sitä pitää, kas kun ne ei vieny suakin putkaan!"
+        ],
+        "en_translation": "\"Give me a break!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0113",
+    "headword": "just ja just",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juuri ja juuri, täpärästi, nipin napin, vaivoin Ehittiin just ja just siihen junaan.",
+        "examples": [
+          "Mä pääsin kuulemma just ja just tentistä läpi."
+        ],
+        "en_translation": "only just",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0114",
+    "headword": "jutku",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juutalainen, jude Tuolla on joku jutkujen kokous.",
+        "examples": [
+          "Ne uuet naapurit on kaijutkuja."
+        ],
+        "en_translation": "Jew",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0115",
+    "headword": "jutska",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juttu, asia Haluutko kuulla yhen kivan jutskan?",
+        "examples": [
+          "Ei toi jutska voi olla totta!"
+        ],
+        "en_translation": "thing",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0116",
+    "headword": "jutskata, jutskailla",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jutella, keskustella, puhua Oli kiva vähän jutskata pitkästä aikaa.",
+        "examples": [
+          "Meilaa mulle, jos haluut jutskata lisää. Olishan me jutskailtu pitempäänkin, mut kun oli niin kiire,"
+        ],
+        "en_translation": "to taik",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0117",
+    "headword": "jutun juurta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "puheenaihetta, asiaa Kyllä sillä mummolla riitti jutun juurta ummet ja lammet!",
+        "examples": [
+          "En mä nyt tällä kertaa löydä tän enempää jutun juurta, nii et eiköhän lopeteta tähän,"
+        ],
+        "en_translation": "sth to talk about",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0118",
+    "headword": "juu 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "myöntävä vastaus kysymykseen, käskyyn tai ehdotukseen: kyllä, joo (1) \"Lähetteks tekin sinne?",
+        "examples": [
+          "- Juu.\" Juu, kyllä me täällä hyvin voidaan. \"Väistäs vähän! - Juu. \" Juu, me tullaan sit perässä. No juu, miksei se tapaaminen sovi tänäänkin,"
+        ],
+        "en_translation": "yes",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 108
+  },
+  {
+    "id": "j_0119",
+    "headword": "juua, juuaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juoda, juodaan Et sä sais juua tota viinaa noin hirveesti!",
+        "examples": [
+          "Me juuaan vaan teetä. Juuaan nää kaljat ja lähetään!"
+        ],
+        "en_translation": "to drink; we drink; let's drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0120",
+    "headword": "juu juu 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "muistamista, oivaltamista yms. ilmaisemassa: ai niin, juu (2) Juu juu, niinhän se onkin, niin kun sä kerroit.",
+        "examples": [
+          "Juu juu, enpä ois heti ite hoksannukaan. Juu juu, oot tosiaan ihan oikeessa."
+        ],
+        "en_translation": "oh yes, ah",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0121",
+    "headword": "juukeli, juupeli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lievä kirosana: jeeveli, helkutti, helskutti, peijakas Mihin ne juukelin pojat taas katos?",
+        "examples": [
+          "Missähän juukelissa mun rillit taas on ? Totta juupeli mä lähen mukaan! Mitä juupelia sä täällä teet?"
+        ],
+        "en_translation": "<mild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0122",
+    "headword": "juuseri",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "laitteen käyttäjä; huumeiden käyttäjä Sähän oot oikee kännykän raju juuseri, kun lähettelet kuussataa tekstiviestiä kuussa!",
+        "examples": [
+          "Joka juuserilla pitää olla oma tunnus ja salasana. Näkeehän sen selvästi, et toi tyyppi on joku saakelin huumeitten juuseri."
+        ],
+        "en_translation": "user; addict",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0123",
+    "headword": "jy",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": ", g ; ta, puhdistaa Pitääks täällä sit nää lattiatkin jynssätä?",
+        "examples": [
+          "Mä jynssäsin auton oikein kiiltäväks. Paikat on sitten jynssättävä, ennen kun lähetään veks."
+        ],
+        "en_translation": "scrub, clean",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0124",
+    "headword": "jysäri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "krapula, kohmelo, kankkunen Aamulla iski karsee jysäri.",
+        "examples": [
+          "Mä en selvii tästä jysäristä ilman ryyppyä,"
+        ],
+        "en_translation": "hangover",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0125",
+    "headword": "jytä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "rytmikäs kovaääninen musiikki; sen mukaan tanssiminen Mun korvat ei kestä kuunnella tollasta jytää.",
+        "examples": [
+          "Diskosta kuulu hirvee jytä. Kyllä oli bileissä makee jytä päällä melkein aamuun asti."
+        ],
+        "en_translation": "loud music with a beat; dancing to beat",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0126",
+    "headword": "jytää",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tanssia rytmikkään musiikin tahtiin; olla viihteellä, kovassa menossa, svengata Mennääs tonne diskoon jytään!",
+        "examples": [
+          "Tää musa jytää tosi makeesti. Meillä jytäs koko illan aamuyöhön asti. Saatiin jytää koko ilta rauhassa, kun porukat oli häipyny landelle."
+        ],
+        "en_translation": "to boogie, to dance; to party",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0127",
+    "headword": "jyväjemmari",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "maanviljelijä, turvenuija, kaurahattu Ootsä joku jyväjemmari landeIta?",
+        "examples": [
+          "Kysytääs tietä tolta jyväjemmarilta!"
+        ],
+        "en_translation": "farmer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0128",
+    "headword": "jyvällä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "asian käsittämisestä, ymmärtämisestä, selville saamisesta Ootsä jyvällä?",
+        "examples": [
+          "En mä oo päässy vielä jyvälle koko hommasta. Koittakaahan nyt päästä jyvälle, ei tää niin vaikeeta oo!"
+        ],
+        "en_translation": "understand, be with it or with sb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 109
+  },
+  {
+    "id": "j_0129",
+    "headword": "jyystää",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "naida, panna, nussia Pena jyysti sitä eukkoo kuulemma koko yön.",
+        "examples": [
+          "Loppuillasta me sekoilporukka,"
+        ],
+        "en_translation": "have sex",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0130",
+    "headword": "jäbä",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poika, mies, junnu (2), jäpä, jätkä (1) Hei jäbä, vippaa pari euroo.",
+        "examples": [
+          "Joks jäbät lähti saunaan ?"
+        ],
+        "en_translation": "boy, man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0131",
+    "headword": "jäde",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäätelö, jätski Ostetaan tosta kitskalta jädet.",
+        "examples": [
+          "Haluutsä maistaa mun jädee ?"
+        ],
+        "en_translation": "ice cream",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0132",
+    "headword": "jäissä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "keskeytyksissä, hautumassa, kesken Onks tää asia nyt ihan jäissä?",
+        "examples": [
+          "Faijan firma on pantu jäihin."
+        ],
+        "en_translation": "(put) on ice, suspend, interrupt",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0133",
+    "headword": "jäitä hattuun",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "ihmisen, tilanteen, asian tms. rauhoittamisesta, hillitsemisestä Talle tyypille pitäis pistää vähän jäitä hattuun.",
+        "examples": [
+          "Jäitä hattuun jätkät, peli jatkuu! Koitahan panna jäitä hattuus äläkä siinä intoo!"
+        ],
+        "en_translation": "calm (oneself, sb, etc.) down",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0134",
+    "headword": "jäkis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jääkiekko urheilulajina Ei toi jäkis oikeen enää kiinnosta mua.",
+        "examples": [
+          "Pelasin mäkin jäkistä nuorempana. Tuleeks telkkarista tänään jäkistä?"
+        ],
+        "en_translation": "(ice) hockey",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0135",
+    "headword": "jäkättää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "motkottaa, nalkuttaa, puhua ärsyttävästi Naiset aina jäkättää turhista asioista.",
+        "examples": [
+          "Taas se pomo tuli tänne jäkättämään. Mitä siinä jäkätät, painu muualle!"
+        ],
+        "en_translation": "nag, carp",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0136",
+    "headword": "jälkijunassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kehityksestä, ajastaan tms. jäljessä Sä oot kuule noilla mielipiteilläs vähän jälkijunassa.",
+        "examples": [
+          "Pomon ehotukset kulkee koko lailla jälkijunassa. Vaari on kyllä jääny jo ihan jälkijunaan."
+        ],
+        "en_translation": "behind the times",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0137",
+    "headword": "jälkkä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jälki-istunta koulussa, jälkkäri (1) Me saatiin tunti jälkkää tu jälkkään lunttaamisesta.",
+        "examples": [],
+        "en_translation": "detention",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0138",
+    "headword": "jälkkäri 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jälki-istunta koulussa, jälkkä Mun pitää jäädä valvomaan jälkkäriä.",
+        "examples": [
+          "Pena sai kaks tuntia jälkkäriä lunttaamisesta."
+        ],
+        "en_translation": "detention",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0139",
+    "headword": "jämpti, järntti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tarkka, täsmällinen Tulinpas kerrankin just jämptiin aikaan.",
+        "examples": [
+          "Toi sun siskos on aina niin jämtti joka asiassa,"
+        ],
+        "en_translation": "exact, accurate",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0140",
+    "headword": "jämä 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "varsinkin savukkeesta ja juotavasta: jäännös, tähde, loppunsa), natsa (1), pohjat Anna mulle jämät siitä pullosta!",
+        "examples": [
+          "Jätä mulle jämä! Tupakanjämiä on taas koko piha täynnä,"
+        ],
+        "en_translation": "stub (of cigarette); remainder, leftovers",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0141",
+    "headword": "jäniksen selässä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kiireisenä, kiireessä Relaa vähän, eihän tässä nyt jäniksen selässä olla!",
+        "examples": [
+          "Pitääkö sitä riehua aina ihan jäniksen selässä!"
+        ],
+        "en_translation": "in a hurry",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0142",
+    "headword": "jänishousu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pelkuri, arka, raukka, raukkis Iso mies ja tollanen jänishousu!",
+        "examples": [
+          "Oot ihan jänishousu, jos et uskalla hypätä sieltä alas! Ei me saatu sitä helkutin jänishousua lähtemään kimppaan. Senkin jänishousu!"
+        ],
+        "en_translation": "coward",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 110
+  },
+  {
+    "id": "j_0143",
+    "headword": "jännä 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jännittävä, jänskä (1) Olipa tosi jännä dekkari.",
+        "examples": [
+          "Kyllä muuten oli siinä myrskyssä jännät paikat."
+        ],
+        "en_translation": "exciting",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0144",
+    "headword": "jännäri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jännityselokuva, -kirja tms.",
+        "examples": [
+          "En mä uskalla kattoo yksin sitä jännäriä keskellä yötä. Mä luin sen jännärin loppuun,"
+        ],
+        "en_translation": "thriller, whodunit",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0145",
+    "headword": "jännätä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "seurata jännittyneenä (toisen puolesta), odottaa jännittyneenä Mehän jännättiin oikeen porukalla kotijoukkueen puolesta.",
+        "examples": [
+          "Kyllä mä vähän jännäsin niitä verikokeitten tuloksia,"
+        ],
+        "en_translation": "follow or wait for sth with anticipation",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0146",
+    "headword": "jänskä 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jännittävä, jännä (1) Oli muuten hirmu jänskä elokuva.",
+        "examples": [
+          "Vaari kerto aina jänskiä juttuja."
+        ],
+        "en_translation": "exciting",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0147",
+    "headword": "jänö(jussi)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jänis, pupu Äiti, kerro taas se satu niistä jänöistä!",
+        "examples": [
+          "Voi, miten ihania pikku jänöjusseja!"
+        ],
+        "en_translation": "hare, bunny",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0148",
+    "headword": "jäpä, jäpälä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poika, mies, ukko, jätkä, karju, junnu (2), jäbä Tulkaas pälä sä oikeen luulet olevas?",
+        "examples": [],
+        "en_translation": "boy, man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0149",
+    "headword": "järki juoksee, leikkaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "äly toimii, ajatus pelaa, lanttu leikkaa Nyt olis vihdoinkin saatava järki juoksemaan näihin hommiin.",
+        "examples": [
+          "Sulia ei tosiaan paljon järki juokse, kun kastelet kukkia kaatosateessa! Vielä tolia vaarillakin vaan järki leikkaa,"
+        ],
+        "en_translation": "has wits, has brains",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0150",
+    "headword": "järki jäässä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "älyn toimimattomuudesta, ymmärtämättömyydestä Onks sulia järki ihan jäässä?",
+        "examples": [
+          "Näin kohmelossa tuntuu olevan järkikin jäässä,"
+        ],
+        "en_translation": "has no brains, has no wits",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0151",
+    "headword": "järki kädessä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "järkevästi toimimisesta, olemisesta yms.",
+        "examples": [
+          "Nää hommat kuuluu sit tehä järki kädessä. Nyt täytys ottaa järki käteen tässä suunnittelussa,"
+        ],
+        "en_translation": "sensibly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0152",
+    "headword": "järkiään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poikkeuksetta, erotuksetta, järjestään, kaikki tyynni Toi surkee moke munii järkiään.",
+        "examples": [
+          "Nää omput on järkiään madonsyömiä."
+        ],
+        "en_translation": "all, all the time, without exception",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0153",
+    "headword": "järkky",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "järkyttävä, hirveä, kauhea, kamala Tolia naisella on ihan järkky kampaus.",
+        "examples": [
+          "Olipas järkky juttu se Anjan itsari! Ois se ollu järkkyä, jos niille ois sattunu jotain!"
+        ],
+        "en_translation": "terrible, shocking",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0154",
+    "headword": "järkkä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "järjestäjä (koulussa) Kuka on tällä viikolla järkkänä?",
+        "examples": [
+          "Järkkien pitää sit muistaa tuulettaa luokka välkkärillä."
+        ],
+        "en_translation": "monitor (in school)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 111
+  },
+  {
+    "id": "j_0155",
+    "headword": "järkkäri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(huvitilaisuuksien tms.) järjestysmies Lopulta se järkkäri hermostu ja heitti ne tyypit ulos suissa.",
+        "examples": [],
+        "en_translation": "bouncer",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0156",
+    "headword": "järkätä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "järjestää, hoitaa asioita (valmiiksi), junailla Yritätkö sä järkätä mulle jotain ongelmia ?",
+        "examples": [
+          "Koita nyt järkätä ne asias kuntoon. Munko tässä pitää kaikki järkätä! Mä kyllä pystyn järkkäämään sulle rahaa, jos tarttet. Voisiks sä järkätä mulle jostain kamaa? Mistähän sitä sais järkättyä itelleen maalarin hommia ?"
+        ],
+        "en_translation": "fix sb up, arrange",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0157",
+    "headword": "jässikkä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kookas (ja kömpelö) poika tai mies: köriläs, roikale, jössikkä Onpa toi teijänperheen nuorimmainekin kasvanu jo aika jässikäks!",
+        "examples": [
+          "Tossa kuvassa vaarikin näyttää vielä aika jässikältä. Tolle jässikälle ei kyllä uskalla mennä vinoilemaan."
+        ],
+        "en_translation": "big (and clumsy) boy or man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0158",
+    "headword": "jästipää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vastaan inttävä tai tyhmä ihminen: pölkkypää, hölmö, hullu, tollo, tylsimys, typerys, mulkku (2) Ei se jästipää suostu taaskaan mihkään.",
+        "examples": [
+          "Millähän sen jästipään ukon mielen sais muuttumaan ? Etkö sä saakelin jästipää tajuu mitään? Senkin jästipää!"
+        ],
+        "en_translation": "stubborn person, blockhead",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0159",
+    "headword": "jätkä 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poika, mies, kaveri, kundi, junnu (2), jäbä, jäpä Hei, tulkaas jätkät tänne!",
+        "examples": [
+          "Tekis mieli vetää sitä jätkää turpiin. Mä isken vielä sen ihanan jätkän!"
+        ],
+        "en_translation": "boy, man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0160",
+    "headword": "jätski",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäätelö, jäde Ostetaanko jät skit?",
+        "examples": [
+          "Tää on ihanaa jätskiä!"
+        ],
+        "en_translation": "ice cream",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0161",
+    "headword": "jättää jämä(t), pohjat",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jättää savukkeesta tai pullosta jäännös toiselle Jätä jämä!",
+        "examples": [
+          "Voitko jättää mulle jämät? Jätä hei pohjat mulle siitä kossusta!"
+        ],
+        "en_translation": "leave sb the stub of a cigarette or remainder of a bottle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0162",
+    "headword": "jättää väliin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pinnata jostakin tekemisestä Mä jätän väliin ne saakelin talkoot.",
+        "examples": [
+          "Hei, meinaat sä jättää väliin nää hommat?"
+        ],
+        "en_translation": "skip, pass on sth, give sth a miss",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0163",
+    "headword": "jäynä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kuje, jekku, temppu, kepponen, kiusanteko Pikkubroidi yrittää taas tehä jotain jäynää.",
+        "examples": [
+          "Mä suutun, jos sä et lopeta tota älytöntä jäynän tekemistä!"
+        ],
+        "en_translation": "mischief, trick, hoax",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0164",
+    "headword": "jäynätä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "harmittaa, kiusata, vaivata mieltä tai tekemistä Mikä nyt taas jäynää, ootsä kipee ?",
+        "examples": [
+          "Mikä ihme siinä hommassa nyt jäynää, kun ei tapahu mitään?"
+        ],
+        "en_translation": "annoy, bother",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0165",
+    "headword": "jäädä asumaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "viivytellä, kuhnailla, viipyä pitkään Mihin helkuttiin se faija nyt taas jäi asumaan?",
+        "examples": [
+          "Taas nejäijohki ostoksille asumaan. Älä sit jää sinne huusiin asumaan!"
+        ],
+        "en_translation": "loiter, linger",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0166",
+    "headword": "jäädä auki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäädä velkaa, pystyyn Mä jäin Penalle satasen auki.",
+        "examples": [
+          "Paljonks säjäitkään viime pelissä mulle auki?"
+        ],
+        "en_translation": "owe money",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 112
+  },
+  {
+    "id": "j_0167",
+    "headword": "jäädä fakkiin",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäädä kiinni, kiikkiin Hitto, ku jäätiin fakkiin siitä kamasta!",
+        "examples": [
+          "Mun pari kaveria jäi fakkiin graffiteista,"
+        ],
+        "en_translation": "gel caught",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0168",
+    "headword": "jäädä hihna, remmi päälle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäädä juoma-, ryyppykierteeseen Penalla on taas jääny hihna päälle.",
+        "examples": [
+          "Jätkillä jäi viikonlopun yli remmi päälle,"
+        ],
+        "en_translation": "fall into a vicious circle of drinking",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0169",
+    "headword": "jäädä koukkuun",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tulla riippuvaiseksi huumeista, tv-sarjan katsomisesta tms.",
+        "examples": [
+          "Se tyyppi on tainnu jäädä koukkuun kamasta. Mutsi on jääny koukkuun siihen saippuasarjaan."
+        ],
+        "en_translation": "become addicted",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0170",
+    "headword": "jäädä levy päälle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "toistaa samaa asiaa Voisitko lopettaa ton asian jauhamisen, sulia on jääny taas levy päälle!",
+        "examples": [],
+        "en_translation": "repeat over and over again",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0171",
+    "headword": "jäädä pystyyn",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäädä velkaa, auki Sä jäit viime pelissä mulle vitosen pystyyn,",
+        "examples": [],
+        "en_translation": "owe money",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0172",
+    "headword": "jäädä roikkumaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäädä tulematta, tekemättä, hoitamatta; viivästyä Tasotusmaali jäi pahasti roikkumaan.",
+        "examples": [
+          "Velkojen maksu on jääny vähän roikkumaan,"
+        ],
+        "en_translation": "be delayed, remain undone",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0173",
+    "headword": "jäähyllä, jäähylle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vilvoittelemassa (työn, tanssin tms. lomassa) Käy äänkö välillä vähän jäähyllä? j j j j j Mennään vähäks aikaa jäähylle!",
+        "examples": [],
+        "en_translation": "break, pause from work, dance, etc.",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0174",
+    "headword": "jäähä, jäähään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "jäädä, jäädään Ei kai me sentään tähän jäähä?",
+        "examples": [
+          "Jonkun oli pakko jäähä pois porukasta. Me jäähään varmaan teille yöks."
+        ],
+        "en_translation": "stay; jump off",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0175",
+    "headword": "jäässä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kylmästä kankeana; kankeassa (peli)kunnossa Mun jalat on ihan jäässä.",
+        "examples": [
+          "Mä oon ihan jäässä, pääsenks mä lämmitteleen ? Koko joukkue oli eka erän melko lailla jäässä,"
+        ],
+        "en_translation": "frozen, numb, stiff",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0176",
+    "headword": "jörö",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "euro, ege, erkki Vippaa mulle parijöröö!",
+        "examples": [
+          "Toi taulutelkku maksais tuhatkuussataa jöröö."
+        ],
+        "en_translation": "euro",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0177",
+    "headword": "jössikkä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kookas (ja kömpelö) mies tai poika: köriläs, roikale, jässikkä On ne aika jössiköitä noi sumopainijat!",
+        "examples": [
+          "Onpa toi teijän nuorimmainenkin kasvanu jo koko jössikäks."
+        ],
+        "en_translation": "big (and clumsy) man or boy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0178",
+    "headword": "jööti, jöötti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "annos, satsi tahnamaista paksua ainetta Tehään betonia vaan yks jööti kerrallaan.",
+        "examples": [
+          "Kuka on murjassu tollasen jöötin huusin lattialle? Kastikkeesta tuli aika jööttiä."
+        ],
+        "en_translation": "portion; excrement; thick paste",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 113
+  },
+  {
+    "id": "j_0179",
+    "headword": "juoda viinaa, ryypätä",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sä oot tainnu ottaa vähän liikaa.",
+        "examples": [
+          "Eiköhän oteta taas. Ville on kova poika ottamaan,"
+        ],
+        "en_translation": "drink alcohol",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 269
+  },
+  {
+    "id": "j_0180",
+    "headword": "juosta, pinkoa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Äkkiähän ton pari kilometriä pistelee.",
+        "examples": [
+          "Jätkät pisteli pakoon,"
+        ],
+        "en_translation": "walk fast; run",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 302
+  },
+  {
+    "id": "j_0181",
+    "headword": "järjestyä, selvitä, sujua",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ota vaan rauhallisesti, niin kyllä se siitä suttaantuu.",
+        "examples": [
+          "Aina ne raha-asiat on jotenkin suttaantunu."
+        ],
+        "en_translation": "be all right, semmosta suttua, ettei saa mitään selvää. Sullon jotain suttua tossa paidankauluksessa, [mess, stain",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 408
+  },
+  {
+    "id": "j_0182",
+    "headword": "j p , olla hädässä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Meinas tulla hätä käteen, kun jää petti.",
+        "examples": [
+          "Omppuvarkaille tuli hätä käteen, kun mä laskin koiran irti."
+        ],
+        "en_translation": "be in trouble, be in distress",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 441
+  },
+  {
+    "id": "j_0183",
+    "headword": "jeilla, vehtailla (2)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks se vaarikin ruvennu taas naisten kans vehtaamaan ?",
+        "examples": [
+          "Lähtiks ne jäpälät taas likkoja vehtaamaan? [fool around; date; scheme, plot] 3 viivytellä jou-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 471
+  },
+  {
+    "id": "j_0184",
+    "headword": "j veto 1 kunto, suorituskyky, tarmo, ; puhti, voima(t), vire",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Väsyttää ja \\ alkaa veto loppua.",
+        "examples": [
+          "Koko porukasta oli jotenkin veto poissa."
+        ],
+        "en_translation": "strength, stamina, form, shape",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 474
+  },
+  {
+    "id": "j_0185",
+    "headword": "juoda",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Johan siinä hampaatkin hajoo, jos noi muksut aina vaan vetää pelkkää limsaa ja karkkia.",
+        "examples": [
+          "Joks sä vedit ne sapuskat napaas? Me veettiin Villen synttäreillä pitsaa ja kakkua ihan mielettömästi. Toi ukko vetää joka ilta kaljaa ihan hirveesti. Tollasta pöperöä mä en suostu sisuksiini vetämään."
+        ],
+        "en_translation": "eat, drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 475
+  },
+  {
+    "id": "j_0186",
+    "headword": "jotakin nopeasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Veäs 'kirjoita' nyt vaan nimes tohon paperiin.",
+        "examples": [
+          "Kyllä mä pystyn vielä vetäseen 'juoksemaan' satasen alle yhentoista sekunnin."
+        ],
+        "en_translation": "do sth quickly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 475
+  },
+  {
+    "id": "j_0187",
+    "headword": "j vissisti varmasti, taatusti, takuul- la, vissiin (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Enpä menis niin vissisti vannomaan, että Pena olis sen tehny.",
+        "examples": [
+          "Ihan vissisti pistin sen oven lukkoon! En vissisti lähe sinne toisten naurettavaksi"
+        ],
+        "en_translation": "for sure",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 488
+  },
+  {
+    "id": "j_0188",
+    "headword": "jotakin liikaa, jotakin tarpeetonta, asiaankuulumatonta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä nyt väkisin yritä ympätä siihen juttuun kaikkee turhaa!",
+        "examples": [
+          "Ei niitä kaikkia asioita tartte yhelle sivulle ympätä. Kaikenlaisia mainoksia ja läpyköitä ympätään joka paikkaan niin hirveesti,"
+        ],
+        "en_translation": "to stuff, clog, overload; to impose, foist",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 500
+  },
+  {
+    "id": "j_0189",
+    "headword": "jeilija, kepposten tekijä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "On ne pojat aika äkkivääriä temppuilemaan.",
+        "examples": [
+          "Vaari on ollu aina luonteeltaan sellanen lupsakka äkkiväärä."
+        ],
+        "en_translation": "rascal, scamp; roguish",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 504
+  },
+  {
+    "id": "j_0190",
+    "headword": "juopumus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pena joi ittensä taas änkyräkänniin.",
+        "examples": [
+          "Ootetaan, kunhan se selviää tosta änkyrästä. Miten sä voit olla noin änkyrässä?"
+        ],
+        "en_translation": "severe drunkenness",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "j",
+    "source_page": 507
+  }
+]

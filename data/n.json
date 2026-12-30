@@ -1,0 +1,5225 @@
+[
+  {
+    "id": "n_0001",
+    "headword": "n]",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 234
+  },
+  {
+    "id": "n_0002",
+    "headword": "naama 1 kasvot, pärstä; suu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Maikalla oli taas myrtsi ilme naamalla.",
+        "examples": [
+          "Kohta lyön nyrkillä sua naamaani Heitäs nyt naamaas ne ruuat, niin lähetään! Mä en viitti katella sun hapanta naamaas! [face; mouth] 2 ihmisestä: kasvo, tyyppi"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0003",
+    "headword": "naama happamana nyreänä, no- lona, pettyneenä yms. olemisesta, naama rutussa, vinossa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tossa se sun siskos vaan istu naama happamana koko illan.",
+        "examples": [
+          "Miks sulia on aina naama happamana, pänniiks sua?"
+        ],
+        "en_translation": "sulky, sour face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0004",
+    "headword": "naama kii(nni), umpeen ole hil- jaa, vaiti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pia naamas kiinni!",
+        "examples": [
+          "Naama kii! Nyt naama umpeen, senkin hullu!"
+        ],
+        "en_translation": "\"Shut up!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0005",
+    "headword": "naama norsunvitulla",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vihaisena, kiukkuisena, nyreänä, nolona, pettyneenä, naama rutussa, vinossa Eukko oli taas naama norsunvitulla, kun mä menin kännissä himaan.",
+        "examples": [
+          "Faija tuli verotoimistosta , n naama norsunvitulla."
+        ],
+        "en_translation": "angry (sulky, disappointed, embarrassed, etc.) face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0006",
+    "headword": "naama peruslukemilla totisena, vakavana, nauramatta tai hymyi- lemättä pysymisestä tai pysyttele- misestä: pokkana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli vähän vaikee pitää naamaa peruslukemilla, kun ope tuli luokkaan housujen vetskari auki.",
+        "examples": [
+          "Nyt pojat naama peruslukemille!"
+        ],
+        "en_translation": "straight face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0007",
+    "headword": "naamari",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kasvot, naama (1); suu Mä vetäisin sitä jätkää nyrkillä päin naamaria.",
+        "examples": [
+          "Mennään tohon pubiin heittään parit kaljat naamariin. Pistähän ne sapuskas nyt äkkiä naamariisi"
+        ],
+        "en_translation": "face; mouth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0008",
+    "headword": "naama rutussa, vinossa vihai- sena, kiukkuisena, nyreänä, nolo- na, pettyneenä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Toi tyyppi kulkee aina naama rutussa.",
+        "examples": [
+          "Miks sulia on taas naama vinossa ? Aina on naamas vinossa, kun mä tuun kotiin!"
+        ],
+        "en_translation": "angry (sulky, disappointed, embarrassed, etc.) face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0009",
+    "headword": "naamat",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "humala, känni, perseet Illalla otetaan sitten kyllä kunnon naamat.",
+        "examples": [
+          "Tuli vaihteeks oltua taas kunnon naamoissa,"
+        ],
+        "en_translation": "drunkenness",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 241
+  },
+  {
+    "id": "n_0010",
+    "headword": "naamataulu, -värkki kasvot, naama (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No nyt on vauvan naamataulu taas pelkkää hymyä.",
+        "examples": [
+          "Ton k ä kki i t poissa näkyvistä, ettet saa turpiis!"
+        ],
+        "en_translation": "face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0011",
+    "headword": "naatti lopen uupunut, väsynyt, kuitti, poikki, rätti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä olin maratonin jälkeen aivan naatti.",
+        "examples": [
+          "Mutsi tuli töistä ihan naattina,"
+        ],
+        "en_translation": "fatigued, very tired",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0012",
+    "headword": "nafta dieselöljy, (1) löpö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Käyks se kone naftalla?",
+        "examples": [
+          "Ai se löpö tarkottaakin naftaa!"
+        ],
+        "en_translation": "diesel",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0013",
+    "headword": "nafti vähän liian pieni, niukka, hie- man vajaa, tiukka, natku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tässon vaan nafti kilo perunoita.",
+        "examples": [
+          "Sahaa tästä vielä nafti sentti pois. Taitaa olla aavistuksen verran nafti pusero sulle."
+        ],
+        "en_translation": "short, scant, narrow; tightfitting",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0014",
+    "headword": "naftisti juuri ja juuri, niukasti, ni- pin napin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Grönholm voitti sittenkin rallin naftisti.",
+        "examples": [
+          "Rahaa on siihen hankkeeseen kyllä vähän naftisti."
+        ],
+        "en_translation": "only just (enough), barely; very little",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0015",
+    "headword": "nahka iho",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Poltitko sä nahkas auringossa?",
+        "examples": [
+          "Nyt tää nahka alkaa kesiä. Mun nahka kutisee,"
+        ],
+        "en_translation": "skin",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0016",
+    "headword": "nahkapää",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "skinhead, skini, nahkatukka, kalju, klani Torilla oli taas joku ihme jengi nahkapäitä.",
+        "examples": [
+          "Siihen mun vieruspaikalle tuli joku nahkapää sönkkäämään koko ajan."
+        ],
+        "en_translation": "skinhead, baldhead",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0017",
+    "headword": "nahkaviitonen nyrkki, luuviito- nen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Turpa kiinni tai saat nahkavitosesta!",
+        "examples": [
+          "Kohta rupee liivitonen heiluun, jos et lopeta tota keljuiluas!"
+        ],
+        "en_translation": "fist",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0018",
+    "headword": "naida 1",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla sukupuoliyhteydessä, rakastella, nussia (1) Ootsä nainu sitä akkaa?",
+        "examples": [
+          "Mä pääsin naimieli naida! Me naitiin räsypokan jälkeen kimpassa,"
+        ],
+        "en_translation": "have sex",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0019",
+    "headword": "naikkonen kevytkenkäinen nai- nen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oliks siellä baarissa hyvännäkösiä naikkosia ?",
+        "examples": [
+          "Ja minähän en tommosten naikkosten perässä juokse!"
+        ],
+        "en_translation": "woman",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0020",
+    "headword": "naimisissa tukalasta (työtilan- teesta tai asiasta, josta ei pääse eroon, vaikka haluaisi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt se ukko on naimisissa siinä hommassa ties kuinka kauan.",
+        "examples": [
+          "Se tais joutua naimisiin ton naapurin remontin tekemisessä. Jäiköhan se mutsi naimisiin sinne äitinsä luo ?"
+        ],
+        "en_translation": "married (to one's work, etc.)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0021",
+    "headword": "naisissa naisseuralaisen luona, naisesta seuraa tai vuodekumppa- nia etsimässä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Taisit olla naisissa.",
+        "examples": [
+          "Onks toi teijänkin poika jo ruvennu käymään naisissa ? Lähetäänkö illalla naisiin?"
+        ],
+        "en_translation": "with (or looking for) female company",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0022",
+    "headword": "naittaa nitoa niturilla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Naitetaanks nää arkit yhteen?",
+        "examples": [
+          "Se päällimmäinen paperi jätetään joka pinosta naittamatta,"
+        ],
+        "en_translation": "to staple",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0023",
+    "headword": "naittaja nituri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kuka on vieny naittajan mun työpöydältä?",
+        "examples": [
+          "Nyt tais niitit loppua naittajasta,"
+        ],
+        "en_translation": "stapling machine",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 242
+  },
+  {
+    "id": "n_0024",
+    "headword": "nakella niskojaan käyttäytyä halveksuen, ylimielisesti tai mie- lenosoituksellisesti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei tartte tulla tänne nakkelemaan niskojaan!",
+        "examples": [
+          "Mitä sä siinä nakkelet niskojas, mokomakin nirso!"
+        ],
+        "en_translation": "toss one's head, bridle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0025",
+    "headword": "nakit sormet",
+    "homonym_index": 1,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli niin kylmä, että nakit melkein jääty.",
+        "examples": [
+          "Hitto, kun jäi nakit oven väliin,"
+        ],
+        "en_translation": "fingers",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0026",
+    "headword": "nakit (moottori)ajoneuvon ren- kaat",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "On noi jo aika huonokuntoset nakit.",
+        "examples": [
+          "Pitäs kohta vaihtaa talvinakit alle."
+        ],
+        "en_translation": "tyres, tires",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0027",
+    "headword": "nakit silmillä kovasti juovuksissa, humalassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Faija tuli kotiin taas nakit silmillä.",
+        "examples": [
+          "Tais tulla illalla vetästyä ihan nakit silmille,"
+        ],
+        "en_translation": "drunk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0028",
+    "headword": "nakittaa",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "määrätä jokin asia toisen tehtäväksi Yritetäänks tää homma taas nakittaa mulle ?",
+        "examples": [
+          "Ei sille tyypille kannata mitään ruveta nakittaan, ei se tajuu mitään."
+        ],
+        "en_translation": "to delegate, assign",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0029",
+    "headword": "nakki asia, juttu, homma, saavu- tus, työ, tehtävä; (varma) saalis, tapaus",
+    "homonym_index": 1,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli tosi helppo nakki voitaa mestaruus.",
+        "examples": [
+          "Ihan paska nakki koko reissu! Toi kimuli on mulle ihan varma nakki."
+        ],
+        "en_translation": "matter, thing; task, job; \"piece of cake\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0030",
+    "headword": "nakki hiirenloukku",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pitää kokeilla, saisko ne saakelin hiiret nakilla kiinni.",
+        "examples": [
+          "Nakki oli tarttunu harakan pyrstöön, ja se vei sen tiehensä."
+        ],
+        "en_translation": "mouse trap",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0031",
+    "headword": "naksauttaa",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "sukupuoliyhdynnästä: naida, nussia, panna, napsauttaa Pääsitkö naksauttamaan sitä akkaa?",
+        "examples": [
+          "Tekis mieli joskus naksauttaa tota työkaverin muijaa. Käytiin Pirren kaa ruokiksella vähän naksauttamassa,"
+        ],
+        "en_translation": "have naksu perunalastu tms. pikku purtava Otetaan naksuja mukaan elokuviin! Nää sokerihuurretut naksut on ihania! [snacks, crisps, chips",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0032",
+    "headword": "naku alaston, nude",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ne pimut otti rannalla aurinkoo ihan nakuina.",
+        "examples": [
+          "Me riisuttiin sen kämpillä heti nakuiks ja ruvettiin naimaan. Katos, mä löysin netistä tosi hemasevia nakujen kuvia! Muistaks sää, kun pienenä juostiin rannalla nakuina?"
+        ],
+        "en_translation": "naked, nude",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0033",
+    "headword": "nalkissa kiinni, kiikissä, kiipelis- sä, pinteessä, jumissa, pulassa, tu- kalassa tilanteessa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt ollaan kyllä pahassa nalkissa.",
+        "examples": [
+          "Tää ikkuna on nalkissa. Multa jäi avain tohon lukkoon nalkkiin. Me jäätiin nalkkiin sinne kellariin. Siltä koiralta jäi muna nalkkiin,"
+        ],
+        "en_translation": "stuck, caught, in trouble",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0034",
+    "headword": "nami makea, herkullinen, nanna; makeinen, karamelli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kylläpä jätski on namia näin helteellä.",
+        "examples": [
+          "Äiti ei anna mun syödä namia. Tykkääks sä namista?"
+        ],
+        "en_translation": "good, delicious; sweet, candy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0035",
+    "headword": "namikka kosketinnappula, nippe- li, hanikka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitä tapahtuu, jos mä vetäsen tästä namikasta ?",
+        "examples": [
+          "Älä koske niihin kojetaulun namikoihin!"
+        ],
+        "en_translation": "knob, handle, switch",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0036",
+    "headword": "namu makeinen, karamelli, nami",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onks sulia namuja?",
+        "examples": [
+          "Anna mullekin yks namu!"
+        ],
+        "en_translation": "sweet, candy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 243
+  },
+  {
+    "id": "n_0037",
+    "headword": "namu(pala) hemaiseva, seksikäs nainen tai mies; houkutteleva, ha- luttu esine",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kato mikä namu tuolla kävelee!",
+        "examples": [
+          "Vaude mikä namupala t i i i! T i F i attractive, enticing]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0038",
+    "headword": "namusetä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "makeisten tms. avulla lapsia seksuaalisiin suhteisiin houkutteleva mies Joku saakelin namusetä on hiippaillu näillä nurkilla.",
+        "examples": [
+          "Pitää varottaa lapia siitä namusedästä,"
+        ],
+        "en_translation": "male pedophile, \"man with candy\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0039",
+    "headword": "nanna 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hyvästä suuhunpantavasta: makeinen, karamelli, karkki, nami Äiti antaa sulle kohta nannaa.",
+        "examples": [
+          "Ei saa syyä liikaa nannaa, ettei mee maha kuralle, [good, delicious; sweet, candy] 2"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0040",
+    "headword": "napa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "maha, vatsa Pistäs nyt vaan napaas ne ruuat!",
+        "examples": [
+          "Nyt mulla on napa ihan täynnä,"
+        ],
+        "en_translation": "stomach",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0041",
+    "headword": "napalanko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "miehistä, jotka ovat olleet sukupuoliyhteydessä saman naisen kanssa Mehän ollaankin sitten napalankoja, saakeli!",
+        "examples": [
+          "Ei naapurin ukko tiiä, et mä oon sen napalanko."
+        ],
+        "en_translation": "men who have had sex with the same woman",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0042",
+    "headword": "napanderi, napanteri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "viinaryyppy, -hörppy, snapsi, paukku, napsu Otetaanko pienet napanderit juhlan kunniaks?",
+        "examples": [
+          "Oot tainnu ottaa jo muutaman napanterin liikaa ?"
+        ],
+        "en_translation": "swig (of liquor), drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0043",
+    "headword": "napata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "juoda, siemaista alkoholiryyppyjä, olutta tms.",
+        "examples": [
+          "Napataan muutamat kaljat tossa baarissa ja lähetään sitten meille. Oot tainnu alcohol]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0044",
+    "headword": "napit vastakkain",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kiistelemisestä: eri mieltä Me ollaan pomon kanssa napit vastakkain.",
+        "examples": [
+          "Meillä meni Pirre n kanssa napit vastakkain."
+        ],
+        "en_translation": "different opinions, disagreement",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0045",
+    "headword": "nappi",
+    "homonym_index": 1,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "kiva, hyvä, oiva Toihan on tosi nappi juttu, mitä sä ehotit.",
+        "examples": [
+          "Siinä nähtiin taas Liuksen nappi syöttö maalille!"
+        ],
+        "en_translation": "good, great, nice",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0046",
+    "headword": "nappi",
+    "homonym_index": 2,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(huume)tabletti, tabu; lääkepilleri Jätkät veti joitain nappeja naamaansa.",
+        "examples": [
+          "Oisko sulia mitään nappia päänsärkyyn?"
+        ],
+        "en_translation": "(drug or medicine) pill; tablet",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0047",
+    "headword": "nappiin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "täydellisestä onnistumisesta, oikeaan, kohdalleen osumisesta Juhlat meni ihan nappiin.",
+        "examples": [
+          "Mun tärpit osu tentissä nappiin."
+        ],
+        "en_translation": "perfectly right",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0048",
+    "headword": "nappikauppa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "vähäpätöinen, mitätön liiketoiminta Sen firman toiminta on surkeeta nappikauppaa.",
+        "examples": [
+          "Tää on menny vähän nappikaupaks koko touhu näin laman aikana."
+        ],
+        "en_translation": "small-time business",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0049",
+    "headword": "nappi otsaan, ottaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "teloittamisesta, tappamisesta Se oli nappi otsaan jokaselle vangille, joka pani vastaan.",
+        "examples": [
+          "Toi vanha katti tarttis jo napin ottaan."
+        ],
+        "en_translation": "kill, execute",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0050",
+    "headword": "nappula 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "lapsi, kersa, mukula, kidi, skidi, tenava Nappulat autoon, nyt lähetään!",
+        "examples": [
+          "Ei tollaset nappulat vielä diskoon pääse. Se jätkä oli vielä ihan nappula, en mä saanu siltä, [child] 2"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 244
+  },
+  {
+    "id": "n_0051",
+    "headword": "napsauttaa sukupuoliyhdynnäs- tä: naida, nussia, panna, naksaut- taa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pena oli napsauttanu sen mimmin paksuks.",
+        "examples": [
+          "Käytiin Penan kaa tossa ruokiksella napsauttamassa."
+        ],
+        "en_translation": "have sex (male)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0052",
+    "headword": "napsu viinaryyppy, -hörppy, snap- si, paukku, naukku, napanderi, na- panteri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt tekis napsu hyvää.",
+        "examples": [
+          "Otetaanko pienet napsut?"
+        ],
+        "en_translation": "swig, drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0053",
+    "headword": "naputtaa moittia, motkottaa, jä- kättää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitä helkuttia toi sun vaimos aina naputtaa ?",
+        "examples": [
+          "Pomo on aina naputtamassa millon mistäkin,"
+        ],
+        "en_translation": "to nag, quibble, yak",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0054",
+    "headword": "narahtaa jäädä kiinni, kiikkiin, kärytä, kärähtää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Jätkät narahti varastelusta.",
+        "examples": [
+          "Varo vaan, ettet naraha siitä vieraissa käymisestä,"
+        ],
+        "en_translation": "be caught (in the act)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0055",
+    "headword": "narauttaa saada kiinni itse teosta, käryttää, käräyttää",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kytät narautti Penan pontikankeitosta.",
+        "examples": [
+          "Arskan oma muija oli narauttanu sen vieraista."
+        ],
+        "en_translation": "catch sb in the act",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0056",
+    "headword": "narikka ravintolan, teatterin tms. ulkovaatteiden yms. säilytyspaik- ka, vaatesäilö, naulakko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Jätä se rotsis narikkaan.",
+        "examples": [
+          "Joku oli varastanu mun sontsan narikasta,"
+        ],
+        "en_translation": "cloakroom, checkroom",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0057",
+    "headword": "narista valittaa, marista, napista, purnata, nalkuttaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pomo on ruvennu nariseen kaikista pikkuasioistakin.",
+        "examples": [
+          "Mitä hittoo sä nariset siinä koko ajan!"
+        ],
+        "en_translation": "complain, grumble, whine",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0058",
+    "headword": "narkata",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "käyttää huumeita Hei, ootsä ruvennu narkkaan?",
+        "examples": [
+          "Eiks illalla vähän narkata?"
+        ],
+        "en_translation": "use drugs",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0059",
+    "headword": "narkkari, narkki, narkkis",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "huumausaineiden käyttäjä, narkomaani Monet mun entisistä kavereista on narkkareita.",
+        "examples": [
+          "Niissä bileissä oli jotain narkkeja, jotka veti kokaa lärviin. Mä annoin sille narkkikselle bänksit."
+        ],
+        "en_translation": "drug addict",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0060",
+    "headword": "narttu",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(epäsiveellinen) nainen, naaras Assalla pyörii aina huorien näkösiä narttuja.",
+        "examples": [
+          "Mä en tollasten narttujen perässä juokse!"
+        ],
+        "en_translation": "indecent woman, bitch",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0061",
+    "headword": "naru n jatkona hirttäytyneenä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sieltä navetan katosta se ukko roikku narunjatkona.",
+        "examples": [
+          "Pena meinas vetää ittensä narunjatkoks, mut mä ehin väliin,"
+        ],
+        "en_translation": "hanged",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0062",
+    "headword": "naruttaa hämätä, harhauttaa, hui- jata, petkuttaa, pettää, juksata, jy- mäyttää, jallittaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älähän poika yritä naruttaa meikäläistä!",
+        "examples": [
+          "Narutin vähän sitä mokee ja pääsin aika helposti nostaan lätkän ylänurkkaan,"
+        ],
+        "en_translation": "to cheat, bluff, mislead; to dribble",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0063",
+    "headword": "nasse porsas, possu, nasu; sika",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "On noi pikku nasset aika vikkeliä!",
+        "examples": [
+          "Ei muuta kun kuti kalloon noille nasseille - ja joulupöytään!"
+        ],
+        "en_translation": "pig, piggy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0064",
+    "headword": "nassu kasvot, naama",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pesehän nassu kunnolla, niin äiti lukee vielä iltasadun.",
+        "examples": [
+          "Nassu umpeen, senkin hölöttäjä!"
+        ],
+        "en_translation": "face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 245
+  },
+  {
+    "id": "n_0065",
+    "headword": "nasta mukava, kiva, erinomainen, hieno",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää matka oli ihan nasta juttu.",
+        "examples": [
+          "Meidän uus ope on ihan naskeen nastat bileet,"
+        ],
+        "en_translation": "nice, great",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0066",
+    "headword": "nasta laudassa ajoneuvosta: täyttä vauhtia, kaasu pohjassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Me päästettiin kyttiä karkuun nasta laudassa.",
+        "examples": [
+          "Pistähän nasta lautaan, niin mennään!"
+        ],
+        "en_translation": "at full speed, \"step(ping) on it\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0067",
+    "headword": "nasu porsas, possu, nasse",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Voi miten söpöjä pikku nasuja!",
+        "examples": [
+          "Ei mee kun puol vuotta, niin noikin nasut lyyään lihoiks."
+        ],
+        "en_translation": "pig, piggy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0068",
+    "headword": "natku vähän liian pieni, lyhyt, niukka, tiukka, knafti, nafti; hie- man vajaa, alle",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää hame onjääny mulle vähän natkuks.",
+        "examples": [
+          "Ei se pikku telkku maksa kun natkun viissataa."
+        ],
+        "en_translation": "too small; short of sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0069",
+    "headword": "natsa 1 savukkeen jäännöspätkä, tumppi, jämä (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Jätä mulle natsa!",
+        "examples": [
+          "Kuka on heittäny natsoja vessanpyttyn? [stub (of cigarette)] 2 soti-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0070",
+    "headword": "n a t s a t a onnistua, sujua; sopia kohdalleen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mites hommat natsaa ?",
+        "examples": [
+          "Tänään porukan peli ei oikeen natsannu. Mää en saa näitä osia natsaamaan paikalleen,"
+        ],
+        "en_translation": "go (well, badly), tall into place; fit",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0071",
+    "headword": "naukata ottaa (viina)ryyppy, naukku, snapsi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Annas, kun mäkin naukkaan!",
+        "examples": [
+          "Naukataanko pienet sievät?"
+        ],
+        "en_translation": "to swig, sip",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0072",
+    "headword": "naukkailla ryypiskellä viinaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Naapurin ukko on ruvennu taas päivälläkin naukkaileen.",
+        "examples": [
+          "Ootkoteen ?"
+        ],
+        "en_translation": "to drink alcohol",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0073",
+    "headword": "naukku (alkoholi)ryyppy, paukku, snapsi, hömpsy, napsu",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Otetaas pienet naukut tapauksen kunniaks!",
+        "examples": [
+          "Nyt kyllä tekis naukku helkutin hyvää! Pena tarjos naukkuja kaikille,"
+        ],
+        "en_translation": "swig (of liquor), drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0074",
+    "headword": "naukua pyytää, kinuta, vaatia ma- risten",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Aina sä oot naukumassa rahaa.",
+        "examples": [
+          "Ei tollasen ökyn tartte tulla tänne mitään perintöjä naukumaan! Kakarat naukuu taasjätskiä. Se jätkä rupes naukuun multa pillua,"
+        ],
+        "en_translation": "beg, pester for sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0075",
+    "headword": "naulan kantaan asian ydinkoh- dan, ytimen tajuamisesta ja totea- misesta, oikeaan osumisesta, sat- tuvasti sanomisesta yms.: kohdal- leen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siinä sä osuit naulan kantaan, että vika on koko systeemissä.",
+        "examples": [
+          "Iskit tossa asiassa ihan naulan kantaan!"
+        ],
+        "en_translation": "\"hit the nail on the head\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0076",
+    "headword": "naula päässä vahvasti juovuksis- sa, umpihumalassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Broidi tuli pikkujoulusta taas naula päässä.",
+        "examples": [
+          "Pena on ollu jo pari päivää ihan naula päässä,"
+        ],
+        "en_translation": "drunk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0077",
+    "headword": "nauraa partaansa nauraa salaa; olla vahingoniloinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siilon mä oikeen nauroin partaani, kun se huijari sai omaan nilkkaansa.",
+        "examples": [
+          "Turha siinä on toisten nauraa partaansa, kun muut on pulassa,"
+        ],
+        "en_translation": "laugh up one's sleeve; be malicious",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 246
+  },
+  {
+    "id": "n_0078",
+    "headword": "naurussa pitelemistä tilantees- ta, jossa on vaikea olla nauramatta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli siinä naurussa pitelemistä, kun maikka tuli luokkaan housuj",
+        "examples": [],
+        "en_translation": "p straight face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0079",
+    "headword": "n e 1 lueteltaessa numeroita: neljä, nee, nel",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Y, ka, ko, ne, vi...",
+        "examples": [],
+        "en_translation": "four",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0080",
+    "headword": "n e e lueteltaessa numeroita: neljä, ne (1), nel",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Yy, kaa, koo, nee, vii...",
+        "examples": [],
+        "en_translation": "four",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0081",
+    "headword": "neekeri",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "negridiseen rotuun , lestä parempi sanoo neekereitä ihan vaan neekereiks, kun sit vaikka mutakuonoiks.",
+        "examples": [
+          "Ne oli melkein kaikki köyhiä neekereitä siellä Ugandassa,"
+        ],
+        "en_translation": "black person, nigger",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0082",
+    "headword": "neeto(i), neetoo lueteltaessa nu- meroita: neljätoista, neltoi, neltoo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "...kooto(i), neeto(i), viito(i)... ...kootoo, neetoo, viitoo...",
+        "examples": [],
+        "en_translation": "fourteen",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0083",
+    "headword": "nekku nenä, nenu, neukku (2)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Turpa kiinni tai vedän sua nekkuun!",
+        "examples": [
+          "Koko nekku on ihan tukossa,"
+        ],
+        "en_translation": "nose",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0084",
+    "headword": "nekru",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "neekeri, tummaihoinen, musta Siinä Usan korisjoukkueessa oli kaikki nekruja.",
+        "examples": [
+          "Mun systeri styylaa jonkun nekrun kaa."
+        ],
+        "en_translation": "black person, nigger",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0085",
+    "headword": "nel lueteltaessa numeroita: neljä, ne (1), nee",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Yks, kaks, koi, nel, viis...",
+        "examples": [],
+        "en_translation": "four",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0086",
+    "headword": "nelikymppinen (noin) neljäkym- mentävuotias",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä iskin illalla yhen hyvännäkösen nelikymppisen hoitsun kapakasta.",
+        "examples": [
+          "Nelikymppisenä meikäläinen jakso hiihtää vielä kilpaakin. Meijän molermmat lapseton nekin jo nelikymppisiä,"
+        ],
+        "en_translation": "forty years old",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0087",
+    "headword": "neliskanttinen nelikulmainen tai neliömäinen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sulle tuli postissa joku neliskanttinen paketti.",
+        "examples": [
+          "Noi neliskanttiset rillit sopi sulle paremmin kun ne pyöreet. Vieläks sä ajelet sillä neliskanttisen näkösellä pakulla?"
+        ],
+        "en_translation": "square, quadrangular; rectangular",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 247
+  },
+  {
+    "id": "n_0088",
+    "headword": "nelkki peruskoulun neljäs luokka t i ljä l kk l i lkk (3)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "nelkit kiusaa aina meitä,",
+        "examples": [],
+        "en_translation": "fourth grade at school; fourth-grade pupil",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0089",
+    "headword": "nelkku 1 kouluarvosanana tai muuna numerona: nelonen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä sain fyssasta nelkun.",
+        "examples": [
+          "Yks huti kuti meni nelkkuun, muut osu kymppiin. [number four] 2 televisiokana-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0090",
+    "headword": "nelkyt(ä) neljäkymmentä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mun vanhin veli on nelkyt ja risat.",
+        "examples": [
+          "Meijän luokassa on melkein nelkytä oppilasta,"
+        ],
+        "en_translation": "forty",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0091",
+    "headword": "n e l o n e n 1 neli sylinterinen moot- tori",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Konepellin alla jyllää tavallinen suora nelonen.",
+        "examples": [
+          "Uuessa mallissa onkin sit vee nelonen, [fourcylinder] 2 A-olut, nelosolut (etike-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0092",
+    "headword": "neltoi, neltoo lueteltaessa nume- roita: neljätoista, neeto(i)...",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "koltoi, neltoi, viistoi koltoo, neltoo...",
+        "examples": [],
+        "en_translation": "fourteen",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0093",
+    "headword": "nenu nenä, nekku, neukku (2)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niistetäänpäs nyt sun nenus.",
+        "examples": [
+          "Haluutko nenuus jätkä?"
+        ],
+        "en_translation": "nose",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0094",
+    "headword": "nenä lievän harmin, hämmästelyn tms. huudahduksissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Voi nenä, miten tässä nyt näin pääs käymään!",
+        "examples": [
+          "Voihan nenä, avaimet unohtu konä! Nenä, mikä tuuri! Nenä, mitkä sääret!"
+        ],
+        "en_translation": "cmild curse word>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0095",
+    "headword": "nenäkkäin vastakkain, vastatus- ten, nenäysten, nokikkain, nokit- tain, nokatusten",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Täytysköhän mun tavata se sun opettajas nenäkkäin.",
+        "examples": [
+          "Istutaas tähän ihan nenäkkäin juttelemaan."
+        ],
+        "en_translation": "face to face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0096",
+    "headword": "nenälleen, nenilleen kaatumi- sesta: kasvoilleen, naamalleen, turvalleen, nokalleen, nokilleen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Jätkä lens nenälleen, häh hää!",
+        "examples": [
+          "Varohan, ettet mee nenilles niissä rappusissa,"
+        ],
+        "en_translation": "(fall) over, down",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0097",
+    "headword": "nenänvalkaisu pidättäytyminen alkoholista, raittius",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tekis tässä varmaan hyvää muutaman viikon nenänvalkasu.",
+        "examples": [
+          "Penalta ei kyllä onnistu mikään nenänvalkasu. Voishan sitä joskus yrittää tota nenänvalkasuakin."
+        ],
+        "en_translation": "abstinence, sobriety",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0098",
+    "headword": "nenänvartta(an) pitkin halvek- suvasta, ylimielisestä, väheksy- västä katsomisesta, tuijottamises- ta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se koppava myyjä vaan katteli meitä pitkin nenänvarttaan.",
+        "examples": [
+          "Ei tartte siinä tuijottaa pitkin nenänvartta!"
+        ],
+        "en_translation": "(look) down on sb or sth",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0099",
+    "headword": "nenä poskella pahoinpideltynä, hakattuna (päähän)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Iskä tuli saunaillasta kotiin nenä poskella.",
+        "examples": [
+          "Varohan, ettei kohta oo suliakin nenä poskella, kun mä suutun! Isken suita kohta nenän poskelle, jos et piä turpaas kiinni!"
+        ],
+        "en_translation": "beaten, battered",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 248
+  },
+  {
+    "id": "n_0100",
+    "headword": "nenä pystyssä ylpeänä, koppa- vana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Toi naapuri kulkee aina nenä pystyssä.",
+        "examples": [
+          "Turha on tulla tänne py y"
+        ],
+        "en_translation": "haughtily, snobbishly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0101",
+    "headword": "nenätysten vastakkain, vastatus- ten, nenäkkäin, nokikkain, nokit- tain, nokitusten",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Satuttiin istumaan junassa ihan nenätysten.",
+        "examples": [
+          "Tekis mieli nähä se lurjus ihan nenätysten."
+        ],
+        "en_translation": "face to face",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0102",
+    "headword": "nenää kohti henkeä kohti, per nenä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se tekee sitten kaks euroo nenää kohti.",
+        "examples": [
+          "Sit on vaan viis lihapullaa nenää kohti, kun noikin tuli ruualle,"
+        ],
+        "en_translation": "per person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0103",
+    "headword": "nenäänsä pitemmälle lyhytnä- köisesti toimimisesta; tulevaisuu- teen katsomisesta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se tyyppi ei ajattele asioita nenäänsä pitemmälle.",
+        "examples": [
+          "Koitahan kattoo asioita vähän nenääs pitemmälle. Etkö sä nää nenääs pitemmälle?"
+        ],
+        "en_translation": "\"further than one's nose\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0104",
+    "headword": "nepata, neppailla, neppiä leik- kiä neppistä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Et sä osaa kunnolla ees nepata!",
+        "examples": [
+          "Ruvetaanko taas neppaileen? Pojat on tossa hiekkalaatikon luona neppimässä."
+        ],
+        "en_translation": "to race small toy cars by flicking them",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0105",
+    "headword": "neppis pikkupoikien leikki, jossa liikutellaan pieniä leluautoja auto- jen perästä sormin näpäyttelemäl- lä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ollaanko neppistä?",
+        "examples": [
+          "Onks toi neppis teistä hauskaa?"
+        ],
+        "en_translation": "a racing game where small toy cars are moved by flicking them; Pitchcar, Carabande",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0106",
+    "headword": "neropatti näennäisen kekseliäs tai älykäs ihminen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "On siinä mulla oikee neropatti!",
+        "examples": [
+          "Kukahan neropatti seuraavaks yrittää tehä ikiliikkujan?"
+        ],
+        "en_translation": "genius; smart Alec",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0107",
+    "headword": "n e t o t a saada rahallista voittoa; an- saita, tienata",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Paljonks nettosit siitä keikasta ?",
+        "examples": [
+          "Mä nettoon siinä pari tonnia kuussa,"
+        ],
+        "en_translation": "to earn, to net (money)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0108",
+    "headword": "nettailla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla yhteydessä Internetiin, käyttää sen palveluja Eiks teillä oo modeemia, etteks te pääse nettaileen ?",
+        "examples": [
+          "Pitää illalla vielä vähän nettailla."
+        ],
+        "en_translation": "use the Internet",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0109",
+    "headword": "netti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "tietoverkko, Internet Mä imuroin tän pelin netistä.",
+        "examples": [
+          "Mulla on netissä yks itseopiskelukurssi. Tää aineisto ois nyt valmis nettiin siirrettäväks."
+        ],
+        "en_translation": "Internet; World Wide Web",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0110",
+    "headword": "neukku 1",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "neuvostoliittolainen (tai venäläinen) henkilö Noi neukut trokaa pirtua.",
+        "examples": [
+          "En mä tajunnu niitten neukkujen puheesta mitään. [Soviet; Russian] 2"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0111",
+    "headword": "neuvoa antava alkoholiryyppy, joka on rohkaisevinaan ennen päätöksen tekoa tai ryhtymistä työhön",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Täytyy kyllä ottaa pienet neuvoo antavat ennen maljapuheen pitoo.",
+        "examples": [
+          "Ootte tauinnu ottaa jo liian monta neuvoo antavaa,"
+        ],
+        "en_translation": "swig, drink (to help make a decision)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 249
+  },
+  {
+    "id": "n_0112",
+    "headword": "niillei, niiltei niillä ei, niiltä ei, niille ei",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niillei oo rahaa edes kunnon vaatteisiin.",
+        "examples": [
+          "Niiltei heru lantin lanttia kellekään. Niillei piä antaa liikaa ruokaa, ettei ne lihois liikaa."
+        ],
+        "en_translation": "they don't (have); not...them",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0113",
+    "headword": "niillon, niilton niillä on, niiltä on",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ne on rikkaita, niillon neljä autookin.",
+        "examples": [
+          "Niilton taas rahat loppu."
+        ],
+        "en_translation": "they have; (from) them",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0114",
+    "headword": "niin 1 myötätuntoinen tai samaa mieltä ilmaiseva vastaus: totta, olen samaa mieltä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Taas on kaikki rahat loppu ja tilipäivä vasta ens viikolla.",
+        "examples": [
+          "- Niin, onhan se kurjaa.\" \"Kyllä on ollu paljon sieniä tänä syksynä. - Niin on. \" [yeah, that's right] 2 lisätietoa tai tarkennusta"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0115",
+    "headword": "niinku, niiku täytesana täsmentä- mässä tai jatkamassa puheenvuo- roa, ilmaisemassa miettimistä tai epäröintiä: niin kuin, ninku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää asia on tota niinku silleen, et ekaks sun pitäs täyttää tää hakemus.",
+        "examples": [
+          "Kato hei niinku tiäksä, et mä halusin vähän vaan niinku neuvoo sua. Nyt sun täytyy vähän, niiku ottaa ittees niskasta kiinni. Musta tää homma on ollu niiku aika semmosta, niiku työlästä tää homma."
+        ],
+        "en_translation": "(filler word) like, as, as if",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0116",
+    "headword": "niinkö hämmästynyt, lisätietoa tai tarkennusta pyytävä vastaus: ihanko totta, todellako",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niinkö, no enpä ois uskonu ? \"Niinan porukat on kuulemma eronnu.",
+        "examples": [
+          "- Niinkö?\""
+        ],
+        "en_translation": "\"Really?\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0117",
+    "headword": "niin niin välinpitämätön, harmis- tunut tai kärsimätön toteamus tai vastaus: jaa jaa (2), joo, joo (2), juu juu (2), entäs sitten",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niin niin, kyllä sen äijän metkut tiietään! \"Oot sit varovainen sen auton kanssa!",
+        "examples": [
+          "- Niin niin, kyllä mä tiedän. \""
+        ],
+        "en_translation": "yeah, right; \"okay okay\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0118",
+    "headword": "niissei, niistei niissä ei, niistä ei",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Musta Penassa ja niissei oo mitään vikaa.",
+        "examples": [
+          "Niistei koskaan tiiä, minä ne aattelee,"
+        ],
+        "en_translation": "not...them",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 250
+  },
+  {
+    "id": "n_0119",
+    "headword": "niitata lyödä, iskeä nyrkillä, antaa selkään; voittaa, kukistaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Haluutsä, että mä niittaan sua?",
+        "examples": [
+          "Turpa kiinni tai kohta mä niittaan! Saatiin niitattua vastustaja aika helpolla."
+        ],
+        "en_translation": "to punch, smash, beat; to win",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0120",
+    "headword": "niitti lyönti, isku, tälli",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mäpaukasin sellasen niitin sen leukaperiin, että varmaan tuntu,",
+        "examples": [],
+        "en_translation": "a blow, hit, punch",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0121",
+    "headword": "nikotella 1 hangoitella vastaan, empiä hämääntyneesti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sit se ostaja rupes nikottelemaan, kun kuuli oikeen hinnan.",
+        "examples": [
+          "Älä nyt rupee jätkä nikotteleen, sähän lupasit vipata rahaa!"
+        ],
+        "en_translation": "hesitate, be reluctant",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0122",
+    "headword": "niksauttaja kiropraktikko, napra- paatti, kansanparantaja tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä kävin yhellä niksauttajalla parantelemassa tota selkävaivaa.",
+        "examples": [
+          "En kyllä suostu meneen minkään niksauttajan kouriin!"
+        ],
+        "en_translation": "chiropractor, naprapath; naturopath",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0123",
+    "headword": "nilkkarit nilkkasukat",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Viittiks pestä samalla nää kaikki nun nilkkarit?",
+        "examples": [
+          "Oi noin ohkasissa nilkkureissa kande lähtee pakkaseen,"
+        ],
+        "en_translation": "ankle socks",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0124",
+    "headword": "nilkki vastenmielinen ihminen, eri- t i ti ikk t ää äili n n n n n n n",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "pomotteleen.",
+        "examples": [
+          "Sä oot kans yks saamarin nilkki!"
+        ],
+        "en_translation": "unpleasant or bossy person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0125",
+    "headword": "nilkkurit kengät, jossa on nilkaan asti ulottuva varsi, nilkkakengät",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitäs tykkäät mun uusista nilkkureista?",
+        "examples": [
+          "Et sä tarkene tollasissa nilkkureissa,"
+        ],
+        "en_translation": "ankle boots",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0126",
+    "headword": "nimettömät naisten alushousut eli pikkuhousut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ostin Seijalle lahjaks mustat nimettömät.",
+        "examples": [
+          "Se kimuli makas siinä sängyllä pelkissä nimettömissä."
+        ],
+        "en_translation": "knickers, panties",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0127",
+    "headword": "nimmari nimikirjoitus; allekirjoi- tus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä sain Nykäseltä nimmarin.",
+        "examples": [
+          "Pistä nimmaris tohon."
+        ],
+        "en_translation": "autograph; signature",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0128",
+    "headword": "nimppari nimipäivä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mulla on tänään nimppari.",
+        "examples": [
+          "Ei kukaan muistanu mua mun nimpparina."
+        ],
+        "en_translation": "name day",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0129",
+    "headword": "nimpparit nimipäiväkutsut",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ketä sä kutsut sun nippareilles?",
+        "examples": [
+          "Oliks niillä Liisan nimppareilla mukavaa?"
+        ],
+        "en_translation": "name day party",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0130",
+    "headword": "ninku täytesana täsmentämässä tai jatkamassa puheenvuoroa, ilmai- semassa miettimistä tai epäröin- tiä: niin kuin, niinku, niiku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pekka oli vähän ninku häpeissään tai silleen.",
+        "examples": [
+          "Mä tarkotan ninku sitä, et ninku voitas vaikka joskus ninku yhessäkin päättää asioista,"
+        ],
+        "en_translation": "(filler word) like, as, as if",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0131",
+    "headword": "nipo turhantarkka, niuho, pinko",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Millon sustakin on tullu tollanen helkutin nipo?",
+        "examples": [
+          "Se on ihan nipo tyyppi,"
+        ],
+        "en_translation": "pedantic, finicky, fussy; swot, grind",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 251
+  },
+  {
+    "id": "n_0132",
+    "headword": "nippa n a p p a nipin napin, juuri ja juuri, hädin tuskin, vaivoin, täpä- rästi, niukin naukin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä ylitin nippa nappa karsintarajan.",
+        "examples": [
+          "Ehin nippa nappa viimeseen bussivuoroon. Rahat riitti nippa nappa."
+        ],
+        "en_translation": "only just (enough), barely",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0133",
+    "headword": "nippeli pienehkö kosketin, säädin, sähkökytkin yms.; (turha) pikku tavara, roina, osanen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Lentskarin ohjaamo oli täynnä kaikenlaisia nippeleitä.",
+        "examples": [
+          "Tää loota on ihan täynnä jos jonkinlaista nippeliä ja nappelia."
+        ],
+        "en_translation": "knob, switch; stuff, junk",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0134",
+    "headword": "nippelitieto pikkutieto, toisarvoi- sena pidettävä tieto",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kurssilla tuli taas pelkkää nippelitietoo.",
+        "examples": [
+          "Mitä tollasellakin nippelitiedolla tekee?"
+        ],
+        "en_translation": "trivia(lity); useless information",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0135",
+    "headword": "nirri henki, hengenlähtö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tolta naapurin katilta pitäs ottaa nirri veks.",
+        "examples": [
+          "Siinä kolarissa ei ollu nirri kaukana."
+        ],
+        "en_translation": "life; being killed",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0136",
+    "headword": "niska limassa kovasti ahkeroi- den, ponnistellen, hiki hatussa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Paiskittiin töitä niska limassa aamusta iltaan.",
+        "examples": [
+          "Koko päivän se ukko on raatanu pellolla niska limassa."
+        ],
+        "en_translation": "diligently, \"like a dog\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0137",
+    "headword": "niskan päällä voitolla, hyvässä, edullisessa asemassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Suomi on ollu selvästi niskan päällä koko eka erän.",
+        "examples": [
+          "Eiköhän kohta päästä tässä hommassa niskan päälle. - ! d a - - - - upper hand]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0138",
+    "headword": "niskavillat niskakarvat, niska- hiukset",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mee parturiin ajattamaan noi hirveet niskavillas pois.",
+        "examples": [
+          "Miks säpiät tollasia hirveitä niskavilloja?"
+        ],
+        "en_translation": "hair on the scruff",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0139",
+    "headword": "niskoilla rasituksena, vaivana, huolehdittavana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se laiska poika elelee kotitalossaan ihan vanhempiensa niskoilla.",
+        "examples": [
+          "Et sä saa jättää hommias toisten niskoille. Otatko sä tästä vastuun niskoilles?"
+        ],
+        "en_translation": "a burden to sb; \"on sb's shoulders\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0140",
+    "headword": "nisse nuori tarjoilijaharjoittelija, -apulainen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuohan nisse juotavaa pöytään!",
+        "examples": [
+          "Vinkkaas tolle nisselle, et se tulis välillä tännekin! Se saakelin nisse anto satasesta väärin takasin,"
+        ],
+        "en_translation": "busboy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0141",
+    "headword": "nisti huumeiden käyttäjä, narko- maani, narkkari, narkkis",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siitä serkkupojastakin tuli sitten nisti.",
+        "examples": [
+          "En mä enää viittiny styylata sen nistin kaa."
+        ],
+        "en_translation": "drug addict",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0142",
+    "headword": "nitistää tappaa; voittaa, nujertaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siinä länkkärissä konnat tietysti nitistettiin lopuks.",
+        "examples": [
+          "Kyllä mä tollasen vastustajan nitistän helpolla."
+        ],
+        "en_translation": "kill; beat, win",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0143",
+    "headword": "nitro sydänlääkkeenä käytetty nit- roglyseriini",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Heitin pari nitroo huuleen, kun rupes pistään rinnasta.",
+        "examples": [
+          "Oks sulia varmasti nitrot mukana?"
+        ],
+        "en_translation": "nitroglycerin (as heart medicine)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 252
+  },
+  {
+    "id": "n_0144",
+    "headword": "niuho turhantarkka, niuhottava; niuhottava henkilö, niuhottaja",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kyllä on niuho tyyppi toi uus pomo.",
+        "examples": [
+          "Kyllä kai tollaset niuhot koufussy; swot, grind]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0145",
+    "headword": "niuhottaa nipottaa, olla turhan- tarkka; pingottaa, tärkeillä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Alä viitti taas niuhottaa kaikista pikku asioista!",
+        "examples": [
+          "Mirkku niuhottaa taas matikankokeisiin. Mitä sää niuhotat!"
+        ],
+        "en_translation": "to be pedantic or finicky; to swot, grind away",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0146",
+    "headword": "niukin naukin nipin napin, juuri ja juuri, hädin tuskin, vaivoin, tä- pärästi, nippa nappa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä kerkisin niukin naukin siihen junaan.",
+        "examples": [
+          "Pääsit kuulemma tentistä niukin naukin läpi."
+        ],
+        "en_translation": "scarcely, barely",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0147",
+    "headword": "nivaska pino, pinkka, kasa, nippu (vars. papereita)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Vielä on lukematta aikamoinen nivaska tenttipapereita.",
+        "examples": [
+          "Vies tosta ees joku nivaska lehtiroskikseen!"
+        ],
+        "en_translation": "slip, sheaf; leaflet, booklet",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0148",
+    "headword": "no 1 ilmaisemassa ehdotusta, ter- vehdystä, samanmielisyyttä tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No eiköhän me ruvetakin tästä jo kohta lähtemään.",
+        "examples": [
+          "No Ville tässä, moi! No terve, mitä kuuluu pitkästä aikaa? No mikäs siinä, kyllä se mulle sopii. No käyhän se niinkin. [cused to introduce a suggestion, greeting, consent, etc.>] 2 ilmaise-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0149",
+    "headword": "noi nuo",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Noi pojat kiusaa meitä.",
+        "examples": [
+          "Onks noi oikeita kukkia? Puhuuks noi oikeeta suomee? Ketäs noi oikeen on?"
+        ],
+        "en_translation": "those; they",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0150",
+    "headword": "no jaa ilmaisemassa epäröintiä, miettimistä tms.",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No jaa, mitähän tohonkin vastais.",
+        "examples": [
+          "Onhan kello jo, no jaa, melkein kolme,"
+        ],
+        "en_translation": "(filler word) well, oh well",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0151",
+    "headword": "no joo ilmaisemassa myöntymistä: ilman muuta, kyllä vain",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No joo, kyllähän se meille sopii.",
+        "examples": [
+          "No joo, olihan se sentään jonkinlainen lomareissu."
+        ],
+        "en_translation": "(expression of assent) yes, well yes",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0152",
+    "headword": "no joo joo ilmaisemassa vastaha- koista myöntymistä: niin kai sitten",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No joo joo, uskotaan, ei tartte jankuttaa!",
+        "examples": [
+          "No joo joo, kyllä mä sen kohta teen, älä nyt hätäile!"
+        ],
+        "en_translation": "\"okay okay\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 253
+  },
+  {
+    "id": "n_0153",
+    "headword": "nokakkain, nokatusten, nokik- kain nokat eli nenät, kasvot vasta- tusten, vastakkain, nokittain, no- kitusten; eri mieltä keskenään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Me nussa nokakkain.",
+        "examples": [
+          "Olis kiva tavata joskus opettajas ihan nokatusten. Mä jouduin sattumalta nokikkain sen tyypin kanssa. Me ollaan isäs kanssa siitä jutusta vähän nokatusten."
+        ],
+        "en_translation": "face to face; out of tune with sb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0154",
+    "headword": "nokalleen, nokilleen kaatumi- sesta: nenälleen, nenilleen, turval leen, naamalleen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Vaari lens nokil leen rappusissa.",
+        "examples": [
+          "Pena kaatu kännissä suoraan nokalleen,"
+        ],
+        "en_translation": "(fall) over, down",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0155",
+    "headword": "nokan koputtamista vastaan pa nemista, vastustusta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tähän asiaan ei pitäs kellään olla nokan koputtamista.",
+        "examples": [
+          "Onks jollain tähän jotain nokan koputtamista, hä?"
+        ],
+        "en_translation": "(no) protest, opposition; \"nobody's business\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0156",
+    "headword": "nokikeppi",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mustaihoinen, neekeri, murjaani Mitä noikin nokikepit täällä Suomessa tekee ?",
+        "examples": [],
+        "en_translation": "black person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0157",
+    "headword": "nokittaa 1 korttipelissä: korottaa toisen pelaajan asettamaa panosta, lyödä nokkiin (2)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei näillä korteil la kannata enää nokittaa.",
+        "examples": [
+          "Vieläkö nokitat, vai? [to raise the bet] 2 päi"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0158",
+    "headword": "nokittain, nokitusten nokat eli nenät, kasvot vastatusten, vastak- kain, nokakkain, nokatusten, no- kikkain; eri mieltä keskenään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mennään tohon istumaan ihan no kittain!",
+        "examples": [
+          "Uskallatkos tavata sen a s - la- n - n - , lö - i- - - Pirre on taas nokitusten jostain pikku asiasta,"
+        ],
+        "en_translation": "face to face; out of tune with sb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0159",
+    "headword": "nokka nenä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Hirvee nuha, nokka on ihan tukossa.",
+        "examples": [
+          "Niistä nyt se nokkas. Käypäs toi nokkaan toi haju."
+        ],
+        "en_translation": "nose",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0160",
+    "headword": "nokkaa kohti henkeä kohti, yh- deltä hengeltä, per nokka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se on semmoset kakskymppiä nokkaa kohti.",
+        "examples": [
+          "Siit tulee ajamista parisataa kilsaa nokkaa kohti,"
+        ],
+        "en_translation": "per person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0161",
+    "headword": "n o k k a a n lyömisestä: kuonoon, naamaan; tappiosta, häviöstä: tur- paan, selkään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oo ny hiljaa tai tulee nokkaan!",
+        "examples": [
+          "Suomi otti Ruotsilta pahasti nokkaan siinä matsissa."
+        ],
+        "en_translation": "beaten (on the face); defeated",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0162",
+    "headword": "n o k k a m i e s esimies, pomo, johto- mies",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kuka täällä on nokkamies ?",
+        "examples": [
+          "Mä oon ollu tässä taloyhtiössä nokkamiehenä. Noi politiikan nokkamiehet taitaa sopia jutut keskenään,"
+        ],
+        "en_translation": "boss, leader",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0163",
+    "headword": "n o k k a p o k k a tappelu, kahinointi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt tuli nokkapokka!",
+        "examples": [
+          "Olihan siin jonos pientä nokkapokkaa. Ainahan niillä on jotain nokkapokkaa keskenään,"
+        ],
+        "en_translation": "fight, hassle",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0164",
+    "headword": "nokka pystyssä ylpeänä, leuhka- na, ylpeästi, leuhkasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niina se vaan on aina nokka pystyssä.",
+        "examples": [
+          "Se katteli ympärilleen nokka pystyssä."
+        ],
+        "en_translation": "haughtily, snobbishly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0165",
+    "headword": "nokkaunet (lyhyet) päiväunet, nokoset",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt tekis nokkaunet hyvää.",
+        "examples": [],
+        "en_translation": "nap, snooze",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 254
+  },
+  {
+    "id": "n_0166",
+    "headword": "nokkiin 1 lyömisestä: kuonoon, naamaan, turpaan, päihin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Saatathe face)] 2 korttipelissä korotetta-",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0167",
+    "headword": "noko(n)nuuka tarkka, turhantark- ka, nuuka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "En mä nyt ole niin nokonnuuka noista vaatteista, kuhan jotain on päällä.",
+        "examples": [
+          "No se äijä nyt on niin nokonuuka sen auton kanssa."
+        ],
+        "en_translation": "finicky, fussy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0168",
+    "headword": "noko(n)nuukaa tarkkaa, turhan- tarkkaa, tärkeää, nuukaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onko se nyt nokonnuukaa, kuka ne astiat tiskaa.",
+        "examples": [
+          "Ei sen rahan kanssa niin nokonuukaa oo. Ei se oo nokonnuukaa."
+        ],
+        "en_translation": "makes (a/no) difference",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0169",
+    "headword": "nokoset (lyhet) päiväunet",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitä se kello jo on, taisin ottaa pienet nokoset.",
+        "examples": [
+          "Eiköhän mennä ruuan päälle nokosille,"
+        ],
+        "en_translation": "nap, snooze",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0170",
+    "headword": "nollata 1 tehdä tyhjäksi, vähätellä; aloittaa tyhjästä, tyhjältä pöydältä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niitten maalivahti pysty nollaamaan meidän yritykset.",
+        "examples": [
+          "Aina sä nollaat kaikki mun ideat. Nyt nollataan tilanne ja katotaan sit huomenna uudestaan, [frustrate; dismiss, belittle; go back to square one] 2 rentoutua, unohtaa kaikki,"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0171",
+    "headword": "nollilla nollassa, arvoltaan nolla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oltas saatu edes yks maali, mut taas nollilla.",
+        "examples": [
+          "Kun lämpötila laskee nollille, siel voi olla liukkaat tiet."
+        ],
+        "en_translation": "zero; without points",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0172",
+    "headword": "no mutta ilmaisemassa hämmäs- tymistä: mitä ihmettä, mitäs nyt, oho(h) sentään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No mutta, johan nyt kävi kummallisesti!",
+        "examples": [
+          "No mutta, mistäs sää siihen ilmestyit? No mutta, mikäs siihen koneeseen nyt tuli, kun se pysähty!"
+        ],
+        "en_translation": "<expression of surprise:»",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0173",
+    "headword": "no niin 1 ilmaisemassa kehotusta, asiaan palaamista, puheenaiheen tms. vaihtumista: selvä (on), okei",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No niin, ja otetaas sitten ne kirjat esiin.",
+        "examples": [
+          "No niin, mitäs sulia olikaan asiaa? No niin, eiköhän tässä jo ollu tarpeeks tältä päivältä. No niin, ja sitten lapset nukkumaan! No niin, eiköhän oteta vielä kerran uusiks! [<used to express a request, suggestion, etc.>] 2 ilmaise-"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0174",
+    "headword": "no no ilmaisemassa torua tai hillit- semistä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No no, älähän nyt rupee riehuun!",
+        "examples": [
+          "No no, pysyhän aisoissa! No no, toi menee jo liian pitkälle!"
+        ],
+        "en_translation": "(expression of mild admonition); \"now now\", \"there there\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0175",
+    "headword": "norkoilla odottaa saadakseen jota- kin, kyttäillä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitä sä siinä norkoilet, valomerkki tuli jo.",
+        "examples": [
+          "Älä ruoki sitä koiraa, vaikka se kuinka nork ili"
+        ],
+        "en_translation": "l i d",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 255
+  },
+  {
+    "id": "n_0176",
+    "headword": "Nörtti, nörtti North State -savuke, savuke yleensä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mummu poltti vaan vihreetä Norttii.",
+        "examples": [
+          "Siel se seiso nörtti huulessa. Heitäks mulle yhen nörtin?"
+        ],
+        "en_translation": "cigarette (of North State brand)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0177",
+    "headword": "nostaa hattua antaa arvoa, tun- nustusta",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onpa hyvä todistus, oikein täytyy hattua nostaa.",
+        "examples": [
+          "Mä nostan kyllä hattua, on se niin hyvä lastenhoitaja,"
+        ],
+        "en_translation": "show respect, give recognition",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0178",
+    "headword": "nostaa kytkintä lähteä, häipyä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Heti ku lapsi synty, niin äijä nosti kytkintä,",
+        "examples": [],
+        "en_translation": "leave, go away",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0179",
+    "headword": "notkua oleskella, vetelehtiä, roik- kua",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuolla assalla notkuu aina semmosta epämäärästä porukkaa.",
+        "examples": [
+          "Lähetäänks vähän kaupungille notkumaan ?"
+        ],
+        "en_translation": "hang about, loiter",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0180",
+    "headword": "notski nuotio",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuollon vissiin joku notski ku savu nousee.",
+        "examples": [
+          "Paistettiin notskilla makkaraa. Oli niin märkää, ettei meinattu saada notskia syttymään,"
+        ],
+        "en_translation": "campfire",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0181",
+    "headword": "nousta päähän, hattuun mennä päähän; humalluttaa, juovuttaa; tehdä ylpeäksi, ylpistyä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää booli taitaa olla aika vahvaa, ku tää jo nous päähän.",
+        "examples": [
+          "Varo vaan, ettei tommonen menestys nouse hattuun. Niinalla on tainnu vähän nousta päähän, ku sen faija on niin rikas,"
+        ],
+        "en_translation": "go to one's head",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0182",
+    "headword": "noutaja tulee kuolema tulee, käy huonosti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pitäskö sitä vaan istua kotona ja oottaa, millon noutaja tulee?",
+        "examples": [
+          "Sulle tulee vielä noutaja, jos sä jatkat tota ryyppäämistä. Mä jaksoin hyvin ekat viis kilsaa, mut sit tuli noutaja,"
+        ],
+        "en_translation": "\"the Grim Reaper comes\"; things go badly",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0183",
+    "headword": "n u d e",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "nudisti; alaston, alasti oleva Hei näitsä, oliks toi muija ihan nude ?",
+        "examples": [
+          "Mökillä on nastaa uida nudena."
+        ],
+        "en_translation": "naturist; nude, naked",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0184",
+    "headword": "nuija hölmö, tyhmä, typerä, tylsä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Eksä nuija tajunnu sitä?",
+        "examples": [
+          "Hitto, sä oot nuija! Mennään johkin muualle, tää on ihan nuija mesta. Nuijaa, ku pitää herätä niin aikasin."
+        ],
+        "en_translation": "idiot, stupid; dull",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0185",
+    "headword": "nuijanukutus tainnoksiin lyömi- nen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se oli semmonen nuijanukutus, et mä heräsin vasta sairaalassa.",
+        "examples": [
+          "Joku tais antaa sulle nuijanukutuksen."
+        ],
+        "en_translation": "hitting sb unconscious",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0186",
+    "headword": "nukkua pommiin nukkua liian myöhään, myöhästyä nukkumisen vuoksi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Anna olla viimenen kerta ku nukut pommiin.",
+        "examples": [
+          "Mä nukuin pommiin ku herätyskello ei soinu."
+        ],
+        "en_translation": "oversleep",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0187",
+    "headword": "n u k k u m a l ä h i ö asuinalue, josta käydään töissä muualla ja jossa ei ole palveluita",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei sielloo mitään, se on vaan semmonen nukkumalähiö.",
+        "examples": [
+          "Mieluummin mä maksan vähän enemmän vuokraa ku muutan johonkin nukkumalähiöön."
+        ],
+        "en_translation": "dormitory suburb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 256
+  },
+  {
+    "id": "n_0188",
+    "headword": "nyt, veltto ihminen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pitäskö sun lähtee kotiin, ku sähän oot kuin nukkuneen rukous?",
+        "examples": [
+          "Mä oon tänään ollu koko päivän ku nukkuneen rukous,"
+        ],
+        "en_translation": "very tired, inert person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0189",
+    "headword": "nulikka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "hah. poika, nuori mies, kloppi Mikä mies se on, keskenkasvunen nulikka.",
+        "examples": [
+          "On noi lukiolaisetkin vielä yksiä nulikoita."
+        ],
+        "en_translation": "boy, adolescent, young man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0190",
+    "headword": "nulju kiero, kelju; niljakas, liukas, heiluva",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se saamarin nulju on mulle satasen velkaa.",
+        "examples": [
+          "Noi yläkerran naapurit on semmosta nuljua porukkaa. Mikä täs ohjauksessa oikein on, ku tää on niin nulju ajaa ?"
+        ],
+        "en_translation": "deceitful, sly; slippery, unsteady",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0191",
+    "headword": "nulkki",
+    "homonym_index": null,
+    "tags": [
+      "halv."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "poika, nuori mies, kloppi, nulikka Älä sä nulkki käy mua neuvomaan.",
+        "examples": [
+          "Tommosilla nulkeilla ei oo mitään käytöstapoja."
+        ],
+        "en_translation": "boy, young man",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0192",
+    "headword": "numba",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "(puhelin)numero Mä en vastaa ollenkaan, jos se on joku outo numba.",
+        "examples": [
+          "Tiedäks sä Villen numbaa? Mun voikkanumba oli aina ysi tai kymppi,"
+        ],
+        "en_translation": "(telephone) number; grade, mark",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0193",
+    "headword": "nuohota vetelehtiä, luuhata, ma- leksia",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mitä säkin siin oikeen nuohoot?",
+        "examples": [
+          "Eijaksais aina vaan nuohota täällä,"
+        ],
+        "en_translation": "hang around, slouch, loiter",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0194",
+    "headword": "nuoleskella 1 suudella, pussata, nuolla (1)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kenen jätkän kanssa sä oikein nuoleskelit? [to kiss] 2 mie-",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0195",
+    "headword": "nuolla persettä",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "mielistellä, imarrella Ällöttävää katella, kun toi nuolee pomon persettä.",
+        "examples": [
+          "Etkö sä tajuu, et se vaan nuolee sun perse ttäs?"
+        ],
+        "en_translation": "to fawn, flatter",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0196",
+    "headword": "nuotin vierestä musiikissa; epä- puhtaasti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Voi jeesus ku sä laulat nuotin vierestä!",
+        "examples": [
+          "Se soitti ihan nuotin vierestä. Oho, nyt meni vähän nuotin vierestä,"
+        ],
+        "en_translation": "out of tune, off-key",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0197",
+    "headword": "nuotti sävel, melodia; puheen ak- sentti, korostus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No karaokee voi laulaa kuka vaan, vaikkei ihan pysyis nuotissa.",
+        "examples": [
+          "Mullei oo nuottikorvaa yhtään. Tos Turun murtees on jännä nuotti. Se taitaa olla virolainen, ku siilon semmonen nuotti puheessa,"
+        ],
+        "en_translation": "tune, melody; accent",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0198",
+    "headword": "nuottien mukaan suunnitelmien mukaan",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se kokous meni sit ihan nuottien mukaan,",
+        "examples": [],
+        "en_translation": "as planned",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0199",
+    "headword": "nuppi pää, polla",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Perhana, ku mä löin nuppini tohon kaapin oveen.",
+        "examples": [
+          "Eiks sul ny mee nuppiin tää asia? Tolia naapurin äijällä on nuppi ihan sekasin."
+        ],
+        "en_translation": "head",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0200",
+    "headword": "nuppia kohti henkeä kohti, yhdel- tä hengeltä, per nuppi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Keitä jotain kolme perunaa nuppia kohti.",
+        "examples": [
+          "Kerätään iso porukka, niin se tulee halvemmaks nuppia kohti,"
+        ],
+        "en_translation": "per person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 257
+  },
+  {
+    "id": "n_0201",
+    "headword": "nurkissa ylimääräisenä, tiellä jon- kun asunnossa, tiloissa, jaloissa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onhan se oma kämppä mukavampi ku asua toisten nurkissa.",
+        "examples": [
+          "Jotain ihme porukkaa, sielläkin pyöri nurkissa. Meijän nurkkiin et jää enää loisimaan!"
+        ],
+        "en_translation": "in sb's home; in sb's way, in the way",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0202",
+    "headword": "nurtsi",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "nurmikko Pitäs leikata toi nurtsi.",
+        "examples": [
+          "Niina makas nurtsilla ja otti aurinkoo."
+        ],
+        "en_translation": "lawn, grass",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0203",
+    "headword": "nusaista",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "nussia (1,2), nussia pilkku(j)a No oon mä sitä kerran nusassu.",
+        "examples": [
+          "Laukku nusastiin heti ku mä selkäni käänsin. Nyt on pakko vähän nusaista pilkkua,"
+        ],
+        "en_translation": "have sex; steal; be pedantic",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0204",
+    "headword": "nussia 1",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "naida, panna Nyt tekis mieli nussia ja kunnolla.",
+        "examples": [
+          "Ootsä muka nussinu ton kundin kanssa ? Tota ku pääsis joskus nussimaan. [have sex] 2"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0205",
+    "headword": "nussia pilkku(j)a",
+    "homonym_index": null,
+    "tags": [
+      "vulg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "olla turhantarkka, halkoa hiuksia, viilata pilkku(j)a Älä viitti nussia pilkkuja, kyllä se hyvä on.",
+        "examples": [
+          "Pitäs saada - - ]"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0206",
+    "headword": "n u u k a säästäväinen, saita, pihi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No voit sä ny yhen kympin lainata, älä viitti olla nuuka.",
+        "examples": [
+          "Niin nuukan tyypin kanssa ei kannata lähtee mihinkään. Nyt pitää elää nuukasti."
+        ],
+        "en_translation": "economizing, mean",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0207",
+    "headword": "n u u k a a tarkkaa, tärkeää, väliä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Onkse nyt niin nuukaa?",
+        "examples": [
+          "Anna kumpi vaan, ei oo nuukaa. Ei se ny oo niin nuukaa, mitkä vaatteet sinne pannaan,"
+        ],
+        "en_translation": "makes (no) difference",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0208",
+    "headword": "nuukailla olla nuuka, kitsastella, pihistellä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Siilon ei nuukailla, ku kerrankin lähetään matkalle.",
+        "examples": [
+          "Mitä sä oikein nuukailet?"
+        ],
+        "en_translation": "economize; be stingy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0209",
+    "headword": "nuuskaksi hajalle, palasiksi, tuu- san nuuskaksi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt tää lasi meni nuuskaks.",
+        "examples": [],
+        "en_translation": "smashed to pieces",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0210",
+    "headword": "n u u s k a n a hajalla, palasina, tuu- san nuuskana",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli vissiin kovat bileet, ku kaikki paikat on ihan nuuskana,",
+        "examples": [],
+        "en_translation": "broken, in pieces, wrecked",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0211",
+    "headword": "nuuskia yrittää saada selville jota- kin, udella, urkkia",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Vartijat nuuski, ettei me vaan oltu pöllitty mitään.",
+        "examples": [
+          "Mutsi oli taas nuuskinu mun huoneessa."
+        ],
+        "en_translation": "to spy, snoop around",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0212",
+    "headword": "Nyki, Nykki N e w York",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nykki on kyllä hieno mesta.",
+        "examples": [
+          "Mä kävin viime vuonna Nykissä. Nykiin lentää semmoset kuus tuntia."
+        ],
+        "en_translation": "New York City",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 258
+  },
+  {
+    "id": "n_0213",
+    "headword": "nylkeä kiskoa (rahaa), riistää, ky- niä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei se korjausmies mitään tehny, kuhan vaan nylki kaikki rahat. mistä.",
+        "examples": [],
+        "en_translation": "to overcharge",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0214",
+    "headword": "nynnerö nynny",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt meet sinne rohkeesti, etkä oo tommonen nynnerö.",
+        "examples": [
+          "Tässä maailmassa ei kuule nynneröt pärjää,"
+        ],
+        "en_translation": "coward, nambypamby",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0215",
+    "headword": "nynny ujo, arka, pelkuri; saama- ton, nahjus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se on semmonen nynny, ettei se saa suutaan auki.",
+        "examples": [
+          "Sit jouduttiin ajaan kuuttakymppiä jonkun nynnyn perässä. Tommosta nynnyä ei kukaan ota töihin. Mä en lähe niiden nynnyjen kanssa enää mihinkään,"
+        ],
+        "en_translation": "shy, timid; coward, sissy; incapable",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0216",
+    "headword": "nynnyillä arkailla, ujostella, pelätä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Hyppää jo, mitä sä nynnyilet?",
+        "examples": [
+          "Nyt ei kuule nynnyily auta."
+        ],
+        "en_translation": "be shy; hesitate, be scared",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0217",
+    "headword": "nyppiä harmittaa, ärsyttää, suutut- taa, ottaa päähän",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mikäs sua nyppii?",
+        "examples": [
+          "Ton Villen naama on alkanu nyppiin mua. Emmä tiä, mitä se naapurin äijä rähjäs, joku sitä kai nyppi,"
+        ],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0218",
+    "headword": "nyrkkipaja pieni korjaamo, yritys, firma",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Vie se auto johonkin nyrkkipajaan, ni ne hitsaa sen kuntoon.",
+        "examples": [
+          "Aluks se firma oli vaan pieni nyrkkipaja."
+        ],
+        "en_translation": "small business; repair shop, workshop",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0219",
+    "headword": "nysse 1 nyt se",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Anna nysse pullo tänne.",
+        "examples": [
+          "Nysse on tullu ihan hulluks. Nysse bussi tulee,"
+        ],
+        "en_translation": "now it, now (s)he",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0220",
+    "headword": "n n si, kassi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei sil ollu muita matkatavaroita ku joku nyssykkä.",
+        "examples": [
+          "Mä paan vielä ton nyssäkän takakonttiin. Helpompi se on kantaa yks iso laatikko ku kaiken maailman nyssäköitä."
+        ],
+        "en_translation": "bundle, bag",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0221",
+    "headword": "nyt 1 vahvistamassa käskyä, kiel- toa, toivetta tai väitettä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oo ny hiljaa!",
+        "examples": [
+          "Tuu nyt jo sieltä! Äkkiä nyt! Älä nyt taas aiota. Älkää ny viinikö. Ajattelisit nyt muakin joskus. Tulispa ny kaunis päivä. Toi ny oli ihan turhaa. Ville nyt on semmonen kun on. Ei se ny sun vikas ollu. [intensifying word>] 2 (retorisessa)"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 259
+  },
+  {
+    "id": "n_0222",
+    "headword": "nyt pomppasi epäilevänä huu- dahduksena: älä valehtele, nyt sai",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "oo rahaa.",
+        "examples": [
+          "- Nyt pomppas, suliahan oli vasta tilipäivä!\" Nyt pomppas, ja minähän en semmos ta usko!"
+        ],
+        "en_translation": "<exclamation of disbelief or doubt>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0223",
+    "headword": "nytten nyt",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Taitaa olla liian myöhästä nytten.",
+        "examples": [
+          "Mä oon ollu täällä nytte viistoista vuotta. Nyttenkö sä sen sit sanot?"
+        ],
+        "en_translation": "now",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0224",
+    "headword": "nyyh itkua tai sääliä ilmaiseva (iro ninen) huudahdus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyyh, mä en kestä.",
+        "examples": [
+          "Voi nyyh, niinks siinä sitten kävi. Nyyh nyyh, mitä sä siinä valitat."
+        ],
+        "en_translation": "<expression of crying or pity>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0225",
+    "headword": "nyyhky surullinen, itkettävä, yli- tunteellinen; avuton, säälittävä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se on semmonen romanttinen ja aika nyyhky lejfa.",
+        "examples": [
+          "Se kirja on tosi nyyh ky. Tää on kyllä ihan nyyhkyä mu saa. Älä ny oo tommonen nyyhky!"
+        ],
+        "en_translation": "melodramatic, sentimental, tearjerking; sad; pathetic",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0226",
+    "headword": "nyysiä varastaa, pölliä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä nyysi niitä mun kamoja!",
+        "examples": [
+          "Mist sä oot nyysiny ton fillarin?"
+        ],
+        "en_translation": "steal, lift, filch nyyssi slg. uutis-, keskusteluryhmään, nyysseihin lähetetty viesti Miten tää nyyssi lähetetään ? Se kirjotti tosi vihasen nyyssin. [message in a newsgroup",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0227",
+    "headword": "nyyssit",
+    "homonym_index": null,
+    "tags": [
+      "slg."
+    ],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "uutis-, keskusteluryhmä Internetissä Ei kannata uskoo kaikkee, mitä jossain nyysseissä sanotaan.",
+        "examples": [
+          "Kirjota nyysseihin aina omalla nimellä,"
+        ],
+        "en_translation": "newsgroup; discussion forum",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0228",
+    "headword": "nyyttärit nyyttikestit, juhlat tai ti- laisuus johon jokainen tuo tarjoil- tavaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pidetään sit nyyttärit, ni ei - r ä - n - e a hu- ! h]",
+        "examples": [],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0229",
+    "headword": "näes näet, nimittäin, nääs",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se asia on näes just niinku mä sanoin.",
+        "examples": [
+          "Onks sul se osote, mä en näes muista sitä?"
+        ],
+        "en_translation": "\"you see\", \"you know\"; because, as",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0230",
+    "headword": "nähdä metsä puilta nähdä pää- asiat, erottaa olennainen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nyt ois tärkeetä, että nähdään metsäpuilta eikä takerruta pikkuseikkoihin.",
+        "examples": [
+          "Ne byrokraatit ei kyllä nähny yhtään metsää puilta,"
+        ],
+        "en_translation": "to see what is essential",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0231",
+    "headword": "nähdä punaista suuttua, raivos- tua, olla vihainen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä nään aina punasta, ku se alkaa selittää niitä samoja vanhoja juttuja.",
+        "examples": [
+          "Toi äijä saa kaikki näkemään punasta. Pomo näki punasta, ku mä myöhästyin töistä,"
+        ],
+        "en_translation": "be very angry, see red",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0232",
+    "headword": "n ä h d ä ä n hyvästelynä; hei sitten, näkemiin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Moi sit!",
+        "examples": [
+          "- Moi, moi! Nähdään!\" \"Nähään taas joskus! — Nähdään, hei hei!\""
+        ],
+        "en_translation": "see you later",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0233",
+    "headword": "n ä h k ä ä s katsokaas, nimittäin (useammalle ihmiselle puhuttaes- sa), näes",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää on nähkääs aika monimutkanen juttu.",
+        "examples": [
+          "Nähkääs, kun mun kaveri on jo sisällä, ni mun pitäs päästä kans."
+        ],
+        "en_translation": "\"you see\", \"you know\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 260
+  },
+  {
+    "id": "n_0234",
+    "headword": "nähnyt parempiakin päiviä melko vanha, huono",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tää asunto on kyllä nähny parempiakin päiviä.",
+        "examples": [
+          "Olihan se auto nähny paremvielä ajo."
+        ],
+        "en_translation": "quite old; in bad condition",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0235",
+    "headword": "nähä, nähään nähdä, nähdään",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kiva nähä sua pitkästä aikaa!",
+        "examples": [
+          "Saas nähä miten tässä käy. Ei kukaan haluu nähä tommosta tappelemista. Kyllä se vielä nähään. Kiivetään tonne ylös, niin nähään paremmin,"
+        ],
+        "en_translation": "see",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0236",
+    "headword": "näin on toteavana vastauksena: kyllä, niin(hän) se on, älä muuta sano",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "\"Onpas pirun kuuma päivä.",
+        "examples": [
+          "-Näin on.\" \"Toipitäs maalata toi alakerran ovi. - Näin on.\" \"Ei ne vakuutusyhtiöt korvaa ikinä mitään. - Näin on. \""
+        ],
+        "en_translation": "yeah; \"you're right\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0237",
+    "headword": "näin on näreet, marjat, näppy- lät näin on asia, niin(hän) se on, näin on",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei sil mitään voi, näin on näreet!",
+        "examples": [
+          "Anteeks vaan, mutta näin on marjat. Näin on näreet, että nyt lähetään reissuun. \"Toi Niina on tosi hyvännäkönen. - Näin on näreet. \" \"Onkse kello jo kuus? - Näin on näppylät.\""
+        ],
+        "en_translation": "\"you're right\", \"that's the way it is\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0238",
+    "headword": "näin se on nähtävä näin on asia, ei sille mitään voi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Näin se on nähtävä, et ei Suomi ikinä pärjää euroviisuissa. \"Meijän pitää nyt kuule alkaa säästämään.",
+        "examples": [
+          "- Näinhän se on nähtävä. \""
+        ],
+        "en_translation": "\"you can't help it\"; \"that's the way it is\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0239",
+    "headword": "näkkäri näkkileipä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kaapissa oli vaan kuivaa näkkäriä.",
+        "examples": [
+          "Kyllä mä tykkään näkkäristä."
+        ],
+        "en_translation": "ryecrisp",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0240",
+    "headword": "näkäräinen ryyppy, paukku",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "No tulihan sitä muutama näkäräinen otettua.",
+        "examples": [
+          "Eiköhän tilata ruokaa ja n n n n n n n n käräiset."
+        ],
+        "en_translation": "swig, drink",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0241",
+    "headword": "n ä k ö ö n lyömisestä: kasvoihin, turpaan, päin näköä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Teki mieli lyödä näköön sitä ääliötä.",
+        "examples": [
+          "Perhana, kun se jätkä veti mua suoraan näköön."
+        ],
+        "en_translation": "beaten (on the face)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0242",
+    "headword": "nälkäkurki laiha ihminen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ai Niinako muka lihava, semmonen nälkäkurki!",
+        "examples": [
+          "Onks kaikkien mallien pakko olla ihan nälkäkurkia?"
+        ],
+        "en_translation": "a thin person",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0243",
+    "headword": "nälkäkuuri kova laihdutuskuuri",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Toi läski pitäs panna oikein kunnon nälkäkuurille.",
+        "examples": [
+          "Tommosista nälkäkuureista ei oo ku haittaa elimistölle,"
+        ],
+        "en_translation": "a severe slimming/ reducing diet",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0244",
+    "headword": "nälkäpalkka liian pieni palkka",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tuhatviissataa, sehän on ihan nälkäpalkka.",
+        "examples": [
+          "Siellä saa tehä töitä nälkäpalkalla."
+        ],
+        "en_translation": "too low wages (or salary)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0245",
+    "headword": "näpit sormet",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mullon näpit ihan jäässä.",
+        "examples": [
+          "Varo ettet polta näppejäs, se on kuuma se pannu,"
+        ],
+        "en_translation": "fingers",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0246",
+    "headword": "näpit irti älä koske, pidä sormesi erossa, pysy erossa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Näpit irti siitä nappulasta!",
+        "examples": [
+          "Pidä sinä näppis irti toisten miehistä! Näpit irti meidän rahoista, poliitikot!"
+        ],
+        "en_translation": "\"Don't touch!\"; \"Keep away!\"",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0247",
+    "headword": "näppis (tietokoneen) näppäimistö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Semmonen langaton näppis ois tosi kätevä.",
+        "examples": [
+          "Mikä tässä näppiksessä on, ku tää ei toimi?"
+        ],
+        "en_translation": "(computer) keyboard",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 261
+  },
+  {
+    "id": "n_0248",
+    "headword": "näppituntuma sormituntuma, omakohtaiseen arvioon tai kokei- luun perustuva (ylimalkainen) kä-",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "semmonen näppituntuma.",
+        "examples": [
+          "Mä opettelin hitsaamaan ihan näppituntuman avulla,"
+        ],
+        "en_translation": "instinct, intuition; a rule of thumb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0249",
+    "headword": "näppituntumalla, -tuntumalta arviolta, suurin piirtein, summa- mutikassa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kojetaulu meni pimeeks, ni piti ajaa ihan näppituntumalla.",
+        "examples": [
+          "Mä sanosin näppituntumalta, et jotain tuhatviissataa metriä,"
+        ],
+        "en_translation": "instinctively, intuitively; by rule of thumb",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0250",
+    "headword": "näpäyttää huomauttaa, ojentaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Oli kiva vähän näpäyttää sitä tyyppiä, ku se aina muka osaa kaiken.",
+        "examples": [
+          "Opettaja näpäytti, et kyllä se pitäs tietää,"
+        ],
+        "en_translation": "to remark; to correct, admonish",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0251",
+    "headword": "näre kuusi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä taidan kaataa ton näreen, ku se varjostaa pihaa niin pahasti.",
+        "examples": [
+          "Nyt se orava kiipes tohon näreeseen,"
+        ],
+        "en_translation": "spruce (tree)",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0252",
+    "headword": "närästää ärsyttää, harmittaa, suu- tuttaa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mikä sua nyt oikein närästää?",
+        "examples": [
+          "Mua närästää tommonen vetkuttelu."
+        ],
+        "en_translation": "annoy; be fed up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0253",
+    "headword": "nätisti kauniisti, sievästi; kunnol- la, kiltisti",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Se oli tosi nätisti sanottu.",
+        "examples": [
+          "Kylläpäs sä ompelit tän nätisti. Siellä juhlissa ollaan sitten nätisti! Kiva kun sä autat äitiä noin nätisti."
+        ],
+        "en_translation": "nicely, beautifully; decently",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0254",
+    "headword": "nätti kaunis, sievä, viehättävä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "On toi teidän Niina tosi nätti.",
+        "examples": [
+          "Mistä sä oot ostanu noin nätin puseron ?"
+        ],
+        "en_translation": "beautiful, nice",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0255",
+    "headword": "näyttää hapanta naamaa mur- jottaa, olla ikävystynyt, pahalla tuulella",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Niina vaan näytti koko ila - - - nen sovi tarjoilijaks, ku näyttää vaan hapanta naamaa asiakkaille.",
+        "examples": [],
+        "en_translation": "look sulky",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0256",
+    "headword": "näyttää naamaansa pistäytyä, käydä jossain (nähtävillä)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei oo äijä taas paljoo kotona naamaansa näyttäny.",
+        "examples": [
+          "No ei sun siel tartte kauaa olla, kuhan käyt näyttämässä naamaas."
+        ],
+        "en_translation": "drop by, (pay a) visit",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0257",
+    "headword": "näyttää närhen munat löylyt- tää, peitota perusteellisesti, näyt- tää taivaan merkit",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Eiköhän oteta matsi, niin mä näytän jätkä sulle närhen munat!",
+        "examples": [
+          "Se oli semmonen bändi et se näytti muille närhen munat,"
+        ],
+        "en_translation": "win, beat, give sb what for",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0258",
+    "headword": "näyttää pitkää nenää osoittaa vahingoniloa",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Pääsinpäs näyttämään pitkää nenää sille, ku ei se ikinä usko mitä mä sanon,",
+        "examples": [],
+        "en_translation": "be openly malicious",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0259",
+    "headword": "näyttää taivaan merkit löylyt- tää, peitota perusteellisesti, ottaa luulot pois",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ootas vaan, niin mä näytän sulle taivaan merkit!",
+        "examples": [
+          "Se näytti tosi hintelältä se jätkä, mut niin vaan näytti kaikille taivaan merkit,"
+        ],
+        "en_translation": "win, beat, give sb what for",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0260",
+    "headword": "nää nämä",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Nää housut pitäs pestä.",
+        "examples": [
+          "Voisiks sä kantaa nää laukut? No siihen tarvitaan semmoset, mitä nää nyt on, no semmoset niinku pihdit tai hohtimet,"
+        ],
+        "en_translation": "these; they",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 262
+  },
+  {
+    "id": "n_0261",
+    "headword": "nää-",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "nähdä-ve rbin vartalo näe- Se ei nää mitään ilman silmälaseja.",
+        "examples": [
+          "Kai mä sen verran nyt nään. Mä en tajuu, mitä sä oikein näät siinä jätkässä. Nääks sä mitä tos lukee? y , tulee lisää,"
+        ],
+        "en_translation": "see",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0262",
+    "headword": "n ä ä m m ä näemmä, näköjään, näh- tävästi",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Sä oot näämmä kasvattanu parran,",
+        "examples": [],
+        "en_translation": "it seems, it appears, I can see, apparently",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0263",
+    "headword": "nääs näet, nimittäin",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ei sitä kannata korjata, se nääs maksaa ihan älyttömästi.",
+        "examples": [
+          "Se on nääs toi roskis, mikä täällä haisee. En mä voi juoda, ku mä oon autolla, nääs."
+        ],
+        "en_translation": "\"you see\", \"you know\"; because, as",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0264",
+    "headword": "nöpö kulta, kultsi, rakas, hani",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Älä oo nöpö vihanen!",
+        "examples": [
+          "Kiva olla vaan oman nöpön kainalossa,"
+        ],
+        "en_translation": "honey, darling",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0265",
+    "headword": "nörtti 1 innokas tietokoneiden har- rastaja, tietokonefriikki",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Villen pikkuveli on kauhee nörtti.",
+        "examples": [
+          "Ei tätä ohj j , [ , computer freak] 2 nahjus, nynny,"
+        ],
+        "en_translation": "",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0266",
+    "headword": "nössö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kaikki meijän luokan pojat on ihan nörttejä,",
+        "examples": [],
+        "en_translation": "nerd, a dull person, namby-pamby",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0267",
+    "headword": "n ö s s ö ujo, arka, pelkuri; saama- ton, nahjus",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Eihän se nössö saanu suutansa auki.",
+        "examples": [
+          "Mitä sä nössö itket siinä? Ei kai tommosta nössöö kukaan tottele,"
+        ],
+        "en_translation": "shy, timid; coward, sissy; incapable",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0268",
+    "headword": "nöösi (pieni) poika; kokematon, ujo, arka, nössö",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mä olin siilon vielä ihan nöösi poika.",
+        "examples": [
+          "Menkää ny nöösit kotiin siitä! Se ope oli semmonen vasta valmistunu nöösi. Älä nyt oo nöösi!"
+        ],
+        "en_translation": "boy; inexperienced, incapable; timid, sissy",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 263
+  },
+  {
+    "id": "n_0269",
+    "headword": "nen",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Ootsä pimee ?",
+        "examples": [
+          "Tommonen tappeleminen on ihan pimeetä. Ne oli tosi pimeitä tyyppejä,"
+        ],
+        "en_translation": "crazy; stupid; weird",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 299
+  },
+  {
+    "id": "n_0270",
+    "headword": "nis, pili",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Paa napit kiinni, ettei pippeli näy!",
+        "examples": [
+          "Ei tytöillä oo pippeliä, ku niillä on pimppi."
+        ],
+        "en_translation": "penis, pee-pee",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 300
+  },
+  {
+    "id": "n_0271",
+    "headword": "nata rahaa, panna (3)",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Voisiks sä pistää yhen tupakan ?",
+        "examples": [
+          "Ville pisti kaljat koko porukalle,"
+        ],
+        "en_translation": "give, lend (money), spare",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 302
+  },
+  {
+    "id": "n_0272",
+    "headword": "nä, riita, tappelu, tiukka paikka, hurja tilanne",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Häivy siitä tai tulee tupen rapinat!",
+        "examples": [
+          "Kun äiti saa tietää tästä, niin alkaa muuten sellaset tupen rapinat, että!"
+        ],
+        "en_translation": "<a threat of trouble>",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 444
+  },
+  {
+    "id": "n_0273",
+    "headword": "nen, kokemus, tärsky",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Kun mutsilta löyty syöpä, ni se oli aluks kova tälli koko porukalle.",
+        "examples": [
+          "Oli aika rankka tälli joutua yhtäkkiä työttömäks."
+        ],
+        "en_translation": "shock, blow",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 451
+  },
+  {
+    "id": "n_0274",
+    "headword": "nistautua, laittautua, siistiytyä, täl läytyä (2); koristaa, kaunistaa, ko ristella, kaunistella",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Tossa se Lissu on tällänny peilin eessä itteensäjo tunnin.",
+        "examples": [
+          "Alä nyt rupee tälläämään ittees ihan hirveen koreeks! Morsian oli tällätty ihan viimesen päälle,"
+        ],
+        "en_translation": "spruce up, smarten up",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 452
+  },
+  {
+    "id": "n_0275",
+    "headword": "nen, treffit, tällit, tärät",
+    "homonym_index": null,
+    "tags": [],
+    "senses": [
+      {
+        "sense_index": 1,
+        "fi_explanation": "Mulla on tärskyt sen naisen kanssa illalla.",
+        "examples": [
+          "Mua vähän jännitti eka tärskyillä."
+        ],
+        "en_translation": "meeting, date",
+        "tr_translation": ""
+      }
+    ],
+    "letter": "n",
+    "source_page": 452
+  }
+]
