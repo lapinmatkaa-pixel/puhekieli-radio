@@ -1,6 +1,6 @@
 // Oikeeta Suomee service worker — uygulama kabuğunu ve çekilen JSON dosyalarını önbelleğe alır.
 // Strateji: ağ öncelikli, hata durumunda önbellek. Çevrimiçiyken güncellemeler hemen görülür.
-const CACHE_NAME = 'puhekieli-radio-v1';
+const CACHE_NAME = 'puhekieli-radio-v2';
 const APP_SHELL = [
   './',
   './index.html',
